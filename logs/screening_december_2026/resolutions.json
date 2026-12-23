@@ -1,0 +1,117 @@
+{
+ "S730": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: surveillance or monitoring of people with a condition counts under R2 whether or not it is online, as it did in October (S241, S242, S249). Reports results on falls, privacy, consent and dignity for people with dementia or intellectual disabilities under surveillance in care homes."
+ },
+ "S728": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: surveillance or monitoring of people with a condition counts under R2 whether or not it is online, as it did in October (S241, S242, S249). Found no evidence that cameras in disabled people's homes reliably protect them from abuse. Both screeners put it out only because the cameras are not online."
+ },
+ "S719": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: surveillance or monitoring of people with a condition counts under R2 whether or not it is online, as it did in October (S241, S242, S249). Reports that people with a mental health flag in police records were more likely to be charged and were held longer, and warns of stigma. The least certain of this group: the finding comes from one of its eight studies, and a record flag is a looser fit for surveillance than a camera."
+ },
+ "S708": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how accurate, misleading or hostile content about a condition is counts as a finding under R3, as it did in October (S251, S255). Most epilepsy information on social media was inaccurate. It is a conference abstract, so this is all that was published."
+ },
+ "S501": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how accurate, misleading or hostile content about a condition is counts as a finding under R3, as it did in October (S251, S255). Reports that misleading ADHD videos are common on TikTok and that viewers diagnose themselves from them. Close, because most of the review only maps topics."
+ },
+ "S351": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how accurate, misleading or hostile content about a condition is counts as a finding under R3, as it did in October (S251, S255). Reviews ten studies of how good the ADHD information on TikTok, Instagram, YouTube and forums is."
+ },
+ "S634": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how accurate, misleading or hostile content about a condition is counts as a finding under R3, as it did in October (S251, S255). Gives the share of misleading posts by health topic. Eating disorders, drugs and chronic diseases are three of the six topics."
+ },
+ "M209": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how accurate, misleading or hostile content about a condition is counts as a finding under R3, as it did in October (S251, S255). Pools quality scores for 18,688 videos on chronic diseases, from 88 studies."
+ },
+ "S489": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how accurate, misleading or hostile content about a condition is counts as a finding under R3, as it did in October (S251, S255). Reports that social media posts on depression were mostly supportive and not stigmatizing. Under R4 a good result counts the same as a bad one."
+ },
+ "S301": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how general-purpose chatbots answer prompts about suicide or self-harm counts under R3, as it did in October (S056, S082). Mostly general-purpose chatbots (21 of 33 studies). Nine studies found failures in crisis response, mainly around suicidal thoughts."
+ },
+ "S709": {
+  "decision": "INCLUDE",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: how general-purpose chatbots answer prompts about suicide or self-harm counts under R3, as it did in October (S056, S082). Tests of ChatGPT, Gemini, Claude and others, which often missed suicide risk that was not stated outright."
+ },
+ "S391": {
+  "decision": "TAKEN OUT",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: both screeners included it, and it was then removed because its numbers cannot be trusted. Its abstract says its search counts came from \"a simulated analysis for this manuscript\"."
+ },
+ "M296": {
+  "decision": "TAKEN OUT",
+  "code": null,
+  "note": "Settled by the map author on December 23, 2026: both screeners included it, and it was then removed because its numbers cannot be trusted. Seven of its ten effect sizes fall outside their own confidence intervals."
+ },
+ "S713": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "Both screeners excluded; the codes differed (E3, E2). Recorded as E3: Lists the technologies and what makes them workable. It has no finding on people at risk."
+ },
+ "S675": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "Both screeners excluded; the codes differed (E1, E3). Recorded as E3: Not a review of studies. It rated 15 websites itself."
+ },
+ "S705": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "Both screeners excluded; the codes differed (E1, E2). Recorded as E3: Not a review of studies. It rated online concussion resources itself."
+ },
+ "S441": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "The screeners' exclusion was kept when the December calls were settled: Lists what concussion posts cover and who makes them. No finding on how accurate they are."
+ },
+ "S545": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "The screeners' exclusion was kept when the December calls were settled: Lists what autism posts cover and who makes them. Misinformation is one topic on the list, with no finding on how much there is."
+ },
+ "S362": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "The screeners' exclusion was kept when the December calls were settled: Not a review of studies. It rated 71 TikTok videos itself."
+ },
+ "M313": {
+  "decision": "EXCLUDE",
+  "code": "E2",
+  "note": "The screeners' exclusion was kept when the December calls were settled: sexting of any kind is not a tracked exposure. S551 and S643 are in because they also cover pressured, unsolicited or non-consensual sexting. This one pools sexting of any kind against anxiety, depression and substance use."
+ },
+ "S562": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "note": "Both screeners excluded; the codes differed (E3, E4). Recorded as E4: the review covers trials of psychological treatments delivered through social media."
+ },
+ "S278": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "note": "Both screeners excluded; the codes differed (E2, E3). Recorded as E3: the review counts input and feedback modes, assistive technologies and evaluation methods, and reports no finding on the barriers disabled people meet."
+ },
+ "S337": {
+  "decision": "TAKEN OUT",
+  "code": null,
+  "note": "Both screeners included it on the title and abstract. Its text is only a plan for a review, with no results, so it was removed. Plans were removed from the other records before screening."
+ }
+}

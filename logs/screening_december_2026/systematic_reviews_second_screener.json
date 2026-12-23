@@ -1,0 +1,2840 @@
+[
+ {
+  "id": "S258",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Appearance-focused social media engagement was associated with body dissatisfaction and eating disorder risk in adolescent girls."
+ },
+ {
+  "id": "S259",
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "reason": "Most studies test CBT-based chatbots for reducing anxiety and depression symptoms, which is treatment efficacy."
+ },
+ {
+  "id": "S260",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "The review covers generative AI risks for youth in general and names no tracked condition, noting only that mental health harms are underexplored."
+ },
+ {
+  "id": "S261",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is linked to adolescent mental health across reviews, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S262",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Exposure to food diary vlogs on social media negatively affected body image and may promote disordered eating."
+ },
+ {
+  "id": "S263",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Instagram use and appearance content are linked to increased body dissatisfaction and body surveillance."
+ },
+ {
+  "id": "S264",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic smartphone use is positively associated with depression, with mixed gender patterns."
+ },
+ {
+  "id": "S265",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes social media use in rural adolescents against anxiety, depression and stress, with mixed or null findings."
+ },
+ {
+  "id": "S266",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes challenges, including accessibility and technological barriers, that students with ADHD or autism meet in online higher education."
+ },
+ {
+  "id": "S267",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicide and self-harm risk is linked to harmful and protective interaction patterns with consumer AI chatbots."
+ },
+ {
+  "id": "S268",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Heavy AI chatbot use is linked to delusions, paranoia and psychosis-like symptoms."
+ },
+ {
+  "id": "S269",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes accessibility barriers in digital healthcare interfaces faced by people with disabilities."
+ },
+ {
+  "id": "S270",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "People with visual impairment are linked to accessibility and privacy barriers in digital financial services."
+ },
+ {
+  "id": "S271",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes accessibility limitations of web and mobile authentication for people with disabilities."
+ },
+ {
+  "id": "S272",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes behavioral markers in online betting and casino data that identify problem gambling."
+ },
+ {
+  "id": "S273",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Loot box engagement is linked to problematic outcomes in adolescents, but the abstract does not state a finding on gambling problems or another tracked condition, only a hypothetical pathway."
+ },
+ {
+  "id": "S274",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescents perceived social media beauty standards as causing body dissatisfaction and, for some, disordered eating."
+ },
+ {
+  "id": "S275",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Adolescents' chatbot use is linked to mood and body image, but whether a tracked condition was measured and whether this is ordinary use or treatment is in doubt."
+ },
+ {
+  "id": "S276",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Links cyberchondria with alexithymia, which is not a listed condition; it is in doubt whether health anxiety or the chronic condition samples meet R1."
+ },
+ {
+  "id": "S277",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyber-victimization, algorithmic contagion and night-time use are identified as suicide risk clusters among adolescents in Vietnam."
+ },
+ {
+  "id": "S278",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers accessibility and assistive technology in mobile apps for users with disabilities, but it is unclear whether barriers met in ordinary online use are synthesized."
+ },
+ {
+  "id": "S279",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media screen time is associated with depressive symptoms and less consistently with anxiety in adolescents."
+ },
+ {
+  "id": "S280",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Smartphone addiction is associated with higher odds of suicidal ideation and suicide attempt."
+ },
+ {
+  "id": "S281",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "TikTok use is associated with mental health risks and benefits, but the abstract names no tracked condition or symptom measure."
+ },
+ {
+  "id": "S282",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Appearance-focused social media use and online comparison were associated with more negative body image in adolescents."
+ },
+ {
+  "id": "S283",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic digital media and social media use were associated with mental health problems, self-harm or suicidal ideation, and substance use."
+ },
+ {
+  "id": "S284",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "ADHD and internet gaming disorder: people with ADHD show higher prevalence and severity of IGD than controls."
+ },
+ {
+  "id": "S285",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying victimization among autistic adolescents is given a pooled prevalence and linked to psychological distress."
+ },
+ {
+  "id": "S286",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Digital screen exposure is linked to autistic symptoms, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "S287",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent anxiety is linked to TikTok use through social comparison and the algorithmic For You Page."
+ },
+ {
+  "id": "S288",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is linked to adverse effects that include anxiety and depression."
+ },
+ {
+  "id": "S289",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Largely bibliometric review of smart devices and mental health; it is unclear whether a tracked condition is measured or linked to device use."
+ },
+ {
+  "id": "S290",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is examined against internalising symptoms over time, with small and mixed associations."
+ },
+ {
+  "id": "S291",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Appearance-focused social media engagement is linked to body dissatisfaction and drive for thinness."
+ },
+ {
+  "id": "S292",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberchondria from repeated online health searching is strongly associated with health anxiety."
+ },
+ {
+  "id": "S293",
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "reason": "Evaluates mental health promotion interventions delivered through social media platforms for their effects."
+ },
+ {
+  "id": "S294",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Algorithm-driven celebrity content on social media is linked to normalized substance use among Nigerian students."
+ },
+ {
+  "id": "S295",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Generative AI interfaces are found to pose cognitive accessibility barriers relevant to people with cognitive disabilities."
+ },
+ {
+  "id": "S296",
+  "decision": "EXCLUDE",
+  "code": "E2",
+  "reason": "Reviews drivers and effects of compulsive buying in general; the abstract names no online buying or other online exposure."
+ },
+ {
+  "id": "S297",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Aims to link cyberbullying with adolescent mental health, but found no Timorese cyberbullying studies and does not report whether comparable settings gave a linking finding."
+ },
+ {
+  "id": "S298",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cybervictimization is associated with depression, anxiety and suicidal behaviors in adolescents."
+ },
+ {
+  "id": "S299",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying perpetration was linked to depression, anxiety and substance use among perpetrators."
+ },
+ {
+  "id": "S300",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Health anxiety and anxiety sensitivity are related to cyberchondria in university students."
+ },
+ {
+  "id": "S301",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Privacy risks and harmful outputs of mental health chatbots are covered, including suicide prevention uses, but it is in doubt whether people with a condition were studied or linked to the harms."
+ },
+ {
+  "id": "S302",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "TikTok and Instagram use are linked to depressive and anxiety symptoms and body-image disturbance, with a role for algorithmic delivery."
+ },
+ {
+  "id": "S303",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms, maltreatment and adverse childhood experiences predict online child sexual abuse, and peer coercion increases depression."
+ },
+ {
+  "id": "S304",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes digital accessibility barriers met by students with visual impairment and their link to engagement and performance."
+ },
+ {
+  "id": "S305",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Digital addiction among students is associated with depression, anxiety and psychological distress."
+ },
+ {
+  "id": "S306",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Blind users are linked to digital exclusion and accessibility barriers through synthesized psychological factors."
+ },
+ {
+  "id": "S307",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Reviews cybercrime, platform design and adolescent mental health, but the abstract names no measured condition or specific linking finding beyond general psychological risk."
+ },
+ {
+  "id": "S308",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Genital self-image and penile dysmorphic concerns (body image disturbance) are linked to social media's reinforcement of unrealistic ideals."
+ },
+ {
+  "id": "S309",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Qualitative synthesis links adolescents' digital media use to body image issues, alongside cyberbullying and social comparison."
+ },
+ {
+  "id": "S310",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Doomscrolling is consistently associated with elevated anxiety and depression."
+ },
+ {
+  "id": "S311",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Doomscrolling is associated with depression, anxiety and psychological distress in young adults."
+ },
+ {
+  "id": "S312",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen exposure is linked to autism-like characteristics, but the abstract does not say whether the screen exposure includes internet-connected use."
+ },
+ {
+  "id": "S313",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Exposure to alcohol-related user-generated content on social media was associated with alcohol use in young people."
+ },
+ {
+  "id": "S314",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying victimization was associated with substance use and with psychological and emotional difficulties in adolescents."
+ },
+ {
+  "id": "S315",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes accessibility barriers that blind and low-vision people meet in e-commerce."
+ },
+ {
+  "id": "S316",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic gaming was associated with depression, anxiety and suicidality more consistently than gaming duration."
+ },
+ {
+  "id": "S317",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Loot box acquisition was associated with greater problem gambling severity."
+ },
+ {
+  "id": "S318",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Generative AI chatbot use is linked to reinforced delusions and worsening psychotic symptoms in vulnerable people."
+ },
+ {
+  "id": "S319",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use was linked to depression, anxiety and risk of self-harm or suicidal ideation."
+ },
+ {
+  "id": "S320",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive screen exposure, including smartphones and interactive platforms, is associated with ADHD-type and internalizing symptoms in children."
+ },
+ {
+  "id": "S321",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Image-focused social media use is associated with body dissatisfaction, anxiety and disordered eating in women and girls."
+ },
+ {
+  "id": "S322",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Prolonged and night-time digital screen use is associated with headache and migraine exacerbation in children and adolescents."
+ },
+ {
+  "id": "S323",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Parents' social media engagement was moderately associated with low mood, negative social comparison and disordered eating."
+ },
+ {
+  "id": "S324",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen time is linked to autism-like symptoms, but the abstract does not say whether screen time includes internet-connected use."
+ },
+ {
+  "id": "S325",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media and technology use are linked to negative youth mental health outcomes, but the abstract names no tracked condition among them."
+ },
+ {
+  "id": "S326",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is associated with companionship-oriented use of conversational AI."
+ },
+ {
+  "id": "S327",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers TikTok/Douyin and dementia, but the abstract does not state any finding linking people with dementia to the exposure."
+ },
+ {
+  "id": "S328",
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "reason": "The review evaluates large language models as mental health interventions and their clinical efficacy."
+ },
+ {
+  "id": "S329",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Use of digital social networks is linked to suicidal behavior in adolescents and young adults through several mechanisms."
+ },
+ {
+  "id": "S330",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is reported to worsen depression and anxiety."
+ },
+ {
+  "id": "S331",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Reports anxiety and depressive symptom prevalence in esports players, but it is in doubt whether any finding links these to gaming exposure rather than describing players."
+ },
+ {
+  "id": "S332",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Game accessibility barriers for autistic people and people with intellectual disabilities are covered, but it is in doubt whether the games are online in ordinary use."
+ },
+ {
+  "id": "S333",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Nomophobia, a form of smartphone dependence, is correlated with anxiety and depression in nursing students."
+ },
+ {
+  "id": "S334",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Among people with intellectual disability, the review examines prevalence and risk factors of problematic gaming, internet and phone use."
+ },
+ {
+  "id": "S335",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers online communities for stroke survivors, but it is in doubt whether the design-focused synthesis gives a finding linking the condition with peer support, or whether caregivers dominate."
+ },
+ {
+  "id": "S336",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online hate is studied in relation to depression, anxiety and PTSD across 32 publications."
+ },
+ {
+  "id": "S337",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Online communities are studied against young people's mental health and wellbeing, but no tracked condition is named and no finding is reported."
+ },
+ {
+  "id": "S338",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Concerns web accessibility for people with disabilities, but the synthesis is about engineering methods, so a finding on barriers they meet is in doubt."
+ },
+ {
+  "id": "S339",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Poorer mental health is associated with problematic gaming, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S340",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "The title pairs problematic and short-form digital media with mental health, but with no abstract the condition and the finding are in doubt."
+ },
+ {
+  "id": "S341",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes benefits of videogame play among neurodivergent people, including autistic people."
+ },
+ {
+  "id": "S342",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Screen time, with smartphone-related behaviors and nomophobia in scope, was associated with anxiety, depressive symptoms and attentional deficits."
+ },
+ {
+  "id": "S343",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is studied against adoption of mental health labels and self-diagnosis, and it is unclear whether that counts as a tracked condition linked to the exposure."
+ },
+ {
+  "id": "S344",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic internet use is associated with elevated anxiety in adolescents."
+ },
+ {
+  "id": "S345",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adverse childhood experiences are positively associated with problematic social media use in most of 20 studies."
+ },
+ {
+  "id": "S346",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Online gambling design features are connected to harm, but the abstract does not say whether gambling problems were measured."
+ },
+ {
+  "id": "S347",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Mental health status is identified as an influential factor in online gambling behavior."
+ },
+ {
+  "id": "S348",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online gambling addiction, a gambling problem met online, was linked to psychological, social and technological determinants."
+ },
+ {
+  "id": "S349",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Selfie-related online behaviors are linked with body dissatisfaction and eating disorder symptoms."
+ },
+ {
+  "id": "S350",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive digital device use, including social media and smartphones, is associated with anxiety and depressive symptoms."
+ },
+ {
+  "id": "S351",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Assesses the quality of ADHD information on social media, with no finding linking people with ADHD or ADHD symptoms to the exposure."
+ },
+ {
+  "id": "S352",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet gaming disorder is positively associated with non-suicidal self-injury in adolescents."
+ },
+ {
+  "id": "S353",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Intensive, problematic and passive social media use is associated with higher anxiety in adolescents."
+ },
+ {
+  "id": "S354",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media addiction correlates with anxiety and depression."
+ },
+ {
+  "id": "S355",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use among students is linked to mental health impacts including anxiety and depression."
+ },
+ {
+  "id": "S356",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "TikTok use and adolescent mental health outcomes are compared, but the abstract names no tracked condition and reports no finding."
+ },
+ {
+  "id": "S357",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction was associated with depression and suicidal ideation in left-behind and migrant children."
+ },
+ {
+  "id": "S358",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media and general screen use are associated with internalizing behavior and emotional problems in children."
+ },
+ {
+  "id": "S359",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen exposure is linked to internalizing problems and hyperactivity, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "S360",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen exposure is linked to language delay and attention problems in infants, but whether it includes internet-connected use and whether these are tracked conditions is in doubt."
+ },
+ {
+  "id": "S361",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Frequent doomscrolling is associated with increased anxiety and psychological distress."
+ },
+ {
+  "id": "S362",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "The study rates the quality of professionals' TikTok videos about mental health conditions and reports no finding linking a condition in people to the exposure."
+ },
+ {
+  "id": "S363",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Selfie behaviours are reviewed against body image concerns, but the abstract states no linking finding and does not confirm that the behaviours are online."
+ },
+ {
+  "id": "S364",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction and ADHD symptoms are associated over time, with similar estimates in both sexes."
+ },
+ {
+  "id": "S365",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic short-form video use is associated with anxiety and depressive symptoms."
+ },
+ {
+  "id": "S366",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media addiction in Generation Z is linked to anxiety and depression."
+ },
+ {
+  "id": "S367",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was associated with poorer adolescent mental health across effects on depression, anxiety and internalising symptoms, in both directions."
+ },
+ {
+  "id": "S368",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic social media use was consistently associated with depressive symptoms, anxiety symptoms and distress."
+ },
+ {
+  "id": "S369",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic and appearance-oriented social media use is positively associated with social anxiety in adolescents."
+ },
+ {
+  "id": "S370",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Appearance anxiety (body image disturbance) is associated with passive and problematic social media use."
+ },
+ {
+  "id": "S371",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is associated with body dissatisfaction and mental health issues, largely negatively."
+ },
+ {
+  "id": "S372",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Frequent social media engagement was connected with elevated anxiety in women across age groups."
+ },
+ {
+  "id": "S373",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is associated with body surveillance and genital dissatisfaction, which are body image disturbance measures, in women."
+ },
+ {
+  "id": "S374",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is linked to youth mental health with mixed findings, but the abstract names no tracked condition or symptom measure."
+ },
+ {
+  "id": "S375",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Digital addiction among Vietnamese young people is associated with depression and anxiety."
+ },
+ {
+  "id": "S376",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Overuse of social media was linked to increased symptoms of anxiety and depression."
+ },
+ {
+  "id": "S377",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Title covers online gambling and gambling disorder in older adults, but with no abstract it is unclear whether a linking finding is reported."
+ },
+ {
+  "id": "S378",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use is associated with higher anxiety and depression scores among children in developing countries."
+ },
+ {
+  "id": "S379",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Higher social media use was consistently associated with self-injury, depressive symptoms and suicidal ideation in young people."
+ },
+ {
+  "id": "S380",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Doomscrolling is associated with anxiety, depression, psychological distress and PTSD."
+ },
+ {
+  "id": "S381",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Higher screen time, particularly social media or smartphone use, is associated with depressive symptoms and anxiety in adolescents."
+ },
+ {
+  "id": "S382",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Heavy social media use is linked to higher risk of depression and anxiety symptoms in adolescents."
+ },
+ {
+  "id": "S383",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic social media use in adolescents is associated with anxiety and psychiatric symptoms."
+ },
+ {
+  "id": "S384",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use is linked to musculoskeletal pain and anxiety in adolescents and young adults."
+ },
+ {
+  "id": "S385",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Digital media addiction is linked to anxiety and depression in 70.6% of included studies."
+ },
+ {
+  "id": "S386",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Intensive internet use, nomophobia and FoMO are linked to stress, depression risk and digital anxiety in adolescents."
+ },
+ {
+  "id": "S387",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Intensive, appearance-focused social media use was associated with greater body dissatisfaction in adolescents."
+ },
+ {
+  "id": "S388",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Most studies reported a positive relationship between Instagram use and anxiety in university students."
+ },
+ {
+  "id": "S389",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "The review covers harms enabled by AI chatbots but no tracked condition."
+ },
+ {
+  "id": "S390",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Endometriosis, a chronic pain condition, is linked to social media peer support and to misinformation in 23% to 30% of content."
+ },
+ {
+  "id": "S391",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic and passive social media use in athletes is associated with poorer outcomes, mostly anxiety and depressive symptoms."
+ },
+ {
+  "id": "S392",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "ADHD and mood symptoms are positively associated with screen time in children, but whether the screen time includes internet-connected use is in doubt."
+ },
+ {
+  "id": "S393",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media, gaming and problematic internet use are associated with depression, anxiety and ADHD-type symptoms in children and adolescents."
+ },
+ {
+  "id": "S394",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use in athletes is associated with anxiety, depressive symptoms and body image concerns."
+ },
+ {
+  "id": "S395",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Idealized body content on social media is linked to body dissatisfaction and restrictive eating in young people."
+ },
+ {
+  "id": "S396",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Dark patterns and random reward mechanisms in games are correlated with problematic gambling in youth."
+ },
+ {
+  "id": "S397",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Recommender systems are examined against mental health constructs, but the empirical outcomes named are problematic engagement and well-being, so a tracked condition is in doubt."
+ },
+ {
+  "id": "S398",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "All studies assessing the link found significant associations between problematic social media use and ADHD in youth."
+ },
+ {
+  "id": "S399",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was positively associated with tobacco/e-cigarette use and mental health problems in young people."
+ },
+ {
+  "id": "S400",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Trauma exposure and trauma-related symptoms are mostly positively associated with problematic gaming."
+ },
+ {
+  "id": "S401",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "ADHD is linked to problematic internet use, gaming and social media use, with gender differences."
+ },
+ {
+  "id": "S402",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes longitudinal links between problematic media use (mainly internet addiction) and psychopathology such as depression and anxiety, with mixed directionality."
+ },
+ {
+  "id": "S403",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "The review maps social media health promotion among minorities, and disability appears only in the definition of a minority group."
+ },
+ {
+  "id": "S404",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online gaming addiction was consistently associated with depression and anxiety across 23 Indian studies."
+ },
+ {
+  "id": "S405",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "TikTok misinformation about ADHD is linked to inaccurate self-diagnosis, but it is in doubt whether the review covers people with ADHD or measures of it."
+ },
+ {
+  "id": "S406",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cybervictimization is linked with anxiety and depression, and bully-victims are vulnerable to depressive symptoms."
+ },
+ {
+  "id": "S407",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "There is no abstract, and the title names adolescent mental health and social media use without a specific condition or finding."
+ },
+ {
+  "id": "S408",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "There is no abstract, but the title states a review of the link between internet gaming disorder and psychiatric comorbidities in adolescents."
+ },
+ {
+  "id": "S409",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes web and mobile app accessibility barriers met by autistic adults."
+ },
+ {
+  "id": "S410",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social networking site use is linked to mental health with moderators, but the abstract names only well-being or ill-being, so a tracked condition is in doubt."
+ },
+ {
+  "id": "S411",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media overuse is strongly associated with symptoms of depression, anxiety and stress in college students."
+ },
+ {
+  "id": "S412",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying is linked to depression, anxiety and suicidal ideation in adolescent girls."
+ },
+ {
+  "id": "S413",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen use and sleep are examined in autistic children with insufficient evidence for a link, but whether the devices include internet-connected use is in doubt."
+ },
+ {
+  "id": "S414",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "High or problematic social media use is associated with anxiety and depression in Arab youth."
+ },
+ {
+  "id": "S415",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Accessibility barriers for blind and visually impaired people are synthesized, but in professional cybersecurity tools, so it is unclear whether this is an online exposure in ordinary use."
+ },
+ {
+  "id": "S416",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Adults with Down syndrome and technology challenges are covered, but it is in doubt whether online accessibility barriers were part of the synthesis."
+ },
+ {
+  "id": "S417",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use correlated with anxiety and depression in adolescents."
+ },
+ {
+  "id": "S418",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Online anti-Asian hate and mental health are covered, but no specific condition is named and the mental health finding is not tied clearly to the online form."
+ },
+ {
+  "id": "S419",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Students with specific learning disability and the digital divide are covered, but it is in doubt whether online accessibility barriers were synthesized."
+ },
+ {
+  "id": "S420",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Gambling problems are linked to online gambling, with online gamblers and mixed-mode gamblers showing more harms and pathological gambling."
+ },
+ {
+  "id": "S421",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Algorithmic exposure, attention capture and social comparison are linked to depressive and anxious mood in minoritized groups."
+ },
+ {
+  "id": "S422",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Reducing social media and device use is linked to lower depression and problematic internet use, with larger benefit at higher baseline symptom severity."
+ },
+ {
+  "id": "S423",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is bidirectionally linked to higher smartphone use in a review of internet addiction and sleep."
+ },
+ {
+  "id": "S424",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Review of reviews linking social media use, especially problematic use, to depression and anxiety in adolescents."
+ },
+ {
+  "id": "S425",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media addiction is linked to anxiety and depression in university students."
+ },
+ {
+  "id": "S426",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social comparison and cyberbullying on social media are linked to depression and anxiety risk in adolescents with poor emotion regulation."
+ },
+ {
+  "id": "S427",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Reports privacy and autonomy concerns from home monitoring of people with cognitive impairment, but it is in doubt whether such devices count as an online exposure."
+ },
+ {
+  "id": "S428",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Autism is linked to harm from bias in general-purpose AI chatbots such as ChatGPT."
+ },
+ {
+  "id": "S429",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Consuming idealized content and manipulating self-presentations on social media correlate with negative body image."
+ },
+ {
+  "id": "S430",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Links screen time and digital device use to autism with mixed results, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "S431",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Impulsivity and emotional dysregulation in ADHD were found to contribute to internet gaming disorder."
+ },
+ {
+  "id": "S432",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adverse childhood experiences and social anxiety are associated with higher risk of digital addiction."
+ },
+ {
+  "id": "S433",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Reviews fertility and reproductive health discussion on social media; infertility is not a tracked condition and mental health is only a topic of posts."
+ },
+ {
+  "id": "S434",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Frequent social media engagement correlates with mental health disorders, including anxiety and depression, in high school students."
+ },
+ {
+  "id": "S435",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive internet use and ADHD symptoms are reported to be related in both directions in young adults."
+ },
+ {
+  "id": "S436",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "High social media use correlates with depressive symptoms, stress and sleep disturbance in adolescents."
+ },
+ {
+  "id": "S437",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Daily social media use was associated with increased anxiety and depression and poorer body image."
+ },
+ {
+  "id": "S438",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media engagement is related to symptoms of distress and sadness in adolescents."
+ },
+ {
+  "id": "S439",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic smartphone use was consistently linked to psychological distress, anxiety and depressive symptoms in university students."
+ },
+ {
+  "id": "S440",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet gaming disorder is consistently associated with psychological distress, depression and anxiety."
+ },
+ {
+  "id": "S441",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Describes concussion content on social media platforms; no finding links concussion with an online exposure or harm."
+ },
+ {
+  "id": "S442",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive digital technology use, including social media, was identified as carrying risks of anxiety and depression."
+ },
+ {
+  "id": "S443",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use emerged as a risk factor for emotional deterioration in a review of student anxiety and depression."
+ },
+ {
+  "id": "S444",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Deaf and hard-of-hearing students are reported to face obstacles in online learning that call for more accessible provision."
+ },
+ {
+  "id": "S445",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online peer support for young people with mental health issues is synthesized, with mechanisms of benefit and negative aspects."
+ },
+ {
+  "id": "S446",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic TikTok use was associated with increased risk of adolescent depression and anxiety."
+ },
+ {
+  "id": "S447",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive smartphone use was closely linked to elevated anxiety, depression and stress."
+ },
+ {
+  "id": "S448",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction among adolescents in Pakistan is significantly related to depression and emotional disturbance."
+ },
+ {
+  "id": "S449",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cannabis use shows a potential association with problematic internet use."
+ },
+ {
+  "id": "S450",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Substance use disorder and problematic internet use are synthesized together in men, with shared moderators and gendered patterns."
+ },
+ {
+  "id": "S451",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Appearance-related social media use is related to more negative body image and to anabolic steroid use in men."
+ },
+ {
+  "id": "S452",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Poor mental health and adverse childhood experiences are synthesized as longitudinal risk factors for problematic social media use in youth."
+ },
+ {
+  "id": "S453",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic social media use in youth is associated with anxiety and depression."
+ },
+ {
+  "id": "S454",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Non-suicidal self-injury was associated with problem gambling, gaming disorder and problematic internet use."
+ },
+ {
+  "id": "S455",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen time is linked to ADHD symptoms, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "S456",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Gambling problems and gaming, including loot boxes, are linked through comorbidity and a possible gateway effect."
+ },
+ {
+  "id": "S457",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media rumination was synthesized as a possible mediator between social media use and adolescent anxiety or distress."
+ },
+ {
+  "id": "S458",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use and content are associated with depression and anxiety in adolescents."
+ },
+ {
+  "id": "S459",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was positively associated with adverse mental health effects, with anxiety and depression assessed."
+ },
+ {
+  "id": "S460",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "The review synthesizes policy and platform recommendations on social media and youth mental health, not a finding linking a condition to the exposure."
+ },
+ {
+  "id": "S461",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes positive and negative effects of social networking on mental health, including depression and anxiety."
+ },
+ {
+  "id": "S462",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes how people with mental illness use social media for support seeking, with privacy and information reliability concerns."
+ },
+ {
+  "id": "S463",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic and passive social media use is associated with adolescent anxiety and depression."
+ },
+ {
+  "id": "S464",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is positively associated with self-objectification and some body image concerns."
+ },
+ {
+  "id": "S465",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is correlated with stress, anxiety and depression in Generation Z."
+ },
+ {
+  "id": "S466",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "The review maps research themes on online gambling in Islamic countries and names no gambling problem or other tracked condition."
+ },
+ {
+  "id": "S467",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive screen use, including problematic social media behaviors, is linked to depression and anxiety in adolescents."
+ },
+ {
+  "id": "S468",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "ADHD and social media addiction are both covered, but the reported finding is about cultural influence on each, so a link between them is in doubt."
+ },
+ {
+  "id": "S469",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Increased screen time, including video games and problematic media use, is associated with worse ADHD symptoms in children."
+ },
+ {
+  "id": "S470",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Commercial conversational agents in ordinary use were linked to older adults' mental health, with depression as a synthesized category."
+ },
+ {
+  "id": "S471",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is linked to depression and anxiety risks in young adults."
+ },
+ {
+  "id": "S472",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is significantly associated with anxiety and depression in adolescents."
+ },
+ {
+  "id": "S473",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media's effects on mental health, substance use and misinformation are themes, but it is unclear whether a tracked condition is linked to the exposure."
+ },
+ {
+  "id": "S474",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyber victimization, self-harm content and problematic social media use are associated with self-harm and suicidality."
+ },
+ {
+  "id": "S475",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying of celebrities on X is linked to anxiety and depression in victims."
+ },
+ {
+  "id": "S476",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol use and alcohol-related problems are linked to posting of and exposure to alcohol-related content on social media."
+ },
+ {
+  "id": "S477",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Prolonged screen and internet time is associated with self-harm and suicidal behavior in adolescents."
+ },
+ {
+  "id": "S478",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media addiction is positively related to depression across 27 studies."
+ },
+ {
+  "id": "S479",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was positively associated with severity of depression and anxiety in adolescents and young adults."
+ },
+ {
+  "id": "S480",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Suicidality and social media are covered, but the stated finding concerns media reporting methods, so a link to the online form is in doubt."
+ },
+ {
+  "id": "S481",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media support, misinformation and harmful content are covered for youth mental health, but it is in doubt whether a tracked condition was measured and linked."
+ },
+ {
+  "id": "S482",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Psychological distress is linked to television viewing while smartphone use is linked only to loneliness, so a finding tying a tracked condition to internet-connected use is in doubt."
+ },
+ {
+  "id": "S483",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Content analysis of how newspapers portray adolescent social media use; it gives no finding linking a condition with the exposure itself."
+ },
+ {
+  "id": "S484",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social comparison and addiction-like social media use are linked with poor mental health in studies mostly on depression and anxiety."
+ },
+ {
+  "id": "S485",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Surveillance technology for people with dementia is covered, but the finding concerns stakeholder values, so whether it links the condition and an online exposure is in doubt."
+ },
+ {
+  "id": "S486",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Video gaming and cannabis use are positively related in most studies, with some null and negative findings."
+ },
+ {
+  "id": "S487",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes online communities for people with endometriosis, a chronic illness, with peer support and information reliability findings."
+ },
+ {
+  "id": "S488",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is linked to depression and anxiety in Malaysia."
+ },
+ {
+  "id": "S489",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "The review describes how depression and anxiety are portrayed in media and reports no finding linking the conditions in people to an online exposure or harm."
+ },
+ {
+  "id": "S490",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Disabled people's online activism is synthesized, with technical and attitudinal accessibility barriers as main themes."
+ },
+ {
+  "id": "S491",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers accessibility of educational games for people with disabilities, but it is in doubt whether online games were synthesized and whether barriers were a finding."
+ },
+ {
+  "id": "S492",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic social media use is linked to depressive, anxious and stress symptoms in young people."
+ },
+ {
+  "id": "S493",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive smartphone use is associated with depression, anxiety and other mental disorders in university students."
+ },
+ {
+  "id": "S494",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyber dating abuse is associated with substance use, while anxiety and depression were not significant."
+ },
+ {
+  "id": "S495",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying is linked to non-suicidal self-injury in adolescents, with depression and anxiety as mediators."
+ },
+ {
+  "id": "S496",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Cybergrooming victimization is linked to lower mental well-being and other victimization, but whether a tracked condition was measured is in doubt."
+ },
+ {
+  "id": "S497",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidal content on social media is linked to both contagion and protective effects on suicidal behaviour."
+ },
+ {
+  "id": "S498",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use and aspirational content were linked to growing anxiety and depression in adolescents."
+ },
+ {
+  "id": "S499",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers social media use, substance use and depressive symptoms in adolescents, but the abstract reports them separately and states no link."
+ },
+ {
+  "id": "S500",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes online peer support for people with long COVID, with reported improvements but unclear evidence of effectiveness."
+ },
+ {
+  "id": "S501",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Maps TikTok content about eating disorders, anxiety, ADHD and other conditions, but the abstract leaves in doubt whether any finding links exposure to the content with a condition."
+ },
+ {
+  "id": "S502",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Gambling advertising on social media is linked to gambling behaviour, but it is in doubt whether gambling problems were measured."
+ },
+ {
+  "id": "S503",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Video gaming is linked to young adults' mental health, but the abstract reports only psychological well-being and coping, so a tracked condition is in doubt."
+ },
+ {
+  "id": "S504",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction and gaming disorder are examined against disordered eating and weight control behaviour, with mixed findings."
+ },
+ {
+  "id": "S505",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive Instagram and social media use and idealized-image comparison contribute to depressive symptoms in adolescents."
+ },
+ {
+  "id": "S506",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Factors that mediate the negative effects of social media on adolescent mental health, including depression and anxiety, are synthesized."
+ },
+ {
+  "id": "S507",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Trauma exposure correlates with the severity of gaming disorder symptoms."
+ },
+ {
+  "id": "S508",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes accessibility barriers to video gaming for people with motor neuron disease."
+ },
+ {
+  "id": "S509",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Autistic people have longer daily screen use and higher risk of screen addiction than non-autistic people."
+ },
+ {
+  "id": "S510",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Screen time including smartphones and video games is associated with depression and anxiety, which also predicted increased use."
+ },
+ {
+  "id": "S511",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen time and ADHD symptoms are linked with varying results, but whether the screen time includes internet-connected use is in doubt."
+ },
+ {
+  "id": "S512",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "TikTok use in adolescents is linked to spread of psychiatric symptoms, body image consequences and problematic use."
+ },
+ {
+  "id": "S513",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media duration and problematic use correlate with body dissatisfaction in preadolescents and adolescents."
+ },
+ {
+  "id": "S514",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is linked to adolescent mental health and ill-being, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S515",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social network site stressors were found to result in psychological strains including anxiety and depression."
+ },
+ {
+  "id": "S516",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Most studies reported positive associations between adolescent social media use and depression, anxiety or distress."
+ },
+ {
+  "id": "S517",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use is correlated with depression and anxiety in adolescents."
+ },
+ {
+  "id": "S518",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media filters are linked to anxiety, depression and body dissatisfaction in adolescent girls."
+ },
+ {
+  "id": "S519",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is linked to poor sleep and mental health in youth, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S520",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Frequent social media use is associated with depressive symptoms and anxiety in children."
+ },
+ {
+  "id": "S521",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Extended daily social media use correlated with depression, anxiety and stress in Saudi youth."
+ },
+ {
+  "id": "S522",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media addiction is linked to poorer student mental health, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S523",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes accessibility barriers in websites and applications met by blind and visually impaired people."
+ },
+ {
+  "id": "S524",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and online game addiction in adolescents are reported to be reciprocally related."
+ },
+ {
+  "id": "S525",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Victims of bullying and cyberbullying had anxiety, depression, suicidal ideation and suicide attempts."
+ },
+ {
+  "id": "S526",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use in older adults is synthesized against psychosocial outcomes that include depression and anxiety."
+ },
+ {
+  "id": "S527",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social networking site exposure was associated with increased risk of non-suicidal self-injury in several youth samples, with some conflicting results."
+ },
+ {
+  "id": "S528",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying was associated with depression, anxiety and stress in young people."
+ },
+ {
+  "id": "S529",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Maps the research methods used to study online self-harming and suicidal behaviour, and reports no finding linking the condition and the exposure."
+ },
+ {
+  "id": "S530",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "The title names eating disorder risk and social media use, but with no abstract the linking finding cannot be confirmed."
+ },
+ {
+  "id": "S531",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes social media usage, risks and benefits among people with intellectual disability."
+ },
+ {
+  "id": "S532",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use and celebrity content are linked to body image disturbance."
+ },
+ {
+  "id": "S533",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Catalogues outcome measures used in trials on problematic internet use, with no finding linking a condition to the exposure."
+ },
+ {
+  "id": "S534",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "The title pairs screen time with adolescent mental health, but with no abstract the condition, the online part and the finding are all in doubt."
+ },
+ {
+  "id": "S535",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet gaming disorder and excessive social media use are linked to psychiatric comorbidity and worsening of existing mental health issues in young people."
+ },
+ {
+  "id": "S536",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Digital exclusion is said to be greater in people with mental health problems, but it is in doubt whether this is a tracked accessibility barrier or a synthesized finding."
+ },
+ {
+  "id": "S537",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use by people with dementia is synthesized, with themes of support, accessibility needs, and safety and privacy risks."
+ },
+ {
+  "id": "S538",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "TikTok content is reviewed against youth mental health, but the abstract does not say which conditions the included studies measured or what they found."
+ },
+ {
+  "id": "S539",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers digital game accessibility for people with disabilities, but it maps research attention, so it is unclear whether findings on barriers or on online games are synthesized."
+ },
+ {
+  "id": "S540",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was associated with depression in harmonized meta-analytic effects."
+ },
+ {
+  "id": "S541",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes social media experience, including cyberbullying victimization, with depression, stress and anxiety among Black users in the United States."
+ },
+ {
+  "id": "S542",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Smartphone addiction is positively associated with depression, adult ADHD and insomnia in college students."
+ },
+ {
+  "id": "S543",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying involvement is positively associated with psychoactive substance use, especially tobacco and alcohol."
+ },
+ {
+  "id": "S544",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying victims experienced depression, anxiety and suicidal thoughts."
+ },
+ {
+  "id": "S545",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "The review describes the sources, formats and nature of autism content on social media and reports no finding linking autistic people to an exposure or harm."
+ },
+ {
+  "id": "S546",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Early screen exposure is linked to autism risk, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "S547",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression was correlated with social comparison and envy on social networking sites in all reviewed articles."
+ },
+ {
+  "id": "S548",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "The review maps research on gambling in digital games and esports and names no gambling problem or other tracked condition."
+ },
+ {
+  "id": "S549",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media exposure to COVID-19 information is linked to depression, anxiety and psychological distress symptoms."
+ },
+ {
+  "id": "S550",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Intensive social media use was related to body dissatisfaction and eating disorders."
+ },
+ {
+  "id": "S551",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Reports inconclusive longitudinal links among sexting, cyberbullying and psychological health, but it is unclear whether sexting counts as the tracked exposure and which conditions were measured."
+ },
+ {
+  "id": "S552",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Loot boxes are correlated with gambling addiction, though causation is not shown."
+ },
+ {
+  "id": "S553",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Micro-betting and fantasy sports betting, including fantasy websites, were related to problem gambling severity and risk."
+ },
+ {
+  "id": "S554",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic internet use was strongly associated with psychiatric disorders in children."
+ },
+ {
+  "id": "S555",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic internet use is associated with higher anxiety, depression and suicidal ideation in left-behind children and adolescents."
+ },
+ {
+  "id": "S556",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Found no clear association between social media use and mental health problems, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S557",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Facebook support groups for women with endometriosis, a chronic illness, were found to give education and peer support."
+ },
+ {
+  "id": "S558",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen use is linked to ADHD symptoms in both directions, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "S559",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "A nuanced relationship was found between social media use and depression in older adults."
+ },
+ {
+  "id": "S560",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Outcomes are mental health awareness and help-seeking attitudes in youth generally; no tracked condition is measured."
+ },
+ {
+  "id": "S561",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Visual impairment is the population and the review synthesizes which social media they use, a synthesized account of the exposure among people with the condition."
+ },
+ {
+  "id": "S562",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Patients with chronic and psychiatric conditions use peer-to-peer social media support, but it is in doubt whether this is peer support or treatment delivery and whether a linking finding is reported."
+ },
+ {
+  "id": "S563",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Disability, including cognitive disability, is linked to accessibility barriers found across online learning platforms."
+ },
+ {
+  "id": "S564",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social comparison via social media is linked to maternal well-being and mental health, but no tracked condition such as depression or anxiety is named."
+ },
+ {
+  "id": "S565",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Changing social media use is linked to depression, with 70% of studies that measured it showing improvement."
+ },
+ {
+  "id": "S566",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "The relationship between social media use and social anxiety is synthesized as a main topic."
+ },
+ {
+  "id": "S567",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Smartphone and social media use among teenagers relates to mental distress, self-harm and suicidality."
+ },
+ {
+  "id": "S568",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is correlated with athletes' mental health, but the abstract does not say whether a tracked condition was among the measured outcomes."
+ },
+ {
+  "id": "S569",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol use among mothers is linked to social media messages that normalize drinking."
+ },
+ {
+  "id": "S570",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Nonconsensual sharing of intimate images is linked to depression, anxiety and suicidal ideation in youth."
+ },
+ {
+  "id": "S571",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Screen time including smartphone and social media use was associated with higher depression risk in girls."
+ },
+ {
+  "id": "S572",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Exposure to idealised influencer imagery on social media had negative effects on body image."
+ },
+ {
+  "id": "S573",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Esports gamblers are more likely to score high on problem gambling scales."
+ },
+ {
+  "id": "S574",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic gaming was correlated with depression and anxiety during the pandemic."
+ },
+ {
+  "id": "S575",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Stroke survivors' social media use is described in three studies, but whether stroke counts as a tracked condition and whether there is a linking finding are in doubt."
+ },
+ {
+  "id": "S576",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Tracking of people with dementia in care facilities is linked to strain and mobility, but it is in doubt whether these devices count as an online exposure in ordinary use."
+ },
+ {
+  "id": "S577",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes web accessibility for people with dyslexia, finding that design customization improved their browsing and reading."
+ },
+ {
+  "id": "S578",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes how peer interaction on social media among people with chronic conditions affects their relationships with health professionals."
+ },
+ {
+  "id": "S579",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression, anxiety and ADHD are predisposing factors for gaming disorder in children and adolescents."
+ },
+ {
+  "id": "S580",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Addictive internet and smartphone use during COVID-19 is associated with depression and anxiety."
+ },
+ {
+  "id": "S581",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes everyday smartphone use by people with vision impairment, finding benefits as assistive technology and a lack of training support."
+ },
+ {
+  "id": "S582",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adverse childhood experiences are associated with adult dating violence, with online dating violence within the review's stated scope."
+ },
+ {
+  "id": "S583",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Frequent and prolonged social network use was related to anxiety, mood and eating disorders in young adults."
+ },
+ {
+  "id": "S584",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cybervictimization was related to suicidal behaviour in all included studies."
+ },
+ {
+  "id": "S585",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social anxiety was strongly and reciprocally associated with problematic online gaming."
+ },
+ {
+  "id": "S586",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was associated with COVID-19 fear and panic, which was greater in users with a history of anxiety, depression or chronic illness."
+ },
+ {
+  "id": "S587",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Internet addiction and suicidal ideation are both present, but the review found no eligible studies and so reports no synthesized linking finding."
+ },
+ {
+  "id": "S588",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Internet use for communication is associated with better mental health in older adults, but the abstract does not say whether a tracked condition was measured."
+ },
+ {
+  "id": "S589",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Psychotic disorders and gaming disorder are reviewed together, with cases suggesting excessive play or abrupt disruption may trigger psychosis."
+ },
+ {
+  "id": "S590",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Problem gambling is linked to responses to sports betting advertising, but whether the advertising or betting is online is in doubt."
+ },
+ {
+  "id": "S591",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Greater mobile and wireless device use may be associated with poorer mental health, but the abstract names no tracked condition or symptom measure."
+ },
+ {
+  "id": "S592",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction is linked to depression, anxiety, suicide and other psychopathology in adolescents."
+ },
+ {
+  "id": "S593",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Loot box engagement is positively related to problematic gambling and gaming."
+ },
+ {
+  "id": "S594",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes how people with mental disorders use online peer-to-peer support."
+ },
+ {
+  "id": "S595",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "People with disabilities are linked to accessibility barriers and safety concerns in online dating."
+ },
+ {
+  "id": "S596",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "People with multiple sclerosis are linked to benefits and challenges of online peer support."
+ },
+ {
+  "id": "S597",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online peer support among people with Parkinson disease is synthesized, with benefits and challenges including symptoms hindering technology use."
+ },
+ {
+  "id": "S598",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Mental disorders and alcohol and tobacco use are associated with gaming disorder in Latin America and the Caribbean."
+ },
+ {
+  "id": "S599",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problem gaming is associated with suicidal ideation and likely with suicide attempts in 11 of 12 studies."
+ },
+ {
+  "id": "S600",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressed and anxious people were found to be prone to problematic smartphone use."
+ },
+ {
+  "id": "S601",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social comparison with thin-ideal social media content is linked to body dissatisfaction and disordered eating in women."
+ },
+ {
+  "id": "S602",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes digital experiences (social comparison, harmful content, cyberbullying, peer support) of adolescents with anxiety, depression, eating disorders and self-injury."
+ },
+ {
+  "id": "S603",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is positively related to alcohol consumption in most studies that tested the relationship."
+ },
+ {
+  "id": "S604",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media is associated with reduced mental health concerns in LGBTQ youth, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S605",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Narratively synthesizes the relationship of social media use with body image concerns and eating disorder symptoms in girls, though the direction is not stated."
+ },
+ {
+  "id": "S606",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Sports betting is associated with problem gambling, but whether online betting is part of the synthesis is in doubt."
+ },
+ {
+  "id": "S607",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes research on accessibility of online learning for students with disabilities, a tracked accessibility exposure tied to disability."
+ },
+ {
+  "id": "S608",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social anxiety is examined as a predictor of technology-mediated sexual interactions, including sexting and internet sex addiction, with mixed results."
+ },
+ {
+  "id": "S609",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers harmful YouTube content on self-harm, body image, alcohol and drugs, but it is unclear whether exposure is linked to any condition in viewers."
+ },
+ {
+  "id": "S610",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Video gaming, including online multiplayer, was linked to changes in stress, anxiety and depression during early COVID-19."
+ },
+ {
+  "id": "S611",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Gaming disorder in children is linked to increased anxiety and depression."
+ },
+ {
+  "id": "S612",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social networking site use is positively associated with depression, mediated by envy."
+ },
+ {
+  "id": "S613",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression, anxiety and body image problems were identified as reported risks of social media use in young people."
+ },
+ {
+  "id": "S614",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cybervictimised ethnic minority young people showed depression, anxiety, substance abuse and suicidal ideation."
+ },
+ {
+  "id": "S615",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction is associated with depression and anxiety in university students."
+ },
+ {
+  "id": "S616",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cybervictimization is robustly associated with depression in adolescents."
+ },
+ {
+  "id": "S617",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Most reviewed articles positively associated adolescent depression and anxiety with social media use."
+ },
+ {
+  "id": "S618",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Describes TikTok content and its public health uses, touching eating disorders and tics as topics, with no finding linking a condition to the exposure."
+ },
+ {
+  "id": "S619",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying victimization in adolescents is associated with suicidal ideation, suicide attempts and self-harm."
+ },
+ {
+  "id": "S620",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social network use is linked to the development of anorexia and bulimia in female adolescents."
+ },
+ {
+  "id": "S621",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Selfie posting and social media use are examined against eating disorders, with one study linking selfies to bulimia and most linking use to body dissatisfaction."
+ },
+ {
+  "id": "S622",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Accessibility problems on websites and mobile apps met by people with disabilities are synthesized across evaluation methods."
+ },
+ {
+  "id": "S623",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Reviews associations of social media use and addiction with adolescent depression, with mixed results."
+ },
+ {
+  "id": "S624",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Accessibility problems in mobile applications for people with cognitive, motor and sensory disabilities are synthesized."
+ },
+ {
+  "id": "S625",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Instagram use was linked to depression symptoms in young users."
+ },
+ {
+  "id": "S626",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Students with disabilities met barriers to accessing online learning materials, linked to stress, anxiety and learning loss."
+ },
+ {
+  "id": "S627",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Disordered gambling symptoms were positively related to loot box engagement and spending."
+ },
+ {
+  "id": "S628",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Digital games are discussed with depression, anxiety and ADHD, but the stated finding is mainly about games as digital therapies, so an ordinary-use link is in doubt."
+ },
+ {
+  "id": "S629",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media and smartphone use are associated with suicidal thoughts and behaviors."
+ },
+ {
+  "id": "S630",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Online peer support for mental health issues is covered, but it is in doubt whether any synthesized finding links it to a tracked condition."
+ },
+ {
+  "id": "S631",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Clinically depressed young people are compared with peers on their use and perceptions of online social networks."
+ },
+ {
+  "id": "S632",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online social networking is associated with decreased depressive symptoms in older adults."
+ },
+ {
+  "id": "S633",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes peer support for people with epilepsy, with online groups and forums among the forms reviewed."
+ },
+ {
+  "id": "S634",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "The review reports how common misinformation is by health topic, including eating disorders and drugs, with no finding linking a condition in people to the exposure."
+ },
+ {
+  "id": "S635",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Smartphone addiction is consistently associated with mental health outcomes including anxiety and depression, and with neurological disorders."
+ },
+ {
+  "id": "S636",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social network site use was found to be associated with psychological distress."
+ },
+ {
+  "id": "S637",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Links social media use to adolescent mental health, but the abstract names no tracked condition."
+ },
+ {
+  "id": "S638",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social networking site use is examined against depression in older adults, with limited evidence of an association."
+ },
+ {
+  "id": "S639",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers moderated online forums for people with suicidal behaviours, but the focus is moderator practice and it is unclear whether a finding links forum use and suicidality."
+ },
+ {
+  "id": "S640",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes risk factors for and consequences of bullying and cyberbullying among young people with intellectual disability."
+ },
+ {
+  "id": "S641",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes risk and protective factors, including autism, for suicidal and self-harm behaviours in young people involved with cyberbullying."
+ },
+ {
+  "id": "S642",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Students' social media use may increase the risk of depression and suicidal behaviour."
+ },
+ {
+  "id": "S643",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Sexting outcomes include mental health, victimisation and public exposure of content, but it is unclear whether a tracked condition is measured and whether the exposure counts as image-based abuse."
+ },
+ {
+  "id": "S644",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen time is linked to later depressive symptoms, but the abstract does not say whether it includes internet-connected use rather than television only."
+ },
+ {
+  "id": "S645",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social networking site use and appearance-related content are associated with negative body image in adolescents."
+ },
+ {
+  "id": "S646",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Problematic smartphone use is associated with anxiety, and less consistently with depression, in college students."
+ },
+ {
+  "id": "S647",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Excessive social media use is linked to perceived stress and avoidant attachment, but whether a tracked condition was measured is in doubt."
+ },
+ {
+  "id": "S648",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Selfie posting, editing and viewing are linked to body dissatisfaction and appearance concerns."
+ },
+ {
+  "id": "S649",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers visual impairment and accessibility features in digital games, but it is unclear whether online games or accessibility barriers are synthesized as an exposure."
+ },
+ {
+  "id": "S650",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is linked to mental health overall, but the abstract does not say whether the indicators include tracked conditions or only well-being."
+ },
+ {
+  "id": "S651",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Cyberbullying is linked to mental health outcomes in young people, but the abstract names no specific tracked condition."
+ },
+ {
+  "id": "S652",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Gaming disorder is reviewed for its associations with depression or anxiety across seven systematic reviews."
+ },
+ {
+  "id": "S653",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Digital alcohol marketing was associated with alcohol use and hazardous drinking, but it is in doubt whether such marketing is a tracked online exposure."
+ },
+ {
+  "id": "S654",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Title only: Facebook and mental health are covered, but no tracked condition or linking finding is stated."
+ },
+ {
+  "id": "S655",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social support on Facebook is linked to reduced depression and anxiety symptoms."
+ },
+ {
+  "id": "S656",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use and mental health are covered with positive, negative and neutral effects, but no tracked condition is clearly measured."
+ },
+ {
+  "id": "S657",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Excessive social media use in youth is associated with anxiety, depression and psychological distress, partly through sleep quality."
+ },
+ {
+  "id": "S658",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Most studies found positive associations of problematic internet use with alcohol and cannabis use in youth."
+ },
+ {
+  "id": "S659",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety, depression and a history of abuse were identified as predisposing factors for online gaming addiction."
+ },
+ {
+  "id": "S660",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "The review analyses privacy language in scholarship on mental health apps and does not cover people with, or measures of, a tracked condition."
+ },
+ {
+  "id": "S661",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen time is associated with unfavourable psychological outcomes, but it is unclear whether it includes internet-connected use and whether a tracked condition was measured."
+ },
+ {
+  "id": "S662",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescents who self-injure used social media more than those who do not, and such use contributed to starting and worsening self-injury."
+ },
+ {
+  "id": "S663",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use, such as time spent, is linked to anxiety and depression outcomes."
+ },
+ {
+  "id": "S664",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression and social media use are covered, but the abstract describes study characteristics and does not state a synthesized finding on their association."
+ },
+ {
+  "id": "S665",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers mobile device and social media use with mental health outcomes, but the abstract names no tracked condition and reports only a sleep finding."
+ },
+ {
+  "id": "S666",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "ADHD is linked to excessive digital use (virtual alienation and digital dependence)."
+ },
+ {
+  "id": "S667",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online gambling and gaming communities are linked to gambling behavior, including some protection from excessive gambling."
+ },
+ {
+  "id": "S668",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use is linked to the development of suicidal ideation."
+ },
+ {
+  "id": "S669",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Highly visual social media is reviewed against young people's mental health, but no tracked condition is named and the findings are only called inconsistent."
+ },
+ {
+  "id": "S670",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes experiences of online forums among women with maternal mental illness, including virtual support and possible stigma reduction."
+ },
+ {
+  "id": "S671",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Young people with mental health difficulties use online forums for support, with synthesized opportunities and challenges."
+ },
+ {
+  "id": "S672",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "People with visual impairments face accessibility barriers in online information and services."
+ },
+ {
+  "id": "S673",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use by young adults with suicidal ideation is linked mostly to reduced ideation, with a few negative outcomes."
+ },
+ {
+  "id": "S674",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online peer mentorship and support groups for young people with neurodevelopmental disabilities were linked to social engagement and participation."
+ },
+ {
+  "id": "S675",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "The study rates the quality and readability of anorexia nervosa websites and reports no finding linking the condition to an online exposure or harm."
+ },
+ {
+  "id": "S676",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Children with autism are compared with typically developing peers on screen exposure, with computer, phone and video game use in the search."
+ },
+ {
+  "id": "S677",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "People with chronic diseases, including chronic pain, are linked to social support gained through social media communities."
+ },
+ {
+  "id": "S678",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Reviews whether social functioning measures used in psychosis include social media activity, with no finding linking psychosis to the exposure."
+ },
+ {
+  "id": "S679",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes how adolescents with chronic pain use YouTube videos and comments for online peer support."
+ },
+ {
+  "id": "S680",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use was often positively associated with adolescent depression and anxiety symptoms."
+ },
+ {
+  "id": "S681",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use and cyberbullying are linked to depression and suicidality among lesbian, gay and bisexual people."
+ },
+ {
+  "id": "S682",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Online in-play betting is called potentially more harmful, but the abstract does not say whether gambling problems were measured or linked."
+ },
+ {
+  "id": "S683",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes positive and negative links between social media, including cyberbullying and pro-suicide content, and youth suicide."
+ },
+ {
+  "id": "S684",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Disabled people are linked to web accessibility barriers on university and government websites."
+ },
+ {
+  "id": "S685",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "There is no abstract, and the title links Facebook use to mental health outcomes without naming a tracked condition."
+ },
+ {
+  "id": "S686",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction, high internet use and self-harm websites were related to self-harm and suicidal behaviour in young people."
+ },
+ {
+  "id": "S687",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Self-presentation on Facebook is associated with social anxiety, depression and bipolar/mania."
+ },
+ {
+  "id": "S688",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying of LGBTQ youth is linked to suicidal ideation and attempt and depression."
+ },
+ {
+  "id": "S689",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction is associated with higher rates of suicidality and non-suicidal self-injury."
+ },
+ {
+  "id": "S690",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes web accessibility barriers experienced by people with mental disorders."
+ },
+ {
+  "id": "S691",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "The review synthesizes research on the relationship between online social networking and social anxiety."
+ },
+ {
+  "id": "S692",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes how people with chronic illness experience online peer-to-peer support communities and their influence on daily life."
+ },
+ {
+  "id": "S693",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online social networking is examined against depression symptoms, with a complex and mixed relationship."
+ },
+ {
+  "id": "S694",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers social media with substance use and mental health topics in young people, but it is unclear whether any finding links a condition with use."
+ },
+ {
+  "id": "S695",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying is associated with depressive symptoms, substance use, suicidal ideation and suicide attempts in adolescents."
+ },
+ {
+  "id": "S696",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Cyberbullying was consistently related to depression, with inconsistent findings for anxiety and self-harm."
+ },
+ {
+  "id": "S697",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Internet use is linked to mental health in older adults, but the abstract does not say whether a tracked condition such as depression was measured."
+ },
+ {
+  "id": "S698",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social media use, largely for support, is linked to outcomes in chronic disease and depression."
+ },
+ {
+  "id": "S699",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidality is linked to social media use through synthesized evidence on how people at risk use platforms, including support and contagion."
+ },
+ {
+  "id": "S700",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction is associated with comorbid symptoms and disorders in adolescents and adults."
+ },
+ {
+  "id": "S701",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Describes how social networking sites are used for public health research and practice; no finding links a condition with an online exposure."
+ },
+ {
+  "id": "S702",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet use and cyberbullying correlate with self-harm, suicidal ideation and depression in young people."
+ },
+ {
+  "id": "S703",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Pathological internet use is correlated with depression, anxiety, ADHD symptoms and obsessive-compulsive symptoms."
+ },
+ {
+  "id": "S704",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms are linked to online peer-to-peer support groups, with 62.5% of the better-specified trials reporting a positive effect."
+ },
+ {
+  "id": "S705",
+  "decision": "EXCLUDE",
+  "code": "E2",
+  "reason": "Appraises the quality and readability of concussion websites; online health information is not studied as a route to harm and no tracked exposure is measured."
+ },
+ {
+  "id": "S706",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes benefits, harms and safety responses when people in suicidal distress use general-purpose AI chatbots."
+ },
+ {
+  "id": "S707",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alteration or loss of companion AI agents is associated with depressive symptoms and separation distress in users."
+ },
+ {
+  "id": "S708",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers epilepsy and unreliable social media information, but mostly analyses content, so a finding linking people with epilepsy to the exposure is in doubt."
+ },
+ {
+  "id": "S709",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "AI chatbots are assessed on responses to suicide and self-harm disclosures, but most studies used synthetic prompts, so whether people with or measures of suicidality are covered is in doubt."
+ },
+ {
+  "id": "S710",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online peer support is linked to lower self-injury frequency as well as to exposure to and reinforcement of self-injury."
+ },
+ {
+  "id": "S711",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Dementia is linked to monitoring, privacy and consent tensions from smart technologies in a synthesis of caregiver experiences."
+ },
+ {
+  "id": "S712",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Reports the prevalence of cyberbullying among autistic students and its mental health correlates."
+ },
+ {
+  "id": "S713",
+  "decision": "EXCLUDE",
+  "code": "E2",
+  "reason": "Covers surveillance technology such as CCTV for suicide prevention in physical public places, not an online exposure."
+ },
+ {
+  "id": "S714",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Phishing risks among blind, low-vision and other disabled users were found to be shaped by accessibility barriers."
+ },
+ {
+  "id": "S715",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Online support groups for people with chronic conditions were linked to social wellbeing, adjustment and possible anxiety and distress."
+ },
+ {
+  "id": "S716",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Blind and visually impaired users are linked to accessibility barriers on social media in a synthesis of 54 publications."
+ },
+ {
+  "id": "S717",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Image-based sexual abuse victimization is linked to anxiety, depression and suicidal ideation in young people."
+ },
+ {
+  "id": "S718",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Technology-facilitated gender-based violence and women with disabilities are both covered, but only some studies included disabled women and it is unclear whether any finding is reported for them."
+ },
+ {
+  "id": "S719",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Covers digital and algorithmic alert systems that flag people with mental illness, but it is in doubt whether police and health care systems count as a tracked online exposure."
+ },
+ {
+  "id": "S720",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Video gaming was associated with hearing loss or tinnitus in four of five studies that tested it."
+ },
+ {
+  "id": "S721",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Young people with language disorders are compared with peers on social media use, with barriers and facilitators identified."
+ },
+ {
+  "id": "S722",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social network use by people with intellectual disabilities is synthesized, with reported effects on inclusion and accessibility needs."
+ },
+ {
+  "id": "S723",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Web accessibility barriers are synthesized with their impact across disability groups."
+ },
+ {
+  "id": "S724",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "People with intellectual disabilities are linked to risks and benefits of social media use, including cyberbullying."
+ },
+ {
+  "id": "S725",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Smartphone overuse was related to reduced concentration and working memory, framed as cognitive decline."
+ },
+ {
+  "id": "S726",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Active use of online gambling communities is linked to at-risk or problem gambling."
+ },
+ {
+  "id": "S727",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Synthesizes deaf and hard of hearing students' social media use, with learning benefits and challenges such as privacy and inappropriate content."
+ },
+ {
+  "id": "S728",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "People with disabilities are linked to camera surveillance in their homes, but whether this is an online exposure is in doubt."
+ },
+ {
+  "id": "S729",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Teenagers with traumatic brain injury and chatroom use are both covered, but the abstract reports a lack of literature and no clear linking finding."
+ },
+ {
+  "id": "S730",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Surveillance technologies used on people with dementia or intellectual disabilities are covered, but it is in doubt whether these are an online exposure and whether the ethical debate amounts to a linking finding."
+ }
+]

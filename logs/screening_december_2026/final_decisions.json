@@ -1,0 +1,3746 @@
+{
+ "M185": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M186": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M187": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M188": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M189": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M190": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M191": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M192": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M193": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M194": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M195": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M196": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M197": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M198": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M199": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M200": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M201": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M202": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M203": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "M204": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M205": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M206": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M207": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M208": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M209": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "meta-analysis"
+ },
+ "M210": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M211": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M212": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M213": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M214": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M215": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M216": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M217": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M218": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M219": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M220": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M221": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M222": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M223": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M224": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M225": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M226": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M227": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M228": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M229": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M230": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M231": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M232": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M233": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M234": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M235": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "M236": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M237": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M238": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M239": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M240": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M241": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M242": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M243": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M244": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M245": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M246": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M247": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M248": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M249": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M250": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M251": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M252": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M253": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M254": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M255": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M256": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M257": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M258": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M259": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M260": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M261": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M262": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M263": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M264": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M265": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M266": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M267": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M268": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M269": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M270": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M271": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M272": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M273": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M274": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M275": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M276": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M277": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M278": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M279": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M280": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M281": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M282": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "M283": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M284": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M285": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M286": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M287": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M288": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M289": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M290": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M291": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M292": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M293": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M294": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M295": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M296": {
+  "decision": "TAKEN OUT",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "M297": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M298": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M299": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M300": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M301": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M302": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M303": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M304": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M305": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M306": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M307": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M308": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M309": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M310": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M311": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M312": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M313": {
+  "decision": "EXCLUDE",
+  "code": "E2",
+  "settled_at": "settled",
+  "group": "meta-analysis"
+ },
+ "M314": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M315": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M316": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M317": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M318": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M319": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M320": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M321": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M322": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M323": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M324": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M325": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M326": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M327": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M328": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M329": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M330": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "M331": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M332": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M333": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M334": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "meta-analysis"
+ },
+ "M335": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "meta-analysis"
+ },
+ "S258": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S259": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S260": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S261": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S262": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S263": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S264": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S265": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S266": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S267": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S268": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S269": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S270": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S271": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S272": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S273": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S274": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S275": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S276": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S277": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S278": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S279": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S280": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S281": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S282": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S283": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S284": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S285": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S286": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S287": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S288": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S289": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S290": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S291": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S292": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S293": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S294": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S295": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S296": {
+  "decision": "EXCLUDE",
+  "code": "E2",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S297": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S298": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S299": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S300": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S301": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S302": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S303": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S304": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S305": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S306": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S307": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S308": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S309": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S310": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S311": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S312": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S313": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S314": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S315": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S316": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S317": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S318": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S319": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S320": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S321": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S322": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S323": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S324": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S325": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S326": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S327": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S328": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S329": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S330": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S331": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S332": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S333": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S334": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S335": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S336": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S337": {
+  "decision": "TAKEN OUT",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S338": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S339": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S340": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S341": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S342": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S343": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S344": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S345": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S346": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S347": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S348": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S349": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S350": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S351": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S352": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S353": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S354": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S355": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S356": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S357": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S358": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S359": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S360": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S361": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S362": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S363": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S364": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S365": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S366": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S367": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S368": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S369": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S370": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S371": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S372": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S373": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S374": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S375": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S376": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S377": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S378": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S379": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S380": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S381": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S382": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S383": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S384": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S385": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S386": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S387": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S388": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S389": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S390": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S391": {
+  "decision": "TAKEN OUT",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S392": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S393": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S394": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S395": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S396": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S397": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S398": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S399": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S400": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S401": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S402": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S403": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S404": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S405": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S406": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S407": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S408": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S409": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S410": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S411": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S412": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S413": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S414": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S415": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S416": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S417": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S418": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S419": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S420": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S421": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S422": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S423": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S424": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S425": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S426": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S427": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S428": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S429": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S430": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S431": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S432": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S433": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S434": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S435": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S436": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S437": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S438": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S439": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S440": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S441": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S442": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S443": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S444": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S445": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S446": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S447": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S448": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S449": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S450": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S451": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S452": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S453": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S454": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S455": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S456": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S457": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S458": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S459": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S460": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S461": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S462": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S463": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S464": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S465": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S466": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S467": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S468": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S469": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S470": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S471": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S472": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S473": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S474": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S475": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S476": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S477": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S478": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S479": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S480": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S481": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S482": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S483": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S484": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S485": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S486": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S487": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S488": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S489": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S490": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S491": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S492": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S493": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S494": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S495": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S496": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S497": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S498": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S499": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S500": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S501": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S502": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S503": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S504": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S505": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S506": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S507": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S508": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S509": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S510": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S511": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S512": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S513": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S514": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S515": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S516": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S517": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S518": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S519": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S520": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S521": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S522": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S523": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S524": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S525": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S526": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S527": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S528": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S529": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S530": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S531": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S532": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S533": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S534": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S535": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S536": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S537": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S538": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S539": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S540": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S541": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S542": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S543": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S544": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S545": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S546": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S547": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S548": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S549": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S550": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S551": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S552": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S553": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S554": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S555": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S556": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S557": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S558": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S559": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S560": {
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S561": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S562": {
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S563": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S564": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S565": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S566": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S567": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S568": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S569": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S570": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S571": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S572": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S573": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S574": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S575": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S576": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S577": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S578": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S579": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S580": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S581": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S582": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S583": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S584": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S585": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S586": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S587": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S588": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S589": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S590": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S591": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S592": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S593": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S594": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S595": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S596": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S597": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S598": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S599": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S600": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S601": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S602": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S603": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S604": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S605": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S606": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S607": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S608": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S609": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S610": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S611": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S612": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S613": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S614": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S615": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S616": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S617": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S618": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S619": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S620": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S621": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S622": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S623": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S624": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S625": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S626": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S627": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S628": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S629": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S630": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S631": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S632": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S633": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S634": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S635": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S636": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S637": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S638": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S639": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S640": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S641": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S642": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S643": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S644": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S645": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S646": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S647": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S648": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S649": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S650": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S651": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S652": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S653": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S654": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S655": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S656": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S657": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S658": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S659": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S660": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S661": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S662": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S663": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S664": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S665": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S666": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S667": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S668": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S669": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S670": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S671": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S672": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S673": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S674": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S675": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S676": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S677": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S678": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S679": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S680": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S681": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S682": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S683": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S684": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S685": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S686": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S687": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S688": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S689": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S690": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S691": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S692": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S693": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S694": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S695": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S696": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S697": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S698": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S699": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S700": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S701": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S702": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S703": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S704": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S705": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S706": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S707": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S708": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S709": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S710": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S711": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S712": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S713": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S714": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S715": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S716": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S717": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S718": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S719": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S720": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S721": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S722": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S723": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S724": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S725": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S726": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S727": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "first screen",
+  "group": "systematic review"
+ },
+ "S728": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ },
+ "S729": {
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "settled_at": "full text check",
+  "group": "systematic review"
+ },
+ "S730": {
+  "decision": "INCLUDE",
+  "code": null,
+  "settled_at": "settled",
+  "group": "systematic review"
+ }
+}

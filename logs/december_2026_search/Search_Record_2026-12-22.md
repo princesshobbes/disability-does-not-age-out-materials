@@ -78,7 +78,7 @@ The last six Consensus searches (600 results) turned up two new systematic revie
 
 ## What has not been done
 
-- None of the new reviews has been through the blind screening. The 32 on the map and the 636 on the long list are not counted in the umbrella review.
+- The new reviews had not been screened when this record was written. All 668 (the 32 on the map and the 636 on the long list) were screened on December 22 and 23, 2026; the decisions are in `logs/screening_december_2026/`. They are not counted in the umbrella review yet.
 - Of the 90 included reviews that were extracted from the abstract alone, 20 now have a full text. Their extraction has not been redone.
 - Scite's check for editorial notices has not been run on the new records. Crossref and OpenAlex were used instead.
 - Three questions of scope are open: tobacco and vaping content on social media; bias or ableism in AI models and hiring tools; and gambling or compulsive buying studied in general and not only online. Records on these are marked Unclear.

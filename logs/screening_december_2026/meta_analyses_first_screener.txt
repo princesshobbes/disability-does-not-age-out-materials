@@ -1,0 +1,151 @@
+M185|UNCLEAR||No abstract; the title suggests crisis-related digital media exposure linked to youth mental health, but the condition measured and the online exposure are not specified.
+M186|INCLUDE||Pools the correlation between cybervictimization and self-injurious thoughts and behaviors in sexual and gender minority samples.
+M187|EXCLUDE|E4|Pools RCTs of therapeutic chatbots tested as treatment for depressive symptoms in college students.
+M188|INCLUDE||Pools associations between adverse childhood experiences and internet, gaming, phone, social media and short-video addiction.
+M189|INCLUDE||Pools the association between general digital smart device use and depression in older adults.
+M190|UNCLEAR||Pools screen time with depression in university students, but the abstract does not say whether screen time includes internet-connected use.
+M191|UNCLEAR||Pools experiments on digital technology exposure and cognition in older adults; in doubt whether cognition here measures cognitive decline and whether the technology is ordinary online use.
+M192|UNCLEAR||Pools total screen time with depression and anxiety in university students, but the abstract does not say whether screen time includes internet-connected use.
+M193|INCLUDE||Pools the odds ratio between cyberbullying and suicidality.
+M194|INCLUDE||Pools longitudinal associations of social media use with depression, self-injurious thoughts and substance use in children and adolescents.
+M195|UNCLEAR||Pools digital screen exposure with migraine or headache; in doubt whether the pooled exposure includes internet-connected use and whether migraine/headache falls under a tracked condition.
+M196|UNCLEAR||Compares screen and computer time in children with and without ADHD, but the abstract does not say whether the screen use was internet-connected.
+M197|INCLUDE||Pools correlations of doomscrolling with anxiety, depression and psychological distress.
+M198|UNCLEAR||Pools screen-based digital media use with anxiety in youth, but the abstract does not say which screens were covered or whether they were internet-connected.
+M199|UNCLEAR||Pools escapism in gaming with depression, anxiety and gaming disorder; in doubt whether escapism, a gaming motive, counts as the online exposure linked to the condition.
+M200|INCLUDE||Synthesizes the relation between nomophobia (problematic smartphone attachment) and depression, with a null regression finding.
+M201|INCLUDE||Pools the association between social media addiction and depression, with sleep quality as mediator.
+M202|INCLUDE||Pools a structural model linking social anxiety and fear of negative evaluation to smartphone addiction.
+M203|UNCLEAR||Covers ADHD content and misinformation on TikTok and self-diagnosis, but the abstract reports no pooled result and leaves in doubt whether a synthesized finding links ADHD to the exposure.
+M204|INCLUDE||Pools indirect associations between exposure to alcohol content on social media and alcohol use.
+M205|UNCLEAR||Pools social media use with worse mental health in school students, but the abstract does not say whether a tracked condition or symptom was measured.
+M206|UNCLEAR||Pools parasocial engagement with social media influencers and negative mental health outcomes, but the abstract does not name a tracked condition among them.
+M207|INCLUDE||Links problematic smartphone use with ADHD symptoms, and with depression and anxiety in clinical ADHD samples.
+M208|INCLUDE||Synthesizes anxiety and depression as risk factors for online gaming addiction in adolescents.
+M209|EXCLUDE|E3|Pools quality scores of chronic disease videos on social media; no finding links people with a condition to the exposure.
+M210|UNCLEAR||Pools screen time with depression and anxiety in children during COVID-19, but the abstract does not say whether screen time includes internet-connected use.
+M211|UNCLEAR||Pools excess screen time with depression and anxiety in Arab youth, but the abstract does not say whether screen time includes internet-connected use.
+M212|UNCLEAR||Pools screen time with ADHD risk, including an interactive digital media subgroup, but it is not stated whether that media was internet-connected.
+M213|INCLUDE||Pools experiments on idealized Instagram and Facebook content and poorer body image, with appearance comparison as pathway.
+M214|INCLUDE||Pools the odds of depressive symptoms among people with problematic social media use.
+M215|INCLUDE||Pools the association between social media use and body dissatisfaction in adolescents.
+M216|INCLUDE||Pools problematic social media use and time on social media with psychological distress.
+M217|INCLUDE||Pools social media use with suicidal ideation, self-harm and suicide attempt in youth.
+M218|UNCLEAR||Pools digital exclusion with dementia and cognitive scores, but the abstract does not define digital exclusion, so it is in doubt whether it measures internet use or accessibility barriers.
+M219|INCLUDE||Pools the correlation between social media use and appearance anxiety, a body image disturbance measure.
+M220|INCLUDE||Pools the correlation between social media use and orthorexia nervosa symptoms, a disordered eating condition.
+M221|INCLUDE||Pools the association between young people's problematic gaming, social media or internet use and parents' psychological distress.
+M222|INCLUDE||Pools internet and screen time with depression and anxiety in adolescents.
+M223|INCLUDE||Pools problematic social media use with depressive symptoms in rural adolescents.
+M224|UNCLEAR||Pools social isolation and digital exclusion with depression and cognitive decline, but digital exclusion is not defined and seems pooled together with offline isolation.
+M225|INCLUDE||Pools internet addiction with depression, anxiety, ADHD and OCD in youth.
+M226|EXCLUDE|E4|Pools RCTs of mental health apps evaluated for efficacy as treatment.
+M227|UNCLEAR||Synthesizes social media's influence on mental health, but the abstract names no tracked condition and no specific pooled link.
+M228|INCLUDE||Pools exposure to digital alcohol marketing with alcohol use and binge drinking.
+M229|INCLUDE||Pools internet addiction with self-injury in both directions.
+M230|INCLUDE||Pools internet addiction with depression, anxiety and stress.
+M231|INCLUDE||Pools the correlation between childhood maltreatment and problematic smartphone use.
+M232|UNCLEAR||No abstract; the title links dating app use to psychological health, but does not say whether a tracked condition was measured.
+M233|UNCLEAR||Pools social media abstinence experiments on mental health, but the abstract does not say whether outcomes go beyond wellbeing to a tracked condition.
+M234|INCLUDE||No abstract, but the title states a meta-analysis of the relation between body dissatisfaction and social media use.
+M235|UNCLEAR||Links excessive social media use to neurotransmitters and vulnerability to depression and anxiety, but it is in doubt whether condition measures were synthesized or anything was pooled.
+M236|INCLUDE||Pools digital addiction with suicidality, depression, anxiety and substance use in youth.
+M237|INCLUDE||No abstract, but the title states a meta-analysis of problematic internet use in people with psychiatric disorders.
+M238|INCLUDE||Pools the correlation between internet gaming disorder and depression in adolescents.
+M239|INCLUDE||Pools experiments on body-ideal and body-positive social media content and body satisfaction, a body image measure.
+M240|UNCLEAR||Reanalyzes social media reduction experiments on mental health outcomes, but the abstract does not say whether a tracked condition or symptom was measured.
+M241|INCLUDE||Pools the correlation between internet addiction and non-suicidal self-injury in adolescents.
+M242|INCLUDE||Pools parental phubbing (parents' smartphone use around children) with children's affective symptoms.
+M243|INCLUDE||Pools social media addiction with psychological distress, including depression and anxiety symptoms.
+M244|EXCLUDE|E1|Pools gaming disorder with trait impulsivity, a personality trait and not a tracked condition.
+M245|EXCLUDE|E1|Pools internet-use-disorder symptoms with loneliness only, which does not count as a tracked condition on its own.
+M246|INCLUDE||Pools the correlation between psychological distress and internet addiction.
+M247|EXCLUDE|E3|Pools only the prevalence of nomophobia in general samples, with no analysis linking it to a tracked condition.
+M248|INCLUDE||Pools parental affective disorders with internet, smartphone, social media and gaming addiction in offspring.
+M249|INCLUDE||Synthesizes, with a focused meta-analysis, social media misinformation and increased anxiety and depression during the pandemic.
+M250|INCLUDE||Pools youth social media use with internalizing disorders such as anxiety and depression.
+M251|INCLUDE||Pools video gaming time with mental health indicators that include depression and anxiety.
+M252|UNCLEAR||Pools screen time with later depression in adolescents, but the abstract does not say whether screen time includes internet-connected use.
+M253|INCLUDE||Pools internet-related behavioral addictions (social media, internet, smartphone, gaming) with mental health problems.
+M254|INCLUDE||Pools internet addiction with depressive symptoms in adolescents.
+M255|INCLUDE||Reports anxiety and depression as correlates of mobile phone addiction in Chinese college students.
+M256|INCLUDE||Pools problematic internet use with non-suicidal self-injury in Chinese adolescents.
+M257|INCLUDE||Pools problematic internet use with suicidal ideation, plans and attempts.
+M258|INCLUDE||Pools cyberbullying with self-injurious behavior and suicidal ideation.
+M259|INCLUDE||Pools experiments in which reducing social media use lowered depression, linking the exposure to the condition.
+M260|INCLUDE||Pools internet addiction with social appearance anxiety, a social anxiety and body image measure.
+M261|INCLUDE||Pools social media use with anxiety disorders in adolescents.
+M262|UNCLEAR||The title claims effects of fake news on mental health, but the abstract names no tracked condition and reports only motives for sharing, so R1 and R3 are in doubt.
+M263|INCLUDE||Pools factors associated with internet addiction, including depression and khat chewing, in Ethiopian students.
+M264|INCLUDE||Pools the correlation between social media and body dysmorphia.
+M265|INCLUDE||Pools internet addiction prevalence and synthesizes depression and anxiety as correlates among adults in India.
+M266|INCLUDE||Pools parental phubbing (parents' phone use) with adolescents' depressive symptoms.
+M267|INCLUDE||Pools childhood maltreatment with internet addiction.
+M268|UNCLEAR||Pools screen exposure with autism in both directions, but the abstract does not say whether screen exposure includes internet-connected use.
+M269|INCLUDE||Pools childhood trauma with cyberbullying in Chinese students.
+M270|INCLUDE||Mini meta-analyses compare depression and anxiety between players with internet gaming disorder and regular players.
+M271|INCLUDE||Pools exposure to and posting of alcohol content on social media with alcohol consumption and problem drinking.
+M272|INCLUDE||Pools active and passive social media use with mental health outcomes including anxiety symptoms.
+M273|INCLUDE||Pools internet addiction with depression and anxiety in medical students.
+M274|INCLUDE||Pools depression and internet addiction in adolescents in both directions.
+M275|INCLUDE||Pools being phubbed (others' disruptive smartphone use) with depression and smartphone addiction.
+M276|UNCLEAR||Pools longitudinal risk factors for internet gaming disorder, but the abstract does not say whether a tracked condition such as depression is among the 34 factors.
+M277|INCLUDE||Pools screen use, including smartphones and social media, with autism.
+M278|UNCLEAR||Pools screen time with ADHD in children, but the abstract does not say whether screen time includes internet-connected use.
+M279|INCLUDE||Pools social media use with alcohol, drug and tobacco use and gambling in adolescents.
+M280|INCLUDE||Pools nomophobia (problematic smartphone attachment) with anxiety.
+M281|INCLUDE||Pools child abuse, a trauma exposure, with internet addiction.
+M282|EXCLUDE|E5|Covers social media and women's body image, but the analysis described is of publication years, authors and keywords, with no pooled effect.
+M283|INCLUDE||Pools the correlation between students' anxiety and internet use disorder.
+M284|UNCLEAR||Pools screen time and sedentary behavior with depression and anxiety in college students, but the abstract does not say whether screen time includes internet-connected use.
+M285|UNCLEAR||The title claims a meta-analysis of social media and youth mental health, but the abstract reports no tracked condition, method or finding.
+M286|INCLUDE||Pools internet addiction with suicidal behavior, drinking and smoking.
+M287|INCLUDE||Pools social networking site use with mental illness, including depression, suicidal ideation, schizophrenia/mania and ADHD.
+M288|UNCLEAR||Pools social media use and media addiction with adolescent ill-being, but the abstract does not say whether ill-being measures a tracked condition.
+M289|INCLUDE||Pools screen media, with smartphones and social media examined separately, and suicidal ideation and other mental health outcomes.
+M290|INCLUDE||Synthesizes smartphone addiction with anxiety and depression in Asian medical students.
+M291|INCLUDE||No abstract, but the title states a meta-analysis of social media use with depression and anxiety.
+M292|INCLUDE||Pools online social support on social networking sites with depression in adolescents.
+M293|INCLUDE||Pools risk factors for gaming disorder, including depression and anxiety.
+M294|UNCLEAR||Pools screen time with depression risk in cohort studies, but the abstract does not say whether screen time includes internet-connected use.
+M295|EXCLUDE|E1|Pools smartphone addiction with Eysenck's personality traits only, which are not tracked conditions.
+M296|INCLUDE||Pools technology addiction with sleep disturbance and inactivity among psychiatric patients.
+M297|INCLUDE||Pools social anxiety with mobile phone addiction.
+M298|INCLUDE||Pools risk factors for internet gaming disorder, including anxiety, depression and hyperactivity/inattention.
+M299|INCLUDE||Pools smartphone addiction with depression and anxiety.
+M300|INCLUDE||Meta-analysis links time spent on social media with stress, anxiety and depression.
+M301|INCLUDE||Substance use is linked to cyber aggression perpetration by a pooled correlation.
+M302|EXCLUDE|E1|Internet addiction is linked only to personality traits, which are not a tracked condition.
+M303|INCLUDE||Pooled correlations link number of social network site friends with anxiety, depression and social anxiety.
+M304|INCLUDE||Pooled rate of depression and depressive symptom severity in people with internet gaming disorder.
+M305|EXCLUDE|E4|Tests efficacy of unguided internet-delivered CBT for depression and anxiety, a clinical treatment delivered online.
+M306|INCLUDE||Pooled correlation links social media use with depression in adolescents.
+M307|UNCLEAR||Online game addiction is linked to unspecified subjective health outcomes, so it is in doubt whether a tracked condition was synthesized and whether anything was pooled.
+M308|EXCLUDE|E3|Pooled prevalence of gaming disorder in general samples with no analysis of a tracked condition.
+M309|INCLUDE||Pooled correlation links problematic internet use with depression in adolescents.
+M310|INCLUDE||Pooled correlation links smartphone addiction with depression in adolescents.
+M311|INCLUDE||Pooled correlation links social media use with substance use in adolescents.
+M312|EXCLUDE|E1|Pools treatment efficacy for internet addiction, sex addiction and compulsive buying, with no tracked condition analysed; gambling and substance use disorders serve only as comparisons in discussion.
+M313|UNCLEAR||Sexting is linked to anxiety/depression and substance use, but it is in doubt whether sexting in general counts as a tracked exposure such as image-based abuse or sexual exploitation.
+M314|INCLUDE||Pooled correlation links social networking site use with self-reported depressive symptoms.
+M315|UNCLEAR||Social networking site use is linked to negative indicators of mental health, but the abstract does not say whether these are tracked conditions.
+M316|INCLUDE||Pooled odds ratios link internet addiction with suicidal ideation, planning and attempts.
+M317|INCLUDE||Pooled correlations link alcohol-related social media engagement with alcohol consumption and alcohol-related problems.
+M318|UNCLEAR||No abstract; the title links smartphone addiction with mental health but does not say whether a tracked condition was measured.
+M319|EXCLUDE|E3|Pooled prevalence of internet gaming disorder in general adolescent samples with no analysis of a tracked condition.
+M320|INCLUDE||Cumulative correlations link depression with internet addiction, problematic use and deficient self-regulation.
+M321|INCLUDE||Meta-analytic path analysis links anxiety and depression with internet addiction in adolescents.
+M322|INCLUDE||Meta-analysis links problematic gaming with depression, anxiety and OCD.
+M323|INCLUDE||Pooled finding links internet addiction with depression in Iranian users.
+M324|INCLUDE||Pooled correlation links time spent on social networking sites with depression.
+M325|INCLUDE||Pooled correlations link video game use with depressive symptoms and attention deficit symptoms.
+M326|INCLUDE||Pooled odds ratios link internet addiction with alcohol abuse, ADHD, depression and anxiety.
+M327|INCLUDE||Pooled correlation links internet addiction with internalizing problems, defined to include depression and anxiety.
+M328|INCLUDE||Meta-analysis reports a small effect of depression on internet addiction in Chinese college students.
+M329|UNCLEAR||Pathological gaming is pooled with comorbid mental health problems, but the abstract does not say whether these are tracked conditions.
+M330|UNCLEAR||No abstract; the title suggests disability and digital accessibility, but whether online barriers were pooled and linked to disability is in doubt.
+M331|INCLUDE||Pooled experiments link restricting ordinary social media use with changes in depressive symptoms, anxiety symptoms and body image.
+M332|INCLUDE||Meta-analysis links smartphone use, including nocturnal use, with self-injury and suicidal behaviours.
+M333|INCLUDE||Pooled correlations link social media use with depression and anxiety symptoms in young people.
+M334|INCLUDE||Pooled rates of smartphone ownership and internet use among adults with psychiatric disorders, compared with national data.
+M335|UNCLEAR||Pooled daily screen time in children with autism, ADHD and cerebral palsy, but the abstract does not say whether screen time includes internet-connected use.

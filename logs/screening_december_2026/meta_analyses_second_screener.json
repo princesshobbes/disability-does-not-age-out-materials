@@ -1,0 +1,908 @@
+[
+ {
+  "id": "M185",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "With no abstract, the title leaves in doubt which conditions were measured and whether the crisis-related media exposure was online."
+ },
+ {
+  "id": "M186",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Self-injurious thoughts and behaviors are linked to cybervictimization in sexual and gender minority samples by a pooled correlation."
+ },
+ {
+  "id": "M187",
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "reason": "It pools randomized trials of therapy chatbots tested as treatment for depressive symptoms."
+ },
+ {
+  "id": "M188",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adverse childhood experiences are linked to five forms of digital addiction by pooled correlations."
+ },
+ {
+  "id": "M189",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression in older adults is linked to digital smart device use by a pooled inverse association."
+ },
+ {
+  "id": "M190",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression is pooled against screen time, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "M191",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Cognition in older adults is pooled against digital technology provision or training, but it is in doubt whether this is cognitive decline and whether it is ordinary online use."
+ },
+ {
+  "id": "M192",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression and anxiety are pooled against total screen time, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "M193",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidality and cyberbullying are linked by a pooled odds ratio."
+ },
+ {
+  "id": "M194",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression, self-injurious thoughts and substance use are linked to social media use by pooled longitudinal correlations."
+ },
+ {
+  "id": "M195",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Migraine and headache are pooled against digital screen exposure, but the abstract does not say whether the pooled exposure includes internet-connected use."
+ },
+ {
+  "id": "M196",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "ADHD is compared with typical development on screen and computer time, but the abstract does not say whether that includes internet-connected use."
+ },
+ {
+  "id": "M197",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety, depression and psychological distress are linked to doomscrolling by pooled correlations."
+ },
+ {
+  "id": "M198",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Anxiety is pooled against screen-based digital media use, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "M199",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression and anxiety are pooled against escapism in gaming, but it is in doubt whether escapism, a gaming motive, counts as the tracked exposure."
+ },
+ {
+  "id": "M200",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is analysed against moderate to severe nomophobia, a form of problematic phone use, with a null result."
+ },
+ {
+  "id": "M201",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and social media addiction are linked by a pooled correlation, partly mediated by sleep quality."
+ },
+ {
+  "id": "M202",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social anxiety is linked to smartphone addiction as the pooled indirect path from fear of negative evaluation."
+ },
+ {
+  "id": "M203",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "ADHD and TikTok content including misinformation are covered, but it is in doubt whether anything was pooled or whether a finding links the condition to the exposure."
+ },
+ {
+  "id": "M204",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol use is linked to exposure to alcohol content on social media by pooled indirect effects."
+ },
+ {
+  "id": "M205",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use is pooled against worse mental health, but the abstract does not say which conditions or symptoms were measured."
+ },
+ {
+  "id": "M206",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Parasocial engagement with influencers is pooled against negative mental health outcomes, but no tracked condition is named and the exposure is in doubt."
+ },
+ {
+  "id": "M207",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "ADHD is linked to problematic smartphone use, with associations to depression and anxiety among ADHD samples."
+ },
+ {
+  "id": "M208",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety and depression are synthesized as risk factors for online gaming addiction."
+ },
+ {
+  "id": "M209",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Pools quality scores of chronic disease videos on social media, with no finding linking having a chronic disease to the exposure or a harm."
+ },
+ {
+  "id": "M210",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are pooled in association with screen time, including problematic use of electronic devices."
+ },
+ {
+  "id": "M211",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression and anxiety are pooled against screen time, but the abstract does not say whether screen time includes internet-connected use."
+ },
+ {
+  "id": "M212",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "ADHD is pooled against screen time including interactive digital media, but it is in doubt whether that covers internet-connected use."
+ },
+ {
+  "id": "M213",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Body image disturbance is linked to idealized Instagram and Facebook content and appearance comparison by a pooled effect."
+ },
+ {
+  "id": "M214",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms are linked to problematic social media use by a pooled odds ratio."
+ },
+ {
+  "id": "M215",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Body dissatisfaction (body image disturbance) is pooled in association with social media use."
+ },
+ {
+  "id": "M216",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Psychological distress is linked to problematic social media use and time on social media by pooled correlations."
+ },
+ {
+  "id": "M217",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidal ideation, self-harm and suicide attempts are linked to social media use by pooled odds ratios."
+ },
+ {
+  "id": "M218",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Dementia and cognitive decline are pooled against digital exclusion, but it is in doubt whether digital exclusion counts as a tracked online exposure."
+ },
+ {
+  "id": "M219",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Appearance anxiety and social media use are linked by a pooled correlation."
+ },
+ {
+  "id": "M220",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Orthorexia nervosa symptoms and social media use are linked by a small pooled correlation."
+ },
+ {
+  "id": "M221",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Parents' psychological distress is linked to young people's problematic digital technology use by a pooled correlation."
+ },
+ {
+  "id": "M222",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are linked to internet and screen time by pooled odds ratios."
+ },
+ {
+  "id": "M223",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms are pooled in association with problematic social media use among rural adolescents."
+ },
+ {
+  "id": "M224",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression and cognitive decline are pooled, but it is in doubt whether digital exclusion is a tracked online exposure and whether it was pooled apart from social isolation."
+ },
+ {
+  "id": "M225",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internet addiction is pooled in association with depression, anxiety, ADHD and OCD."
+ },
+ {
+  "id": "M226",
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "reason": "Pools the efficacy of mental health apps tested as treatment in RCTs, with persuasive design studied only as a feature of those apps."
+ },
+ {
+  "id": "M227",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media is synthesized against mental health outcomes, but the abstract names no tracked condition and gives no specific linking result."
+ },
+ {
+  "id": "M228",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol use and binge drinking are linked to exposure to digital alcohol marketing content by pooled odds ratios."
+ },
+ {
+  "id": "M229",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Self-injury is pooled in association with internet addiction in both directions."
+ },
+ {
+  "id": "M230",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are linked to internet addiction by pooled correlations."
+ },
+ {
+  "id": "M231",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Childhood maltreatment and problematic smartphone use are linked by a pooled correlation."
+ },
+ {
+  "id": "M232",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "With no abstract, the title leaves in doubt which psychological health measures were pooled and whether dating app use is a tracked exposure."
+ },
+ {
+  "id": "M233",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media abstinence experiments are pooled against mental health or well-being, but the abstract does not say whether a tracked condition was among the outcomes."
+ },
+ {
+  "id": "M234",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "The title states a meta-analysis of the relationship between body dissatisfaction and social media use."
+ },
+ {
+  "id": "M235",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Excessive social media use is tied to vulnerability to depression and anxiety, but it is in doubt whether anything was pooled and whether the link is a synthesized finding."
+ },
+ {
+  "id": "M236",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression, anxiety, suicidal tendencies and substance use are linked to digital addiction by pooled odds ratios."
+ },
+ {
+  "id": "M237",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "The title covers problematic internet use in people with psychiatric disorders, but with no abstract the linking finding cannot be confirmed."
+ },
+ {
+  "id": "M238",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent depression and internet gaming disorder are linked by a pooled correlation."
+ },
+ {
+  "id": "M239",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Body image and body satisfaction are linked to body-ideal and body-positive social media content by pooled experimental effects."
+ },
+ {
+  "id": "M240",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media reduction is pooled against mental health outcomes, but the abstract does not say whether these include a tracked condition such as depression or anxiety."
+ },
+ {
+  "id": "M241",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Non-suicidal self-injury and internet addiction are linked by a pooled correlation."
+ },
+ {
+  "id": "M242",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Children's affective symptoms are pooled against parental phubbing, but it is in doubt whether a parent's phone use during interaction is a tracked online exposure."
+ },
+ {
+  "id": "M243",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Psychological distress, including depression and anxiety symptoms, is pooled in association with social media addiction."
+ },
+ {
+  "id": "M244",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Gaming disorder is linked only to trait impulsivity, a personality trait and not a tracked condition."
+ },
+ {
+  "id": "M245",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Internet-use-disorder symptoms are linked only to loneliness, which does not count as a tracked condition on its own."
+ },
+ {
+  "id": "M246",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Psychological distress and internet addiction are linked by a pooled positive correlation."
+ },
+ {
+  "id": "M247",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "It pools the prevalence of nomophobia in general samples with no analysis linking it to a tracked condition."
+ },
+ {
+  "id": "M248",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Parental affective disorders are linked to digital addiction in offspring by a pooled correlation."
+ },
+ {
+  "id": "M249",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety and depression are linked to misinformation on social media in a review with a focused meta-analysis."
+ },
+ {
+  "id": "M250",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Youth internalizing disorders such as anxiety and depression are meta-analysed against social media use, with a null result."
+ },
+ {
+  "id": "M251",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Negative mental health indicators including depression and anxiety are pooled against video gaming time, with a null result."
+ },
+ {
+  "id": "M252",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression is pooled against screen time, but the abstract does not say whether screen time includes internet-connected use."
+ },
+ {
+  "id": "M253",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Mental health problems are linked to internet-related behavioral addictions by a pooled association."
+ },
+ {
+  "id": "M254",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms and internet addiction are linked by a pooled association, partly mediated by daytime sleepiness."
+ },
+ {
+  "id": "M255",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety and depression are reported as correlated factors of mobile phone addiction in the meta-analysis."
+ },
+ {
+  "id": "M256",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Non-suicidal self-injury and problematic internet use are linked by a pooled odds ratio."
+ },
+ {
+  "id": "M257",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidal ideation, plans and attempts are linked to problematic internet use by pooled odds ratios."
+ },
+ {
+  "id": "M258",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Self-harm and suicidal ideation are linked to cyberbullying by pooled odds ratios."
+ },
+ {
+  "id": "M259",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms are linked to social media use through the pooled effect of reducing or stopping that use."
+ },
+ {
+  "id": "M260",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social appearance anxiety and internet addiction are linked by a pooled medium effect size."
+ },
+ {
+  "id": "M261",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent anxiety disorders and social media use are linked by a pooled adjusted odds ratio."
+ },
+ {
+  "id": "M262",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Fake news sharing on social media is covered, but the abstract names no condition and reports no pooled mental health finding despite its title."
+ },
+ {
+  "id": "M263",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and khat use are linked to internet addiction in the pooled analysis of associated factors."
+ },
+ {
+  "id": "M264",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Body dysmorphia and social media are linked by a meta-analysed correlation."
+ },
+ {
+  "id": "M265",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are reported as correlates of internet addiction in the synthesis of Indian adult studies."
+ },
+ {
+  "id": "M266",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Adolescent depressive symptoms are pooled against parental phubbing, but it is in doubt whether a parent's phone use during interaction is a tracked online exposure."
+ },
+ {
+  "id": "M267",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Childhood maltreatment (trauma exposure) is pooled in association with internet addiction."
+ },
+ {
+  "id": "M268",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Autism is linked to screen exposure in pooled results, but the abstract does not say whether screen time includes internet-connected use."
+ },
+ {
+  "id": "M269",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Childhood trauma and cyberbullying are linked by a pooled correlation."
+ },
+ {
+  "id": "M270",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are compared between players with internet gaming disorder and regular players in small meta-analyses."
+ },
+ {
+  "id": "M271",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol consumption and problem drinking are linked to exposure to and posting of alcohol content on social networking sites by pooled estimates."
+ },
+ {
+  "id": "M272",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Symptoms of anxiety are pooled in association with active social media use."
+ },
+ {
+  "id": "M273",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are linked to internet addiction in medical students by meta-analysed correlations."
+ },
+ {
+  "id": "M274",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent depression and internet addiction are linked in both directions by pooled estimates."
+ },
+ {
+  "id": "M275",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression is pooled against being phubbed, but it is in doubt whether another person's phone use in company is a tracked online exposure."
+ },
+ {
+  "id": "M276",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Predictors of internet gaming disorder are pooled, but the abstract does not say whether a tracked condition is among the 34 factors."
+ },
+ {
+  "id": "M277",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Autism is linked to screen time by a pooled effect, with smartphones and social media analysed as screen types."
+ },
+ {
+  "id": "M278",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "ADHD is pooled against screen time, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "M279",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol, drug and tobacco use and gambling are linked to social media use by pooled odds ratios."
+ },
+ {
+  "id": "M280",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety is pooled in correlation with nomophobia, a form of problematic smartphone use."
+ },
+ {
+  "id": "M281",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Child abuse (trauma exposure) is pooled in correlation with internet addiction."
+ },
+ {
+  "id": "M282",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Women's body image and social media use are covered, but the methods look bibliographic and it is in doubt whether any linking finding was pooled."
+ },
+ {
+  "id": "M283",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Students' anxiety is pooled in correlation with internet use disorder."
+ },
+ {
+  "id": "M284",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Depression and anxiety are pooled against screen time, but the abstract does not say whether it includes internet-connected use."
+ },
+ {
+  "id": "M285",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "The title claims a meta-analysis of social media and mental health, but the abstract gives only background and no condition measure or finding."
+ },
+ {
+  "id": "M286",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidal behavior, drinking and smoking are linked to internet addiction disorder by pooled estimates."
+ },
+ {
+  "id": "M287",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression, suicidal ideation, schizophrenia/mania and ADHD are linked to social networking site use by pooled correlations."
+ },
+ {
+  "id": "M288",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social media use and media addiction are pooled against ill-being, but the abstract does not say whether ill-being means a tracked condition or symptom."
+ },
+ {
+  "id": "M289",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidal ideation and other mental health outcomes are pooled against screen media including smartphones and social media, with a null result."
+ },
+ {
+  "id": "M290",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety and depression are linked to smartphone addiction among Asian medical students in the synthesis."
+ },
+ {
+  "id": "M291",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "No abstract, but the title states a meta-analysis of associations between social media use and depression and anxiety."
+ },
+ {
+  "id": "M292",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent depression is pooled against online social support from social networking sites, with a small non-significant correlation."
+ },
+ {
+  "id": "M293",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are pooled as risk factors for (internet) gaming disorder."
+ },
+ {
+  "id": "M294",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Screen time is pooled as a predictor of depression, but the abstract does not say whether it includes internet-connected use or is television only."
+ },
+ {
+  "id": "M295",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Smartphone addiction is pooled only against Eysenck's personality traits, which are not a tracked condition."
+ },
+ {
+  "id": "M296",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Technology addiction is studied among psychiatric patients, but the pooled link is with sleep and inactivity, so it is in doubt whether any finding links the condition to the exposure or gives its prevalence."
+ },
+ {
+  "id": "M297",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Social anxiety and mobile phone addiction are linked by a pooled positive correlation."
+ },
+ {
+  "id": "M298",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety, depression and hyperactivity/inattention are synthesized as possible risk factors for internet gaming disorder."
+ },
+ {
+  "id": "M299",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are linked to smartphone addiction by pooled relationships."
+ },
+ {
+  "id": "M300",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety, depression and stress are linked to time spent on social media in the meta-analysis."
+ },
+ {
+  "id": "M301",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Substance use is linked to perpetrating cyber aggression by a pooled correlation."
+ },
+ {
+  "id": "M302",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Internet addiction is pooled only against personality traits, which are not a tracked condition."
+ },
+ {
+  "id": "M303",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Anxiety, depression and social anxiety are pooled against number of social network site friends, a measure of social media use."
+ },
+ {
+  "id": "M304",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is linked to internet gaming disorder by a pooled rate of comorbid depression."
+ },
+ {
+  "id": "M305",
+  "decision": "EXCLUDE",
+  "code": "E4",
+  "reason": "It evaluates the efficacy of unguided internet-delivered CBT for depression and anxiety."
+ },
+ {
+  "id": "M306",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent depression and social media use are linked by a small pooled correlation."
+ },
+ {
+  "id": "M307",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Online game addiction is linked to subjective health outcomes and psychopathological symptoms, but no tracked condition is named and it is unclear what was pooled."
+ },
+ {
+  "id": "M308",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "Pools general population prevalence of gaming disorder with no analysis of a tracked condition."
+ },
+ {
+  "id": "M309",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent depression and problematic internet use are linked by a pooled correlation."
+ },
+ {
+  "id": "M310",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and smartphone addiction in adolescents are linked by a pooled correlation."
+ },
+ {
+  "id": "M311",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Adolescent substance use is pooled in correlation with social media use."
+ },
+ {
+  "id": "M312",
+  "decision": "EXCLUDE",
+  "code": "E1",
+  "reason": "Pools treatment efficacy for internet addiction, sex addiction and compulsive buying; no tracked condition is analysed, with gambling and substance use disorders only as outside comparators."
+ },
+ {
+  "id": "M313",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Sexting is pooled against anxiety/depression and substance use, but it is in doubt whether sexting in general counts as a tracked online exposure."
+ },
+ {
+  "id": "M314",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive symptoms and social networking site use are linked by a pooled correlation."
+ },
+ {
+  "id": "M315",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Social networking site use is pooled against negative indicators of mental health, but the abstract does not say whether these are tracked conditions."
+ },
+ {
+  "id": "M316",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Suicidal ideation, planning and attempts are linked to internet addiction by pooled odds ratios."
+ },
+ {
+  "id": "M317",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol use and alcohol-related problems (substance use) are pooled in association with engagement with alcohol-related social media content."
+ },
+ {
+  "id": "M318",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "No abstract; the title links smartphone addiction to mental health, but whether a tracked condition was measured is in doubt."
+ },
+ {
+  "id": "M319",
+  "decision": "EXCLUDE",
+  "code": "E3",
+  "reason": "It pools the prevalence of internet gaming disorder in general adolescents with no analysis of a tracked condition."
+ },
+ {
+  "id": "M320",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is linked to problematic internet habits and internet addiction by a pooled correlation."
+ },
+ {
+  "id": "M321",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety are linked to adolescent internet addiction in the meta-analytic path analysis."
+ },
+ {
+  "id": "M322",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression, anxiety and OCD are linked to problematic gaming by meta-analysed correlations."
+ },
+ {
+  "id": "M323",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and internet addiction are linked by a pooled estimate in Iranian users."
+ },
+ {
+  "id": "M324",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is pooled in correlation with time spent on social networking sites."
+ },
+ {
+  "id": "M325",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive and attention deficit symptoms are linked to video game use by pooled correlations."
+ },
+ {
+  "id": "M326",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Alcohol abuse, ADHD, depression and anxiety are linked to internet addiction by pooled odds ratios."
+ },
+ {
+  "id": "M327",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Internalizing problems including depression and anxiety are linked to internet addiction by a pooled correlation."
+ },
+ {
+  "id": "M328",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression is linked to internet addiction as a small meta-analysed effect among Chinese college students."
+ },
+ {
+  "id": "M329",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Mental health problems in general are linked to pathological video gaming by meta-analysed comorbidity."
+ },
+ {
+  "id": "M330",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "No abstract; the title points to disability and digital accessibility, but whether a pooled finding links them is in doubt."
+ },
+ {
+  "id": "M331",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depressive, anxiety and body image outcomes are linked to social media use through pooled experiments that restricted it."
+ },
+ {
+  "id": "M332",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Self-harm and suicidality are linked to smartphone use, internet addiction and gaming disorder in the synthesis."
+ },
+ {
+  "id": "M333",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Depression and anxiety symptoms are pooled in association with time or frequency of social media use."
+ },
+ {
+  "id": "M334",
+  "decision": "INCLUDE",
+  "code": null,
+  "reason": "Rates of internet use and smartphone ownership are pooled among adults with psychiatric disorders and compared with national data."
+ },
+ {
+  "id": "M335",
+  "decision": "UNCLEAR",
+  "code": null,
+  "reason": "Average screen time is pooled for autism, ADHD and cerebral palsy, but the abstract does not say whether it includes internet-connected use."
+ }
+]

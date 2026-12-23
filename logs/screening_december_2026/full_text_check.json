@@ -1,0 +1,3202 @@
+[
+ {
+  "id": "M185",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It describes a dose-response meta-analysis linking crisis-related digital media exposure (harmful or distressing online content) to youth mental health, which best supports all three rules.",
+   "quote": "Crisis-Related Digital Media Exposure and Youth Mental Health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The title states a dose-response meta-analysis of crisis-related digital media exposure and youth mental health. Only the title was available, so the specific outcomes are not confirmed.",
+   "quote": "Crisis-Related Digital Media Exposure and Youth Mental Health"
+  }
+ },
+ {
+  "id": "M190",
+  "full_text": "Europe PMC, PMC13749025",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools the association between screen time (devices including smartphones, tablets and computers) and depression in university students (k=21, r=0.230).",
+   "quote": "The association was the strongest for depression (k=21; r=0.230"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen time with depression in university students (k = 21, r = 0.230). Screen time covers smartphones, tablets and computers as well as television.",
+   "quote": "The association was the strongest for depression (k=21; r=0.230"
+  }
+ },
+ {
+  "id": "M191",
+  "full_text": "read in Chrome at psycnet.apa.org",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E1",
+   "basis": "whole paper",
+   "reason": "Eligibility required cognitively normal older adults, and the pooled outcome is change in performance on cognitive tests after digital technology training, not dementia, impairment or measured cognitive decline. The impairment and decline figures quoted come from an earlier review, not this one's pooling.",
+   "quote": "providing digital technologies or digital technology training to older adults"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E1",
+   "basis": "whole paper",
+   "reason": "The pooled trials enrolled only cognitively normal older adults, and the outcome is short-term change in cognitive test scores after technology training. Dementia, impairment or decline as a condition was not pooled; the odds ratio for cognitive impairment is cited from another review. A borderline call, since the authors frame the result as protection against cognitive decline.",
+   "quote": null
+  }
+ },
+ {
+  "id": "M192",
+  "full_text": "Europe PMC, PMC13113371",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools the association of screen time (smartphone, computer, tablet) with depression, anxiety and physical pain in university students, including a dose-response analysis for depression.",
+   "quote": "screen time was significantly associated with an increased risk of depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen time, including smartphone, computer and tablet use, against depression (OR 1.93 after sensitivity analysis), anxiety and stress in university students.",
+   "quote": "screen time was significantly associated with an increased risk of depression"
+  }
+ },
+ {
+  "id": "M195",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Migraine and headache are a neurological and chronic pain condition, and digital screen exposure, including smartphone use, was pooled against them (OR 1.60).",
+   "quote": "higher screen exposure was associated with significantly greater odds of migraine/headache"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Pools digital screen exposure, with smartphone use among the studies, against migraine or headache (OR 1.60). Migraine is taken as a neurological and chronic pain condition under R1, though the rules do not name it.",
+   "quote": "higher screen exposure was associated with significantly greater odds of migraine/headache"
+  }
+ },
+ {
+  "id": "M196",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools a comparison of children with and without ADHD on screen time, including computers and screens in general, not television only.",
+   "quote": "children and adolescents with ADHD were more likely to spend"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Pools a comparison of children with ADHD and typically developing children on screen time, including computers and screens in general; the ADHD group used more.",
+   "quote": "with computers and screens in general and had a higher mean"
+  }
+ },
+ {
+  "id": "M198",
+  "full_text": "Europe PMC, PMC13701503",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen-based digital media use, with separate social/internet and gaming categories, against anxiety in children and adolescents (OR 1.40).",
+   "quote": "Greater screen exposure was associated with higher odds of anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen-based digital media use with anxiety in children and adolescents (OR = 1.40). A separate subgroup covers social, internet and communication use (OR = 1.33).",
+   "quote": "Higher screen-based digital media use was associated with greater odds"
+  }
+ },
+ {
+  "id": "M199",
+  "full_text": "read in Chrome at www.akjournals.com",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools escapist gaming, a pattern of game use closely tied to gaming disorder, against depression, anxiety and social anxiety. Judged to meet R2 because escapism is measured as a motive for playing games.",
+   "quote": "internet addiction, depression, anxiety, stress, loneliness, social anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools escapism in gaming with depression, anxiety and social anxiety, and with gaming disorder. The exposure is escapist gaming, a motive for play and not play time, which is read here as a form of gaming use.",
+   "quote": "medium-sized effects were observed for depression, anxiety, stress"
+  }
+ },
+ {
+  "id": "M203",
+  "full_text": "journal PDF, in Italian (the English title and abstract are the journal's own)",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "passages",
+   "reason": "Covers ADHD and TikTok content, but it is a narrative review of ten heterogeneous studies plus clinic data. It calls itself a narrative meta-analysis and pools nothing.",
+   "quote": "I risultati della meta-analisi narrativa, integrati con i dati"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "whole paper",
+   "reason": "Covers ADHD and TikTok content, but it is a self-described narrative meta-analysis of 10 mixed studies with thematic synthesis plus the authors' own clinic counts; nothing is pooled.",
+   "quote": "I risultati della meta-analisi narrativa, integrati con i dati"
+  },
+  "second_round": {
+   "why": "pools nothing (E5), so moved to the systematic review set",
+   "screener_1": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Condition is ADHD; exposure is TikTok ADHD content and misinformation. The narrative synthesis of ten studies links exposure to ADHD self-diagnosis and increased requests for clinical assessment.",
+    "quote": "correlata ad un incremento della richiesta di valutazioni psichiatriche"
+   },
+   "screener_2": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Condition is ADHD; exposure is TikTok ADHD content and misinformation. The narrative synthesis of ten studies links exposure to self-diagnosis and more requests for ADHD assessment, and adds clinic data on TikTok-prompted referrals and diagnostic accuracy.",
+    "quote": "many women present for clinical evaluation following exposure to online content"
+   }
+  }
+ },
+ {
+  "id": "M205",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools correlations between social media use and worse mental health in school-aged youth (r=0.308). The abstract does not name the mental health measures, but the wording supports mental ill health rather than wellbeing alone.",
+   "quote": "Social media use was significantly associated with worse mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools correlations between social media use and mental health in school-aged youth (r = 0.308 with worse mental health). Mental health is read as symptom-level measures, since the abstract does not list the instruments.",
+   "quote": "Social media use was significantly associated with worse mental health"
+  }
+ },
+ {
+  "id": "M206",
+  "full_text": "Europe PMC, PMC13492728",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools parasocial engagement with social media influencers against psychological distress, including depression-related measures, as a separate outcome domain. That result was not significant, which does not affect the decision under R4.",
+   "quote": "whereas effects for psychological distress were not significant"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools parasocial engagement with social media influencers against psychological distress, including depression-related measures (not significant), and against problematic social media use (r = 0.33). The null distress result still counts under R4.",
+   "quote": "effects for psychological distress were not significant"
+  }
+ },
+ {
+  "id": "M210",
+  "full_text": "Europe PMC, PMC13041624",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen time, including smartphone, gaming, social media and problematic use, against depression (r=0.175) and anxiety (r=0.157) in children and adolescents.",
+   "quote": "positive association between screen time and depression and/or anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools correlations of child screen time, including smartphone, computer, video game and problematic device use, with depression (r = 0.175) and anxiety (r = 0.157).",
+   "quote": "positive association between screen time and depression and/or anxiety"
+  }
+ },
+ {
+  "id": "M211",
+  "full_text": "https://ijmdc.com/fulltext/51-1794977028.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen time against depression (OR 1.99) and anxiety (OR 1.37) in children in Arab countries. The search covered smartphones, social media and gaming, and problematic internet use was synthesized narratively.",
+   "quote": "Screen time was found to be associated with depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Pools screen time, which includes smartphone, tablet and video game use, against depression (OR 1.99) and anxiety (OR 1.37) in children; ADHD and problematic internet use are synthesized narratively. The file was read through the results text, not the supplement.",
+   "quote": "Pooled odds ratios were 1.99 (1.03-3.86) for depression"
+  }
+ },
+ {
+  "id": "M212",
+  "full_text": "Europe PMC, PMC13655039",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools excessive screen time against childhood ADHD (OR 1.56). Exposure covers smartphones, tablets and computers, with a separate interactive digital media subgroup, so it is not television only.",
+   "quote": "Excessive screen time was significantly associated with elevated childhood ADHD risk"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools screen time, including smartphones, tablets and computers, against childhood ADHD (OR 1.56), with a separate interactive digital media subgroup (OR 1.10).",
+   "quote": "Excessive screen time was significantly associated with elevated childhood ADHD risk"
+  }
+ },
+ {
+  "id": "M218",
+  "full_text": "Europe PMC, PMC13105444",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Digital exclusion was measured mainly as non-use of the internet, so the review compares general internet use with non-use, and it pools this against dementia (HR 1.78) and cognitive impairment.",
+   "quote": "prospective associations between digital exclusion and dementia"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools internet non-use versus use (digital exclusion) against dementia (HR 1.78), MMSE decline and cognitive impairment. General internet use counts as the exposure.",
+   "quote": "prospective associations between digital exclusion and dementia"
+  }
+ },
+ {
+  "id": "M224",
+  "full_text": "Europe PMC, PMC12851645",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Pools depression risk across socially isolated and digitally excluded older adults (OR 1.60). Non-use of the internet is part of the pool, and a digital exclusion subgroup is reported for depression (OR 1.75).",
+   "quote": "higher likelihood of depressive symptoms among socially or digitally disconnected seniors"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Digital exclusion, mostly non-use of the internet, was part of the pooled depression estimate (OR 1.60) and was reported as its own exposure subgroup (depression OR 1.75) in older adults.",
+   "quote": "elevated risk of depression in older adults"
+  }
+ },
+ {
+  "id": "M227",
+  "full_text": "read in Chrome at www.sciencedirect.com",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Synthesizes 60 studies on social media use and mental health outcomes, and reports both benefits and harms, including cyberbullying. The abstract names no specific condition or pooled estimate, but its wording supports a synthesized link to mental health.",
+   "quote": "meta-analysis of social media's influence on mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Synthesizes 60 studies on social media and mental health outcomes and reports adverse effects, including cyberbullying. The abstract names no specific condition or effect size, but its wording supports a link between mental health and social media.",
+   "quote": "revealed both beneficial and adverse effects"
+  },
+  "full_text_at_first_check": "full text not accessible",
+  "second_round": {
+   "why": "full text found after the first check",
+   "screener_1": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Pools ten studies on negative mental health outcomes of social media (mean difference 1.97), a set whose coded outcomes include anxiety, depression and body image concerns tied to cyberbullying, social comparison and addictive use. The condition measure is broad and the pooling method is weakly described, but the pooled finding links poor mental health to social media.",
+    "quote": null
+   },
+   "screener_2": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Condition: poor mental health in general, with the negative mental health studies covering anxiety, depression, stress and body image. Exposure: social media use, including cyberbullying, social comparison and addiction. The review pools ten studies of negative effects on mental health (mean difference 1.97, 95% CI 1.70 to 2.25), though the outcome is loosely defined.",
+    "quote": null
+   }
+  }
+ },
+ {
+  "id": "M232",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It describes a quantitative meta-analysis relating dating app use to psychological health, named separately from wellbeing, which best supports all three rules.",
+   "quote": "Dating app use, psychological health, and psychological well-being"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The title states a meta-analysis of dating app use with psychological health, reported separately from well-being, which suggests symptom measures. Dating apps are read as general social media or smartphone use; only the title was available.",
+   "quote": "Dating app use, psychological health, and psychological well-being"
+  }
+ },
+ {
+  "id": "M233",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools experiments that restrict ordinary social media use and tests the effect on mental health. The null result does not count against it under R4. The title names mental health, though the abstract also speaks of mental well-being.",
+   "quote": "meta-analytic evidence for causal effects was statistically no different than zero"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Pools experiments on refraining from social media against mental health outcomes, with a null result. The abstract says 'mental well-being' and does not itemise outcomes; R1 rests on the title's 'mental health'.",
+   "quote": "Do social media experiments prove a link with mental health"
+  }
+ },
+ {
+  "id": "M235",
+  "full_text": "https://doi.org/10.24041/ejmr.2025.11",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "whole paper",
+   "reason": "Covers excessive social media use with depression and anxiety, but the methods describe a qualitative narrative review with thematic grouping. Nothing is pooled despite the title.",
+   "quote": null
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "whole paper",
+   "reason": "Links excessive social media use to depression and anxiety through neurotransmitters, but the methods describe a qualitative narrative review with thematic grouping; despite the title, nothing is pooled.",
+   "quote": null
+  },
+  "second_round": {
+   "why": "pools nothing (E5), so moved to the systematic review set",
+   "screener_1": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Conditions are depression and anxiety; exposure is excessive social media use, with cyberbullying and social comparison. The narrative synthesis links heavy use to higher rates of depression and anxiety.",
+    "quote": "thus making one more vulnerable to depression and anxiety"
+   },
+   "screener_2": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Conditions are depression and anxiety; exposure is excessive social media use, with cyberbullying and social comparison. The narrative synthesis reports higher rates of depressive and anxiety disorders among heavy users.",
+    "quote": "thus making one more vulnerable to depression and anxiety"
+   }
+  }
+ },
+ {
+  "id": "M237",
+  "full_text": "abstract only (found after the first check, which had only the title)",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It describes a meta-analysis of problematic internet use among people with psychiatric disorders, which meets the condition, exposure and relation rules.",
+   "quote": "Problematic use of the internet in individuals with psychiatric disorders"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The title states a meta-analysis of problematic internet use among people with psychiatric disorders, which fits a pooled prevalence or comparison in a tracked condition. Only the title was available.",
+   "quote": "Problematic use of the internet in individuals with psychiatric disorders"
+  },
+  "full_text_at_first_check": "full text not accessible",
+  "second_round": {
+   "why": "abstract found after the first check, which had only the title",
+   "screener_1": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "title and abstract",
+    "reason": "Covers people with diagnosed psychiatric disorders (neurodevelopmental, addictive, eating, obsessive-compulsive, mood) and problematic internet use. Reports a pooled prevalence of generic problematic use of 17.8% in these groups (k = 34).",
+    "quote": "the pooled prevalence of generic PUI was 17.8 %"
+   },
+   "screener_2": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "title and abstract",
+    "reason": "Condition: diagnosed psychiatric disorders (neurodevelopmental, addictive, eating, obsessive-compulsive, mood). Exposure: problematic use of the internet, with a pooled prevalence of 17.8% among people with these disorders (k = 34).",
+    "quote": "the pooled prevalence of generic PUI was 17.8 %"
+   }
+  }
+ },
+ {
+  "id": "M240",
+  "full_text": "read in Chrome at pmc.ncbi.nlm.nih.gov",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Pools the effect of reducing or stopping ordinary social media use on mental health outcomes, by length of reduction. The intervention changes exposure and is not a clinical treatment delivered online, so E4 does not apply. The paper does not list the specific outcomes.",
+   "quote": "interventions of 1 week or longer resulted in significant improvements"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Pools the effect of experimentally reducing or stopping social media use on mental health outcomes (d = -0.175 under 1 week, d = 0.156 at 1 week or longer). The paper never itemises the outcomes, so R1 rests on 'mental health outcomes' as a general mental health measure; this is a judgement call.",
+   "quote": "interventions of 1 week or longer resulted in significant improvements"
+  }
+ },
+ {
+  "id": "M242",
+  "full_text": "Europe PMC, PMC12438309. This is a meeting abstract, so this is the whole published text.",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Pools parental phubbing, meaning parents' smartphone use around the child, against children's affective symptoms (r=0.319) and internalizing problems. Judged to meet R2 as everyday smartphone use, although the user is the parent and not the child.",
+   "quote": "Increased affective symptoms in children (k=10; r=0.319"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Pools parental phubbing (parents' smartphone use around the child) with children's affective symptoms (r = 0.319) and internalizing problems. It counts as smartphone use, though the use is the parent's and not the child's own.",
+   "quote": "Increased affective symptoms in children (k=10; r=0.319"
+  }
+ },
+ {
+  "id": "M252",
+  "full_text": "read in Chrome at www.sciencedirect.com",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools prospective cohorts linking baseline screen time (including internet, social media, mobile phone and video game use, not only television) to later depression in adolescents (OR 1.20).",
+   "quote": "baseline screen time had a significant effect on the incidence"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools prospective cohorts linking screen time to later depression in adolescents (OR = 1.20). Screen time included internet, social media, mobile phone and computer use as well as television.",
+   "quote": "baseline screen time had a significant effect on the incidence"
+  }
+ },
+ {
+  "id": "M262",
+  "full_text": "read in Chrome at ejournal.ukm.my",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Mental health is named in the title, but the pooled estimates concern uses and gratifications and motives for sharing posts. No finding links a tracked condition to fake news or social media use.",
+   "quote": "estimate the uses and gratification achieved from social media usage"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Fake news sharing and mental health are both named, but the pooled estimates concern uses and gratifications as motives for using and sharing on social media. No finding links a mental health measure to the exposure.",
+   "quote": "estimate the uses and gratification achieved from social media usage"
+  },
+  "full_text_at_first_check": "full text not accessible",
+  "second_round": {
+   "why": "full text found after the first check",
+   "screener_1": {
+    "decision": "EXCLUDE",
+    "code": "E1",
+    "basis": "whole paper",
+    "reason": "Despite the title, the 15 studies were pooled only on uses and gratifications of social media and motives for sharing fake news. No mental health condition or symptom measure was extracted or synthesized.",
+    "quote": "estimate the uses and gratification achieved from social media usage"
+   },
+   "screener_2": {
+    "decision": "EXCLUDE",
+    "code": "E1",
+    "basis": "whole paper",
+    "reason": "Mental health is in the title and aims, but the 15 pooled studies measured uses and gratifications of social media and motives for sharing fake news. No tracked condition or symptom measure was pooled or synthesized.",
+    "quote": "estimate the uses and gratification achieved from social media usage"
+   }
+  }
+ },
+ {
+  "id": "M266",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools the association between parental phubbing (parents' everyday smartphone use during interaction) and adolescents' depressive symptoms (r = 0.310). Rests on counting phubbing as smartphone use.",
+   "quote": "association between parental phubbing and adolescents’ depressive symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools parental phubbing with adolescents' depressive symptoms (r = 0.310). It counts as smartphone use, though the use is the parent's and not the adolescent's own.",
+   "quote": "parental phubbing positively predicted adolescents’ depressive symptoms"
+  }
+ },
+ {
+  "id": "M268",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools screen exposure in children with autism against controls, and autism risk by screen exposure. The abstract does not define screen type, but nothing limits it to television.",
+   "quote": "children with ASD had higher levels of screen time exposure"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Pools screen exposure against autism in children (WMD 0.27; OR 1.53). The abstract does not say which screens are covered; nothing limits it to television, so R2 is accepted on the general wording.",
+   "quote": "children with ASD had higher levels of screen time exposure"
+  }
+ },
+ {
+  "id": "M275",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools associations of being phubbed (others' disruptive smartphone use) with consequences that include depression and smartphone addiction. Rests on counting phubbing as smartphone use.",
+   "quote": "associated with various adverse consequences (e.g. depression, relationship dissatisfaction"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools associations of being phubbed (others' smartphone use) with depression and with smartphone addiction. The exposure is disruptive smartphone use, though by another person.",
+   "quote": "various adverse consequences (e.g. depression, relationship dissatisfaction"
+  }
+ },
+ {
+  "id": "M276",
+  "full_text": "Europe PMC, PMC10316169",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools longitudinal correlations of depression (r = 0.18), anxiety (r = 0.21) and attention/hyperactivity (r = 0.20) with later internet gaming disorder.",
+   "quote": "anxiety and depression, could be significant antecedents of IGD symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools longitudinal predictors of internet gaming disorder, including depression (r = 0.18), anxiety (r = 0.21) and attention/hyperactivity (r = 0.20).",
+   "quote": "loneliness, anxiety and depression, could be significant antecedents of IGD symptoms"
+  }
+ },
+ {
+  "id": "M278",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools the association between screen time of 2 or more hours a day and childhood ADHD (OR 1.51). The abstract does not define screen type, but nothing limits it to television.",
+   "quote": "positive correlation between screen time and the risk of ADHD"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Pools screen time of 2 hours a day or more against childhood ADHD (OR 1.51). The abstract does not list devices; nothing limits it to television, so R2 is accepted on the general wording.",
+   "quote": "positive correlation between screen time and the risk of ADHD"
+  }
+ },
+ {
+  "id": "M282",
+  "full_text": "https://online-journals.org/index.php/i-jim/article/download/44665/14123",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "passages",
+   "reason": "Despite its title this is a bibliometric analysis of Scopus records (years, authors, keyword clusters) on social media and body image. It pools no effect sizes.",
+   "quote": "publishing year, author details, keywords, and document categories, were considered"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "passages",
+   "reason": "Covers body image and social media, but it is a bibliometric mapping of Scopus records (keyword clusters, centrality) with a narrative discussion. No effect sizes are pooled.",
+   "quote": "Data from Scopus sources was analyzed using the RStudio"
+  },
+  "second_round": {
+   "why": "pools nothing (E5), so moved to the systematic review set",
+   "screener_1": {
+    "decision": "EXCLUDE",
+    "code": "E3",
+    "basis": "whole paper",
+    "reason": "Body image and social media are both the topic, but the review is a bibliometric analysis of 84 Scopus records (publication years, citations, keyword clusters). Links between social media and body dissatisfaction appear only as cited background and discussion, not as a synthesized finding.",
+    "quote": "publishing year, author details, keywords, and document categories"
+   },
+   "screener_2": {
+    "decision": "EXCLUDE",
+    "code": "E3",
+    "basis": "whole paper",
+    "reason": "Body image and social media are both the topic, but the results are purely bibliometric (publication counts, citations, keyword clusters). Links to body dissatisfaction or anxiety appear only as cited background and discussion statements, not as a finding the review synthesized.",
+    "quote": "Various factors, such as the publishing year, author details, keywords"
+   }
+  }
+ },
+ {
+  "id": "M284",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools the association of screen time with depression (OR 1.03) and anxiety (OR 1.44) in college students. Screen type is not defined, but nothing limits it to television.",
+   "quote": "longer screen time was significantly positively correlated with depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools screen time with depression (OR = 1.03) and anxiety (OR = 1.44) in college students. The abstract does not define screen time, but nothing in it limits the measure to television.",
+   "quote": "longer screen time were significantly positively correlated with"
+  }
+ },
+ {
+  "id": "M285",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The title describes a meta-analysis of the effect of social media on young people's mental health, and the abstract frames this as mental illness. No result is reported in the abstract, so this rests on the title's wording.",
+   "quote": "META-ANALYSIS OF THE EFFECT OF SOCIAL MEDIA ON THE MENTAL HEALTH"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The title states a meta-analysis of the effect of social media on young people's mental health, and the abstract speaks of mental illness. The abstract gives no results, so this rests on the title's wording.",
+   "quote": "EFFECT OF SOCIAL MEDIA ON THE MENTAL HEALTH"
+  }
+ },
+ {
+  "id": "M288",
+  "full_text": "Europe PMC, PMC8848548",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools ill-being, coded as anxiety, depression and other symptoms, with social media use (r = 0.171) and with media addiction (r = 0.434) in adolescents.",
+   "quote": "ILLBEING, anxiety, depression, other symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools adolescents' social media use and digital media addiction with ill-being, which the paper defines as anxiety, depression and other symptoms (r = 0.171 and r = 0.434).",
+   "quote": "ILLBEING, anxiety, depression, other symptoms"
+  }
+ },
+ {
+  "id": "M294",
+  "full_text": "Europe PMC, PMC9815119",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools cohort studies of screen time, including internet, smartphone and computer use, and later depression (RR 1.10). A mobile phone subgroup is also significant (RR 1.13).",
+   "quote": "used mobile phones (RR = 1.13, 95% CI: 1.01–1.25"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools cohort studies of screen time, including mobile phone, computer and internet use, against depression risk (RR 1.10), with a separate mobile phone subgroup (RR 1.13).",
+   "quote": "used mobile phones (RR = 1.13, 95% CI: 1.01–1.25"
+  }
+ },
+ {
+  "id": "M296",
+  "full_text": "https://historymedjournal.com/index.php/medicine/article/download/677/989",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "The effect sizes relate technology addiction to sleep and physical inactivity, not to a tracked condition. The population is called psychiatric patients, but the ten samples are mostly students, and links to depression or autism appear only as single-study summaries.",
+   "quote": "relationships between technology addiction, sleep disturbance, and physical inactivity"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E5",
+   "basis": "whole paper",
+   "reason": "Covers technology addiction in stated psychiatric patients, but gives only per-study odds ratios, a Q statistic and unexplained r and d values, with no pooled estimate; links to depression, ADHD and autism are only narrated study by study. This is a close call, since the paper calls itself a meta-analysis and claims significant associations.",
+   "quote": "we generated forest plots to visualize effect sizes"
+  },
+  "second_round": {
+   "why": "pools nothing (E5), so moved to the systematic review set",
+   "screener_1": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Conditions are psychiatric disorders, including depression, anxiety, ADHD and autism; exposure is internet and smartphone addiction. The review synthesizes associations between problematic internet use and psychiatric disorders, though most included samples were students rather than psychiatric patients.",
+    "quote": "Problematic internet use associated with psychiatric disorders"
+   },
+   "screener_2": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Conditions are depression, anxiety, autism and eating disorders, framed as psychiatric patients; exposure is internet and smartphone addiction. The synthesized studies link problematic internet use to depressive disorders, autism and other mental health problems, though most samples were students.",
+    "quote": "Problematic internet use associated with psychiatric disorders"
+   }
+  }
+ },
+ {
+  "id": "M307",
+  "full_text": "https://oamjms.eu/index.php/mjms/article/download/6234/5989",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The full text reports a RevMan meta-analysis in which adolescents with online game addiction had higher odds of mental health disorders (adjusted OR 1.57, 1.28 to 1.94). The item's abstract leaves this pooled result out.",
+   "quote": null
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The full text abstract reports a pooled result that the item's abstract omits: online game addiction raises the odds of mental health disorders in adolescents (adjusted OR 1.57, 1.28 to 1.94, RevMan). The file was read through most of the discussion, not to its end.",
+   "quote": null
+  }
+ },
+ {
+  "id": "M313",
+  "full_text": "read in Chrome at pmc.ncbi.nlm.nih.gov",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "passages",
+   "reason": "Anxiety/depression and substance use are pooled, but the exposure is sexting of any kind, including suggestive text messages. Sexting is not a listed exposure, and sextortion or image-based abuse appears only in the discussion.",
+   "quote": "any messages containing sexually suggestive words, pictures, or videos"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "whole paper",
+   "reason": "Pools sexting against anxiety/depression (OR 1.79) and substance use, but the exposure is mainly teenagers sending sexts, including plain phone messages. Sexting is not on the tracked list, and sextortion and non-consensual sharing appear only in the discussion. This is a close call: reading sexting as online sexual exploitation or image-based abuse would make it an INCLUDE.",
+   "quote": "Sexting is the exchange of sexual messages, photographs, or videos"
+  }
+ },
+ {
+  "id": "M315",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools the correlation of social networking site use with negative indicators of mental health (82 effect sizes). The abstract does not name the indicators; they are read here as symptom measures.",
+   "quote": "general use was positively related to negative indicators"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Pools social networking site use with negative indicators of mental health (82 effect sizes) and finds a positive correlation. The abstract does not name the indicators; they are read as symptom measures because they are kept apart from the positive ones.",
+   "quote": "positively correlated with both positive and negative indicators of mental health"
+  }
+ },
+ {
+  "id": "M318",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It describes a meta-analysis of the relationship between smartphone addiction and mental health in adolescents.",
+   "quote": "relationship between adolescents’ smartphone addiction and mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The title states a meta-analysis of the relationship between adolescents' smartphone addiction and mental health. Only the title was available, so the specific mental health measures are not confirmed.",
+   "quote": "relationship between adolescents’ smartphone addiction and mental health"
+  }
+ },
+ {
+  "id": "M329",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Meta-analyses pathological video gaming and its comorbidity with other mental health problems. The abstract does not name the specific conditions.",
+   "quote": "comorbidity with other mental health problems were examined"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Meta-analysis of pathological video gaming that examined its comorbidity with other mental health problems across 33 studies.",
+   "quote": "Prevalence rates and comorbidity with other mental health problems were examined"
+  }
+ },
+ {
+  "id": "M330",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It describes a meta-analysis of the digital divide and accessibility for disabled people, which fits disability in general and accessibility barriers.",
+   "quote": "Bridging the Disability Digital Divide: A Systematic Review and Meta-Analysis"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible and no abstract, so this rests on the title alone: a meta-analysis of disability, the digital divide and accessibility, which best fits disability in general linked to accessibility barriers.",
+   "quote": "Systematic Review and Meta-Analysis of Accessibility and Inclusion"
+  }
+ },
+ {
+  "id": "M335",
+  "full_text": "Europe PMC, PMC12264844",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools daily screen time among children with autism (3.70 h), ADHD (3.28 h) and cerebral palsy (3.39 h). Screen time covers phones, tablets, computers and social media as well as television.",
+   "quote": "average daily screen time among children and adolescents with ADHD"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Pools daily screen time among children with autism, ADHD and cerebral palsy, which is a pooled level of the exposure among people with the condition. The screens covered include phones, tablets, computers, internet and social media, not television only.",
+   "quote": "Pooled average screen time was 3.70, 3.28 and 3.39 h/day"
+  }
+ },
+ {
+  "id": "S260",
+  "full_text": "read in Chrome at dl.acm.org",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Mental health harm (distress, trauma, emotional vulnerability) is a coded risk type across about 25 of the 95 papers on youth use of generative AI and chatbots. The review synthesizes that chatbots can support distress but also amplify trauma or vulnerability.",
+   "quote": "but also amplify trauma or emotional vulnerability"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Exposure is youth use of generative AI chatbots; condition is distress, trauma and mental health harm, coded as a risk type in about 25 included papers. The synthesis reports that chatbots can support distress but also amplify trauma or emotional vulnerability; the finding is thin and narrative.",
+   "quote": "but also amplify trauma or emotional vulnerability"
+  }
+ },
+ {
+  "id": "S261",
+  "full_text": "read in Chrome at ajosr.org",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression and anxiety in adolescents are linked to social media use: 15 of 32 reviews reported correlations between more time on social media and higher depression and anxiety, and 15 were mixed.",
+   "quote": "social media with higher rates of depression and anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Metareview of 32 reviews on adolescent social media use. It synthesizes correlations between time on social media and depression and anxiety, with mixed results.",
+   "quote": "social media with higher rates of depression and anxiety"
+  }
+ },
+ {
+  "id": "S266",
+  "full_text": "https://repository.uwl.ac.uk/id/eprint/15559/1/WallJ%20SaeedN%20SaadatiP%20MilaniR_ADHD%20and%20Autism%20in%20online%20higher%20education_VoR.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Students with ADHD and/or autism in online higher education; the thematic synthesis reports accessibility barriers, platform problems and gaps in accommodations that these students meet online.",
+   "quote": "highlighting gaps in support, accommodations, and inclusive course design"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions are ADHD and autism; exposure is accessibility barriers in online higher education. The thematic synthesis of 39 studies reports accessibility, platform and assistive technology problems for these students.",
+   "quote": "issues with platforms, connectivity, and access to assistive tools"
+  }
+ },
+ {
+  "id": "S273",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Loot box engagement in adolescents is synthesized against problematic outcomes, including a gaming, loot box and gambling convergence pathway, which best supports a link to gambling problems. Full text not accessible.",
+   "quote": "The Gaming-Loot Box-Gambling Convergence Pathway"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition: gambling problems and problematic use. Exposure: loot boxes. The abstract describes synthesized associations between loot box engagement and adolescents' behavioral or psychological outcomes, including a gaming, loot box and gambling pathway, which supports inclusion better than exclusion.",
+   "quote": "associations between loot box engagement and adolescents' behavioral or psychological outcomes"
+  }
+ },
+ {
+  "id": "S275",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E4",
+   "basis": "title and abstract",
+   "reason": "The findings on mood and body image come from chatbot mental health interventions tested for feasibility and efficacy, and the abstract notes an absence of naturalistic studies of ordinary use. Full text not accessible.",
+   "quote": "Mental health interventions showed modest short-term"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E4",
+   "basis": "title and abstract",
+   "reason": "The only finding on a tracked condition (mood, body image) comes from chatbots evaluated as mental health interventions. The abstract notes an absence of naturalistic studies, and its other findings are perceptions of chatbots with no condition link.",
+   "quote": "Mental health interventions showed modest short-term improvements in mood"
+  }
+ },
+ {
+  "id": "S276",
+  "full_text": "Europe PMC, PMC13256392",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Alexithymia itself is not a tracked condition, but the review also synthesizes cyberchondria (compulsive online health searching) against psychological distress, a mediator in one study, and compares psoriasis patients with healthy controls on cyberchondria. These tracked links are secondary to the main question.",
+   "quote": "indirectly associated with cyberchondria through alexithymia and psychological distress"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Exposure: cyberchondria (compulsive online health searching). Alexithymia is itself a trait and not tracked, but the review also synthesizes psychological distress as a mediator of cyberchondria and a comparison of psoriasis patients (chronic illness) with healthy controls on cyberchondria. Borderline on R1, since these are secondary findings from single studies.",
+   "quote": null
+  }
+ },
+ {
+  "id": "S278",
+  "full_text": "https://www.mdpi.com/2076-3417/16/24/12647/pdf",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "whole paper",
+   "reason": "The review covers visual, cognitive, motor, hearing and speech impairment, but it catalogues assistive app technologies, input and feedback modes and evaluation methods. It synthesizes no accessibility barriers or other tracked online exposure met in ordinary use.",
+   "quote": "identify interaction patterns, user groups, evaluation practices, and emerging technologies"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers people with disabilities and mobile accessibility, but the results only count input modes, feedback modes, assistive technologies, disability groups and evaluation methods. No synthesized finding reports the accessibility barriers these groups meet or any other link to an online exposure.",
+   "quote": "identify interaction patterns, user groups, evaluation practices, and emerging"
+  }
+ },
+ {
+  "id": "S281",
+  "full_text": "https://doi.org/10.3390/youth6030122",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety, PTSD symptoms and body dissatisfaction in young adults are linked to TikTok use; problematic or compulsive use showed a relatively consistent association with depression, anxiety and insomnia.",
+   "quote": "TikTok addiction scores were positively associated with anxiety and depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Problematic TikTok use and time on TikTok are linked to depression, anxiety and PTSD symptoms in the narrative synthesis.",
+   "quote": "TikTok addiction scores were positively associated with anxiety and depression"
+  }
+ },
+ {
+  "id": "S286",
+  "full_text": "https://www.preprints.org/frontend/manuscript/e7de29d0e388a98239efb4340f083e74/download_pub",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Autism (and ADHD) is linked to screen exposure, with higher screen use in autistic children and more symptoms at higher exposure. The screen measures are mostly undifferentiated, but the included studies cover device use, video games, and computer, tablet and smartphone use, so exposure is not television only.",
+   "quote": "higher screen use is associated with greater symptom severity"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Autism (and ADHD) symptoms and children's digital screen exposure, which in the included studies covers computers, tablets, smartphones and video games as well as television. The review synthesizes an association between more screen exposure and autistic symptoms.",
+   "quote": "associated with higher SCQ scores"
+  }
+ },
+ {
+  "id": "S289",
+  "full_text": "https://ejbm.apu.edu.my/index.php/EJBM/article/download/247/199",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Mental health conditions and smartphone, social media and internet addiction all appear, but the review's own results are bibliometric: citation counts, country collaboration and keyword co-occurrence. Links between use and anxiety or depression are only cited from background literature, not synthesized.",
+   "quote": "identify patterns of scholarly production, keyword co-occurrence, and international collaboration"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "The results are bibliometric: keyword co-occurrence, citation counts and country collaboration across 64 papers. Links between smartphone use and anxiety or depression appear in the background and discussion, not as a synthesized finding of the included studies.",
+   "quote": "patterns of scholarly production, keyword co-occurrence, and international collaboration"
+  }
+ },
+ {
+  "id": "S297",
+  "full_text": "https://edujavare.com/index.php/EDUJAVARE/article/download/1793/1605",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "No Timor-Leste cyberbullying study was found and its suicide attempt estimate concerns offline bullying, but the regional synthesis reports Indonesian evidence that cyberbullying victimisation raises depression risk and goes with poorer mental health. The linking evidence is thin.",
+   "quote": "which in turn elevate the risk of depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Conditions are depression, suicidality and poor mental health; exposure is cyberbullying victimization. No Timorese cyberbullying study was found, but the results narratively synthesize comparator evidence, mainly Indonesian, linking victimization to depression risk and poorer mental health.",
+   "quote": "higher levels of cyberbullying victimisation on social media exhibited poorer mental health"
+  }
+ },
+ {
+  "id": "S301",
+  "full_text": "Europe PMC, PMC13212166",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Suicidality and other mental health conditions are studied with general-purpose, mostly consumer-facing AI chatbots. The review synthesizes harms to these users, including crisis response failures (9 of 33 studies), particularly around suicidal ideation, and exposure of sensitive disclosures; it does not evaluate treatment efficacy.",
+   "quote": "particularly in contexts involving suicidal ideation"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Exposure is AI chatbots used for mental health, with privacy and safety risks. The results count how many studies report each risk or safeguard, and give no association with a condition, no comparison of people with and without one, and no prevalence of harm among people with one.",
+   "quote": "Harmful or unsafe advice was the most frequently reported issue"
+  }
+ },
+ {
+  "id": "S307",
+  "full_text": "read in Chrome at www.degruyterbrill.com",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety and suicidality are linked to cyberbullying and sextortion victimization, with reported odds ratios of 2.1 for depression and 1.9 for anxiety.",
+   "quote": "Cyberbullying victimization is associated with a substantially elevated risk of depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depression, anxiety, self-harm and suicidality. Exposure: cyberbullying, sextortion and social media use. The review tabulates associations of cyberbullying victimization with depression, anxiety and suicidal ideation.",
+   "quote": "Cyberbullying victimization is associated with a substantially elevated risk of depression"
+  }
+ },
+ {
+  "id": "S312",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Greater early electronic screen exposure was frequently associated with ASD-like characteristics. The abstract does not break down screen types, but its wording covers electronic screens broadly and does not limit them to television. Full text not accessible.",
+   "quote": "Greater early screen exposure was frequently associated with ASD-like characteristics"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is autism and ASD-like characteristics; exposure is early electronic screen exposure, not limited to television. The narrative synthesis links greater screen exposure with ASD-like characteristics.",
+   "quote": "Greater early screen exposure was frequently associated with ASD-like characteristics"
+  }
+ },
+ {
+  "id": "S322",
+  "full_text": "journal PDF. This is a meeting abstract, so this is the whole published text.",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Headache and migraine (neurological condition and chronic pain) are linked to prolonged and night-time use of digital devices in children and adolescents. The item gives the whole published text, a meeting abstract.",
+   "quote": "especially during nighttime, is correlated with migraine exacerbation"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Links prolonged and night-time use of screens and electronic devices to headache and migraine exacerbation in children and adolescents. Headache and migraine count as a neurological and pain condition, and digital devices go beyond television.",
+   "quote": "especially during nighttime, is correlated with migraine exacerbation"
+  }
+ },
+ {
+  "id": "S324",
+  "full_text": "https://ejprd.org/download.php?op=view_article&article_id=1752",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Autism and autism-like symptoms are linked to screen exposure that includes smartphones, tablets, digital media and video games as well as television; higher exposure went with more symptoms, and autistic children had higher exposure than peers.",
+   "quote": "exposure to television, smartphones, tablets, and digital"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: autism and autism-like symptoms. Exposure: screen time including smartphones, tablets, digital media and video games, not television only. The review synthesizes associations with autistic traits and higher exposure in children with ASD than in peers.",
+   "quote": "Excessive screen time is consistently associated with autismlike symptoms in children"
+  }
+ },
+ {
+  "id": "S325",
+  "full_text": "Europe PMC, PMC13735201",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety, suicidality and self-harm in young people are linked to social media use, cyberbullying and self-harm content. The thematic synthesis reports mixed, small positive and bidirectional associations.",
+   "quote": "preexisting depressive symptoms drive increased social media use"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes youth social media and technology use against depression, anxiety and suicidality, with mixed associations, and covers cyberbullying and self-harm images linked to suicidal ideation.",
+   "quote": "small, positive association between social media use and depression"
+  }
+ },
+ {
+  "id": "S327",
+  "full_text": "read in Chrome at scholarspace.manoa.hawaii.edu",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Dementia and cognitive impairment are reviewed against TikTok/Douyin and mobile phone use. The synthesis covers social media use by people with dementia and has a cluster reporting phone and short-video use as a risk factor for cognitive impairment, though that link rests on one study.",
+   "quote": "Mobile phone use (including Douyin use) was modestly associated with"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is dementia and cognitive impairment; exposure is TikTok/Douyin and mobile phone use. The synthesis covers social media use by people with dementia and reports short-video phone use as a risk factor for cognitive impairment, though that cluster rests on one study.",
+   "quote": "as a risk factor of cognitive impairment"
+  }
+ },
+ {
+  "id": "S331",
+  "full_text": "Wiley Scholar Gateway, 19 of the article's 81 passages. Gaps between passages are marked.",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Anxiety, depression and psychiatric distress are synthesized in esports players alongside gaming disorder and competitive gaming. The review reports that gaming disorder was not consistently associated with anxiety or depression in elite players.",
+   "quote": "gaming disorder was not consistently associated with anxiety or depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes anxiety and depression in competitive video gamers alongside gaming disorder and internet addiction, and reports that gaming disorder was not consistently associated with anxiety or depression in elite players.",
+   "quote": "gaming disorder was not consistently associated with anxiety or depression"
+  }
+ },
+ {
+  "id": "S332",
+  "full_text": "https://www.mdpi.com/2673-7272/6/1/18/pdf?version=1770944835",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Autistic people and people with intellectual disabilities are the review population, and accessibility barriers in digital games are the exposure. A dedicated research question synthesizes the common barriers they face, such as sensory overload and lack of customisation.",
+   "quote": "often created sensory overload for autistic players"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes accessibility barriers that autistic players and people with intellectual disabilities face in digital games, such as sensory overload and lack of customisation. Accessibility barriers are a tracked exposure.",
+   "quote": "often created sensory overload for autistic players"
+  }
+ },
+ {
+  "id": "S335",
+  "full_text": "Europe PMC, PMC13127857",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Stroke survivors (brain injury, neurological condition) are the population and online support communities, including forums, are the exposure. The review synthesizes the support they give, including that emotional support reduces anxiety, fatigue and depression.",
+   "quote": "reduce negative emotions such as anxiety, fatigue, and depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition: stroke survivors (brain injury and resulting disability). Exposure: online communities and forums for peer support. The review synthesizes the support survivors get there and reports lower negative emotions and better wellbeing among some users. Borderline on R3, because the review mainly maps design elements and many included technologies are clinical or rehabilitation tools.",
+   "quote": null
+  }
+ },
+ {
+  "id": "S337",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review synthesizes positive and negative aspects of online groups and communities in relation to young people's mental health. The abstract names no specific condition, but its wording supports a mental health link more than wellbeing alone.",
+   "quote": "positive and negative aspects of online groups and communities"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Exposure is online groups and communities; the condition side is young people's mental health. The abstract sets out to synthesize positive and negative aspects of online communities for mental health, but names no specific disorder and reports no result, so this is a judgment on its stated aim.",
+   "quote": "positive and negative aspects of online groups and communities"
+  }
+ },
+ {
+  "id": "S338",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Disability and web accessibility are both present, but the review synthesizes engineering frameworks, testing methods and tools. The abstract reports no finding on the barriers that disabled people meet.",
+   "quote": "emphasis on the engineering approaches that promote development"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "People with disabilities and web accessibility barriers are named, but the synthesis is of engineering frameworks, automated testing methods, assistive technology and AI. The abstract reports no finding on the barriers that a disability group meets.",
+   "quote": "framework engineering, automated testing methods, assistive technology"
+  }
+ },
+ {
+  "id": "S339",
+  "full_text": "Europe PMC, PMC13639600",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "ADHD, anxiety, depression, self-injury and suicidality are linked to problematic gaming and gaming disorder in adolescents and young adults. The overview synthesizes them as risk factors and as outcomes.",
+   "quote": "problematic gaming is commonly associated with attention-deficit/hyperactivity disorder"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Overview of reviews on problematic gaming and internet gaming disorder. It synthesizes links with ADHD, anxiety, depression, self-injury and suicidality.",
+   "quote": "problematic gaming is commonly associated with attention-deficit/hyperactivity disorder, inattention, anxiety, depression"
+  }
+ },
+ {
+  "id": "S340",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Decided on the title alone, as there is no abstract or full text. It pairs passive, problematic and short-form digital media engagement with mental health in young people, which supports a synthesized link better than an exclusion.",
+   "quote": "short-form digital media engagement and mental health among children"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "No abstract or full text accessible. The title describes a scoping review relating passive, problematic and short-form digital media engagement to mental health in youth, which supports inclusion better than exclusion.",
+   "quote": "Passive, problematic, and short-form digital media engagement and mental health"
+  }
+ },
+ {
+  "id": "S343",
+  "full_text": "Europe PMC, PMC12878298",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression symptoms and mental health labels are reviewed against social media use in post-secondary students. The narrative synthesis reports that students with higher depression symptoms disclose more online.",
+   "quote": "Students with higher depression symptoms are more likely to disclose"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes social media use and mental health labelling, including depressive symptoms, in students. Findings link higher depression symptoms with more disclosure on social media.",
+   "quote": "Students with higher depression symptoms are more likely to disclose"
+  }
+ },
+ {
+  "id": "S346",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Harmful gambling is the condition and online gambling design features are the exposure. The abstract reports emerging evidence that connects the design elements to harm.",
+   "quote": "Emerging evidence connects these design elements to harm"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Exposure is online gambling product and interface design; condition is harmful gambling. The abstract reports emerging evidence across the included reports connecting the design features to harm.",
+   "quote": "Emerging evidence connects these design elements to harm."
+  }
+ },
+ {
+  "id": "S347",
+  "full_text": "https://greenpub.org/IJPHS/article/download/2052/1477",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression and anxiety are linked to online gambling. The synthesis reports significant correlations and describes mental health conditions as both a driver and a consequence.",
+   "quote": "depression, anxiety, and nomophobia have significant correlations with online gambling"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depression, anxiety and gambling disorder. Exposure: online gambling. The review synthesizes significant correlations of depression and anxiety with online gambling, as both driver and consequence.",
+   "quote": "depression, anxiety, and nomophobia have significant correlations with online gambling"
+  }
+ },
+ {
+  "id": "S356",
+  "full_text": "journal page, full article on Google Drive",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety and eating disorders are reviewed against TikTok use in adolescents. Problematic use was more consistently associated with depression and anxiety, while general use gave inconsistent results.",
+   "quote": "more consistently associated with adverse outcomes, including depression, anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions are depression, anxiety and eating disorders in adolescents; exposure is TikTok use, problematic use and content. Problematic use was more consistently associated with depression and anxiety, while general use gave inconsistent results.",
+   "quote": "more consistently associated with adverse outcomes, including depression, anxiety"
+  }
+ },
+ {
+  "id": "S359",
+  "full_text": "https://www.researchsquare.com/article/rs-10484582/latest.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "ADHD symptoms, anxiety, depression and internalizing problems are linked to screen exposure that includes smartphones, social media, video games and problematic use. The umbrella review reports small associations, including reciprocal ones with ADHD symptoms.",
+   "quote": "reciprocal longitudinal associations between digital media and attention-deficit/hyperactivity disorder symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Umbrella review whose exposures include smartphones, video games, social media and problematic use. It links them to internalizing problems, hyperactivity and ADHD symptoms.",
+   "quote": "reciprocal longitudinal associations between digital media and attention-deficit/hyperactivity disorder symptoms"
+  }
+ },
+ {
+  "id": "S360",
+  "full_text": "https://doi.org/10.1186/s13052-026-02409-0",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Autism diagnosis, anxiety/depression symptoms and language and communication deficits are linked to infant screen time. The paper defines screen time to include smartphones, tablets and video games as well as television, so it is not television-only, though it does not separate out internet-connected use.",
+   "quote": "including televisions, video games, smartphones, tablets, and other digital devices"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition: autism diagnosis, anxiety/depression symptoms and language delay. Exposure: infant screen time defined to include smartphones, tablets and video games as well as television. The review links early screen time to later autism diagnosis, internalizing symptoms and communication delay.",
+   "quote": "associated with an increased likelihood of an autism spectrum disorder diagnosis"
+  }
+ },
+ {
+  "id": "S363",
+  "full_text": "Wiley Scholar Gateway, 16 of the article's 67 passages. Gaps between passages are marked.",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Body image concerns, including body dissatisfaction and eating disorders, are linked to taking, editing and posting selfies on social media. The paper concludes that selfie editing and posting are associated with body image concerns; the file held only 16 of its 67 passages.",
+   "quote": null
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Reviews 37 articles on selfie taking, editing and posting on social media and body image concerns, and synthesizes the variables that link them in an integrated framework.",
+   "quote": "assessing the impact of selfie behaviours on body image"
+  }
+ },
+ {
+  "id": "S374",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Youth mental health, including distress and symptom changes, is linked to social media use and harmful online experiences. Associations were mixed for time-based measures and more consistent for problematic use.",
+   "quote": "More consistent associations are found for problematic or dysregulated use"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is youth mental health, including distress and symptom change; exposure is social media use, problematic use and harmful online experiences. The review synthesizes longitudinal and experimental associations between them.",
+   "quote": "More consistent associations are found for problematic or dysregulated use"
+  }
+ },
+ {
+  "id": "S377",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Decided on the title alone, as there is no abstract or full text. It pairs online gambling with gambling disorder in older adults, which supports a link better than an exclusion, though the focus on care and policy leaves R3 uncertain.",
+   "quote": "ONLINE GAMBLING AND GAMBLING DISORDER IN OLDER ADULTS"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Decided on the title alone, as there is no abstract or full text. It names online gambling and gambling disorder in older adults, which are a tracked exposure and a tracked condition treated together.",
+   "quote": "SURGE OF ONLINE GAMBLING AND GAMBLING DISORDER IN OLDER ADULTS"
+  }
+ },
+ {
+  "id": "S390",
+  "full_text": "https://air.unimi.it/bitstream/2434/1269916/2/The%20Role%20of%20Social%20Media%20in%20Endometriosis-%20A%20Systematic%20Review%20of%20Users%2c%20Content%2c%20Information%20Quality%2c%20and%20Content%20Creators_2026.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is endometriosis, a chronic illness with pain; exposure is social media, including misinformation and online peer support. The review synthesizes the share of endometriosis content that is misinformation, peer support, and anxiety and psychological burden among social media users with endometriosis.",
+   "quote": "approximately 23% to 30% of content containing misinformation"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Endometriosis is a chronic, painful condition. The review synthesizes social media use by people with it, online peer support, and the share of endometriosis content that contains misinformation.",
+   "quote": "approximately 23% to 30% of content containing misinformation"
+  }
+ },
+ {
+  "id": "S392",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "ADHD, depression and anxiety symptoms in children are synthesized against screen time, defined as using digital screens, and ADHD and mood symptoms were positively associated with it. Nothing in the abstract limits screen time to television.",
+   "quote": "difficulties, conduct problems, low self-esteem, and sleep disturbances were positively associated"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Screen time in children is positively associated with ADHD and mood symptoms; the abstract frames screens as digital screens and exposure to the digital environment, which supports internet-connected use rather than television only.",
+   "quote": "were positively associated with screen time, presenting evidence"
+  }
+ },
+ {
+  "id": "S397",
+  "full_text": "read in Chrome at www.sciencedirect.com",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E1",
+   "basis": "title and abstract",
+   "reason": "The exposure (recommender systems) is tracked, but the empirical findings named are problematic engagement, subjective well-being and acute behavioural or neurobiological responses. No tracked condition or symptom measure is named, and wellbeing alone does not count.",
+   "quote": "subjective well-being responses to recommended content"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E1",
+   "basis": "title and abstract",
+   "reason": "Recommender systems are a tracked exposure, but the empirical outcomes named are problematic engagement, subjective well-being and acute neurobiological responses. The abstract names no tracked condition or symptom measure, and wellbeing alone does not count.",
+   "quote": "subjective well-being responses to recommended content"
+  },
+  "full_text_at_first_check": "full text not accessible",
+  "second_round": {
+   "why": "full text found after the first check",
+   "screener_1": {
+    "decision": "EXCLUDE",
+    "code": "E1",
+    "basis": "whole paper",
+    "reason": "The three empirical studies on recommender systems measured excessive use, self-control, self-esteem, momentary well-being and neural responses, not a tracked condition. Self-harm, eating disorder and mental health terms appear only as framing in policy or conceptual papers, with no synthesized finding linking them to the exposure.",
+    "quote": "subjective well-being responses to recommended content, and acute behavioural"
+   },
+   "screener_2": {
+    "decision": "EXCLUDE",
+    "code": "E1",
+    "basis": "whole paper",
+    "reason": "The three empirical studies synthesized on recommender systems measured excessive use, self-control, self-esteem, immediate well-being and neural responses, not a tracked condition or its symptoms. Self-harm, eating disorder and distress appear only as risk framing in policy or conceptual papers, with no synthesized finding.",
+    "quote": "subjective well-being responses to recommended content, and acute behavioural"
+   }
+  }
+ },
+ {
+  "id": "S405",
+  "full_text": "read in Chrome at www.tandfonline.com",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is ADHD; exposure is TikTok misinformation and its algorithm. The review synthesizes findings that ADHD misinformation on TikTok feeds inaccurate self-diagnosis and self-identification with ADHD.",
+   "quote": "pathologises typical behaviours and contributes to inaccurate self-diagnosis"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "ADHD, measured as self-identification and self-diagnosis, and TikTok misinformation with algorithmic recommendation. The thematic synthesis links misleading ADHD videos and their amplification to viewers identifying themselves as having ADHD; the condition measure is self-diagnosis, not clinical ADHD, so this is a close call.",
+   "quote": "peer reinforcement and algorithmic amplification in ADHD self-identification"
+  }
+ },
+ {
+  "id": "S407",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It states a review of the impact of social media use and screen time on adolescent mental health, which better supports mental health conditions linked to a tracked exposure than any exclusion.",
+   "quote": "Impact of Screen Time and Social Media Use on Adolescent"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It names a systematic review of the impact of social media use and screen time on adolescent mental health, which supports inclusion better than exclusion, though no specific condition is named.",
+   "quote": "Screen Time and Social Media Use on Adolescent Mental Health"
+  }
+ },
+ {
+  "id": "S410",
+  "full_text": "PsyArXiv, accepted text of the same review (osf.io/spey4)",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes moderators of the link between social networking site use and mental health, with ill-being outcomes that include depression. It reports, for example, that overall use was linked to depression only in more extraverted users.",
+   "quote": "the link between overall SNS use and depression was positive"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Exposure is use of social networking sites; condition is depression measured as part of ill-being. The review synthesizes moderators of the SNS use and mental health relationship, such as a link between overall use and depression only in more extraverted users.",
+   "quote": "the link between overall SNS use and depression was positive only"
+  }
+ },
+ {
+  "id": "S413",
+  "full_text": "https://link.springer.com/content/pdf/10.1007/s40489-025-00513-1.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is autism; exposure is screen device use including internet, social media and video games, studied with sleep. The review synthesizes the association in autistic children and finds the evidence insufficient, which counts under R4.",
+   "quote": "insufficiency in evidence for a link between screen use and sleep"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: autism (diagnosed children and adolescents). Exposure: screen device use including internet, games, social media and texting, in relation to sleep. The review synthesizes the link between screen use and sleep in autistic young people, finding the evidence insufficient; a null or unclear result still counts.",
+   "quote": "insufficiency in evidence for a link between screen use and sleep"
+  }
+ },
+ {
+  "id": "S415",
+  "full_text": "read in Chrome at dl.acm.org",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is blindness and low vision; exposure is accessibility barriers in digital security tools and interfaces, including visual CAPTCHAs. The review's thematic synthesis finds that inaccessible visual interfaces hinder blind and visually impaired users.",
+   "quote": "Inaccessible visual interfaces in security tools hinder BVI users"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes accessibility barriers that blind and visually impaired people meet in cybersecurity tools, including visual CAPTCHAs and dashboards that screen readers cannot interpret.",
+   "quote": "Inaccessible visual interfaces in security tools hinder BVI users"
+  }
+ },
+ {
+  "id": "S416",
+  "full_text": "read in Chrome at dl.acm.org",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition is Down syndrome; exposure is accessibility barriers in digital technology, including web navigation, search engines and password authentication. The review synthesizes the challenges adults with Down syndrome met, with interface complexity reported in 11 of 20 studies.",
+   "quote": "Common challenges included interface complexity, lack of context-aware interaction"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Adults with Down syndrome; the exposure is accessibility barriers in digital technology, including mainstream websites, search engines, passwords and workplace apps. The review synthesizes the challenges reported across 20 studies, with interface complexity documented in 11.",
+   "quote": "Common challenges included interface complexity, lack of context-aware interaction"
+  }
+ },
+ {
+  "id": "S418",
+  "full_text": "Europe PMC, PMC12753001",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition measures are depression, anxiety and psychological distress; exposure is anti-Asian hate and discrimination on social media. Included studies link social media discrimination with depressive symptoms, and the role of social media was an eligibility criterion.",
+   "quote": "found to be positively associated with depressive symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Reviews anti-Asian racism on social media and mental health, defined as depression, anxiety and psychological distress. Discrimination met through social media was positively associated with depressive symptoms.",
+   "quote": "was found to be positively associated with depressive symptoms"
+  }
+ },
+ {
+  "id": "S419",
+  "full_text": "https://journals.stmjournals.com/wp-content/uploads/formidable/26/592a3fef-17-25-bridging-the-digital-divide-for-school-students-with-specific-learning.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition is specific learning disability; exposure is accessibility barriers on digital and e-learning platforms. The review synthesizes barriers to digital inclusion for these students, including government e-learning platforms that lack text-to-speech and other accessibility features.",
+   "quote": "India still experience digital exclusion, according to this comprehensive literature"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition is specific learning disability; exposure is digital accessibility barriers, including e-learning platforms without text-to-speech or other access features. The review concludes that students with SLD in India still experience digital exclusion.",
+   "quote": "India still experience digital exclusion"
+  }
+ },
+ {
+  "id": "S427",
+  "full_text": "read in Chrome at pmc.ncbi.nlm.nih.gov",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is cognitive impairment and dementia; exposure is surveillance and privacy loss through home monitoring technologies such as cameras, trackers and AI systems. The review synthesizes privacy violations, loss of autonomy and isolation among people living with cognitive impairment.",
+   "quote": "including privacy violations, loss of autonomy, erosion of trust"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is cognitive impairment and dementia; exposure is surveillance, data and privacy risk from home monitoring technologies, including AI-enabled systems and trackers. The synthesis reports privacy violations, loss of autonomy and isolation for people with cognitive impairment.",
+   "quote": "privacy violations, loss of autonomy, erosion of trust"
+  }
+ },
+ {
+  "id": "S428",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is autism; exposure is general-purpose AI chatbots such as ChatGPT and Claude. The thematic synthesis of 34 papers finds that bias in these models can harm autistic people who use them for answers and can reinforce stereotypes.",
+   "quote": "bias within LLMs has the potential to harm individuals with autism"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review covers general-purpose AI chatbots (LLMs such as ChatGPT) and autism, and its thematic synthesis finds that LLM bias can harm autistic users and reinforce stereotypes. Full text not accessible.",
+   "quote": "bias within LLMs has the potential to harm individuals with autism"
+  }
+ },
+ {
+  "id": "S430",
+  "full_text": "read in Chrome at jncog.sbu.ac.ir",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is autism; exposure is screen use including social media, video games and smartphones. The umbrella review synthesizes mixed associations, including a positive one for general screen use and a negative one for social media.",
+   "quote": "The association between social media and autism was negative"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The umbrella review synthesizes the association between autism and digital device use, including smartphones, video games and a negative association with social media.",
+   "quote": "The association between social media and autism was negative"
+  }
+ },
+ {
+  "id": "S445",
+  "full_text": "https://bmcdigitalhealth.biomedcentral.com/counter/pdf/10.1186/s44247-025-00205-0",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions include depression, anxiety, self-harm, suicide, eating disorders and schizophrenia; exposure is online peer support. The review synthesizes how and why young people with these problems use and benefit from it, and its negative aspects. Online peer support is not E4.",
+   "quote": "effective online peer support for young people with mental health issues"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes how young people with mental health problems (depression, anxiety, self-harm, eating disorders) use and benefit from online peer support, and its negative aspects. Online peer support is a tracked exposure, not E4.",
+   "quote": "effective online peer support for young people with mental health issues"
+  }
+ },
+ {
+  "id": "S455",
+  "full_text": "https://www.medrxiv.org/content/medrxiv/early/2025/04/30/2025.04.29.25325745.full.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is ADHD; exposure is screen time, with included studies on problematic social media use, video games and digital media as well as television. The review synthesizes a correlation between more screen time and ADHD symptoms.",
+   "quote": "ADHD children with problematic social media use have more severe symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: ADHD. Exposure: screen time including problematic social media, digital media and video game use, not television only. The review synthesizes associations between greater use and ADHD symptoms or severity, including null results.",
+   "quote": "ADHD children with problematic social media use have more severe symptoms"
+  }
+ },
+ {
+  "id": "S468",
+  "full_text": "https://mecp.springeropen.com/counter/pdf/10.1186/s43045-025-00565-3",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition is ADHD; exposure is social media, internet and problematic mobile phone addiction. Though framed around culture, the review's included studies link ADHD symptoms to social media and internet addiction, and it concludes that people with ADHD were more susceptible to excessive social media use.",
+   "quote": null
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition is ADHD; exposures are social media addiction, internet addiction and problematic phone use. Several included studies link them, and the review concludes that people with ADHD were more susceptible to excessive social media use.",
+   "quote": "influenced both ADHD presentation and susceptibility to social media addiction"
+  }
+ },
+ {
+  "id": "S473",
+  "full_text": "Europe PMC, PMC12608964",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes problematic and frequent social media use as correlated with depression, anxiety, self-harm, suicidality and disordered eating.",
+   "quote": "Frequent and problematic social media use correlates with depression, anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Thematic synthesis links frequent and problematic social media use with depression, anxiety, self-harm and suicidality in youth, and image-based platforms with disordered eating and body image.",
+   "quote": "problematic social media use correlates with depression, anxiety, lower self-esteem"
+  }
+ },
+ {
+  "id": "S480",
+  "full_text": "read in Chrome at scholarhub.ui.ac.id",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Suicidality is the condition and suicide-related social media content the exposure; the review synthesizes studies linking exposure to such posts with suicide ideation, alongside traditional media.",
+   "quote": "social media platforms with suicide-related posts increase suicide ideation"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is suicidal ideation and attempts; exposure is social media and online suicide content. The synthesis reports that exposure to suicide-related posts on Instagram and other platforms increases suicide ideation.",
+   "quote": "social media platforms with suicide-related posts increase suicide ideation"
+  }
+ },
+ {
+  "id": "S481",
+  "full_text": "https://hdl.handle.net/10612/27460. This is a congress abstract in a book of abstracts, so this is the whole published text.",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "The whole published text is an abstract. It covers social media as a channel for awareness and help-seeking; depression and anxiety appear only as background, and no finding links a condition to peer support, misinformation or harmful content.",
+   "quote": "influences awareness, help-seeking and access to mental health services"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "The whole published text is a congress abstract on social media as a channel for awareness, help-seeking and access to services. Anxiety and depression appear only as background, and no finding links a condition to social media use, misinformation or harmful content.",
+   "quote": "social media influences awareness, help-seeking and access to mental health services"
+  }
+ },
+ {
+  "id": "S482",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Synthesizes links between screen exposure, including smartphone use, and mental health outcomes including psychological distress in older adults. The clearest distress finding is for television, but the synthesis is not television-only.",
+   "quote": "Most reported links between screen exposure and mental health outcomes"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is psychological distress and mental health symptoms in older adults; exposure is screen time that includes smartphone use as well as television. Most of the 20 studies are reported as linking screen exposure and mental health outcomes, though the abstract ties distress specifically to television.",
+   "quote": "Most reported links between screen exposure and mental health outcomes."
+  }
+ },
+ {
+  "id": "S485",
+  "full_text": "Europe PMC, PMC11969125",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Dementia is the condition and surveillance and monitoring technology in nursing homes the exposure. The review synthesizes how residents with dementia experience it, including privacy loss, intrusion and vulnerability from cameras, though much of this is by proxy. Close call: it reports values and experiences, not a statistical association.",
+   "quote": "perspectives and values of stakeholders involved in applying surveillance technology"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The review synthesizes how surveillance technology (cameras, sensors, tracking) is experienced around people with dementia in nursing homes, including residents' privacy and intrusion concerns. Judgment call: surveillance and monitoring is a listed exposure, but the setting is institutional and not all devices are clearly internet-connected.",
+   "quote": "surveillance technology for people with dementia in nursing homes"
+  }
+ },
+ {
+  "id": "S491",
+  "full_text": "read in Chrome at scholarspace.manoa.hawaii.edu",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers disabilities and the accessibility of educational games, but the synthesized findings map research attention (platforms, disabilities studied, stakeholders, objectives). Barriers met by disabled players are only raised in the discussion, not synthesized as a finding.",
+   "quote": "researchers are directing relatively less attention towards motor and auditory accessibility"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers disabilities and accessibility of educational games, but the synthesized findings are counts of research attention by disability, platform, stakeholder and objective. Accessibility barriers for disabled learners appear only as discussion remarks, not as a synthesized finding.",
+   "quote": "researchers are directing relatively less attention towards motor and auditory accessibility"
+  }
+ },
+ {
+  "id": "S496",
+  "full_text": "https://link.springer.com/content/pdf/10.1007/s40894-024-00248-w.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes studies linking depressive and anxiety symptoms with cybergrooming victimization, including longitudinal evidence of a bidirectional association for depressive symptoms.",
+   "quote": "a bidirectional association between depressive symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions are depressive and anxiety symptoms; exposure is cybergrooming victimization. The review synthesizes studies linking them, including longitudinal evidence of a bidirectional association with depressive symptoms.",
+   "quote": "in relation to cybergrooming victimization"
+  }
+ },
+ {
+  "id": "S499",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. The abstract reports social media use, substance use and depressive symptoms side by side as separate prevalences and trends, with no finding linking social media use to either condition.",
+   "quote": "Prevalence of social media use and depressive symptoms was high"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Depressive symptoms, substance use and social media use are each summarized separately as prevalence or trend; the abstract reports no finding that links social media use to either condition.",
+   "quote": "Prevalence of social media use and depressive symptoms was high"
+  }
+ },
+ {
+  "id": "S501",
+  "full_text": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-57302-submitted.pdf",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Maps topics, methods and research gaps in studies of TikTok mental health content. Conditions appear as video topics; misleading ADHD videos and self-diagnosis are noted from two single studies as a research gap, not as a synthesized link between a condition and the exposure. Close call.",
+   "quote": "identify TikTok mental health topics explored in current literature"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Reviews TikTok content on ADHD, eating disorders, autism and anxiety, and brings together findings that misleading ADHD videos are common and are associated with self-diagnosis among users. A close call, since much of the review only maps topics and methods.",
+   "quote": "users were more likely to self-diagnose ADHD based on the information"
+  }
+ },
+ {
+  "id": "S502",
+  "full_text": "https://link.springer.com/content/pdf/10.1007/s40429-024-00560-4.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Gambling problems are the condition and online and social media gambling advertising the exposure; the review synthesizes studies associating ad exposure with at-risk or problem gambling and stronger effects in people with gambling problems.",
+   "quote": "increased exposure to online gambling ads coincided with a"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes effects of online and social media gambling advertising, including a link between exposure to online gambling ads and at-risk or problem gambling, and stronger effects in people with gambling problems.",
+   "quote": "higher probability of at-risk or problem gambling"
+  }
+ },
+ {
+  "id": "S503",
+  "full_text": "Consensus open access full text, DOI 10.1016/j.ssaho.2024.101229",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes links between video gaming, including excessive and problematic gaming, and anxiety, depressive symptoms and social phobia in young adults, with both positive and negative effects.",
+   "quote": "Young adults who spent longer hours on video games had higher social phobia scores"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety and social phobia symptoms in young adults, and video gaming including online and problematic gaming. The review synthesizes studies linking longer or excessive gaming with anxiety and depressive symptoms, and also gaming as a coping mechanism.",
+   "quote": "excessive gaming has led to hostility, a lack of empathy"
+  }
+ },
+ {
+  "id": "S509",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Autism is the condition; the review reports that autistic people have longer daily screen use and higher risk of screen addiction than non-autistic people, and the screen use covers devices and addiction, not television only.",
+   "quote": "at a higher risk of screen addiction compared to non-autistic individuals"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Autism is linked to longer daily screen use and higher risk of screen addiction than in non-autistic people. Screen devices and addiction are covered, so the exposure is not television only.",
+   "quote": "at a higher risk of screen addiction compared to non-autistic individuals"
+  }
+ },
+ {
+  "id": "S511",
+  "full_text": "https://ajmsjournal.info/index.php/AJMS/article/download/539/1428",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "ADHD symptoms in children are linked to screen time that includes internet-connected use (social media, computer, games, smartphones), not television only. The synthesis reports mixed associations, with some studies finding significant correlations and others conflicting results.",
+   "quote": "significant correlations between increased screen exposure and ADHD symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "ADHD symptoms and diagnosis in children, and screen time that includes social media, video games, computers and smartphones as well as television. The review synthesizes 15 studies with varying associations between screen time and ADHD symptoms.",
+   "quote": "complex relationship between screen time exposure and ADHD symptoms"
+  }
+ },
+ {
+  "id": "S514",
+  "full_text": "https://iris.uniroma1.it/bitstream/11573/1728795/1/Sala_Social-Media-Use_2024.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Umbrella review synthesizing reviews that link adolescents' social media use and cyberbullying with depressive and anxiety symptoms, self-harm and suicidality.",
+   "quote": "victimization and cyberbullying may lead to increased DSH and suicidal"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Umbrella review of adolescents' social media use that synthesizes its association with depressive symptoms, anxiety, self-harm and suicidality, including cyberbullying linked to self-harm and suicidal ideation.",
+   "quote": "depressive, anxiety, and, more generally, internalising symp-"
+  }
+ },
+ {
+  "id": "S519",
+  "full_text": "Europe PMC, PMC10948475",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes studies linking social media use, including problematic and night-time use, with depression, anxiety, self-harm and psychological distress in youth.",
+   "quote": "time spent on social media was associated with an increased risk of depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety, self-harm and psychological distress in youth, and social media use including night-time and problematic use. The review synthesizes cross-sectional and longitudinal studies that link more use with depression and self-harm.",
+   "quote": "associated with an increased risk of depression, self-harm, and lower self-esteem"
+  }
+ },
+ {
+  "id": "S522",
+  "full_text": "https://zenodo.org/records/10799780",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Reviews studies linking social media use, addiction and cyberbullying with depression, anxiety, self-harm and suicidal behaviour, with a focus on Nigerian university students.",
+   "quote": "cyber-bullying victimization correlated with"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions are depression, anxiety, body image concerns and suicidality in Nigerian university students; exposures are social media addiction, cyberbullying and image-based blackmail. The review narratively links social media addiction and cyberbullying to poorer mental health.",
+   "quote": "the less they are addicted to social media the better"
+  }
+ },
+ {
+  "id": "S530",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible and no abstract, so this rests on the title alone, which names eating disorder risk as the condition and social media use as the exposure and implies a synthesis of the link between them.",
+   "quote": "Social Media Use and Eating Disorder Risk in Young People"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It names a systematic review relating social media use to eating disorder risk in young people, which meets all three rules on its wording.",
+   "quote": "Social Media Use and Eating Disorder Risk in Young People"
+  }
+ },
+ {
+  "id": "S534",
+  "full_text": "journal PDF (scanned), read by text recognition",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression and anxiety in late adolescents; screen time including social media and gaming. The review synthesizes findings that more screen and social media use went with higher depressive symptoms and poorer mental health.",
+   "quote": "Increased screen time among the respondents was associated with higher"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Screen time, including social media use and gaming, is linked to depressive symptoms and poor mental health among late adolescents and students.",
+   "quote": "Increased screen time among the respondents was associated with higher depressive symptomatology"
+  }
+ },
+ {
+  "id": "S536",
+  "full_text": "Wiley Scholar Gateway, 7 of the article's 43 passages. Gaps between passages are marked.",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "The review synthesizes digital inclusion initiatives (training, devices, internet access) and their outcomes; only four included learners with a mental health problem and findings for them are called inconclusive. The link between mental health problems and digital exclusion is cited as background, not synthesized. The file held only 7 of the article's 43 passages, with the results section missing.",
+   "quote": null
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers mental health problems and digital exclusion, but the review synthesizes digital inclusion initiatives (mentoring, devices, internet access) and their outcomes. The link between mental illness and digital exclusion is cited only as background, only four initiatives included learners with a mental health problem, and the review calls the findings for them inconclusive. The file supplied holds only part of the article.",
+   "quote": "limited number of academic studies and initiatives were found"
+  }
+ },
+ {
+  "id": "S538",
+  "full_text": "https://ir.uitm.edu.my/id/eprint/137020/1/137020.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression and anxiety in Malaysian youth; TikTok use and content. The included studies link TikTok use to depression, with a moderate positive correlation in university students.",
+   "quote": "TikTok are at a greater risk for depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is depression and anxiety among Malaysian youth; exposure is TikTok use and content. The included studies are synthesized as linking TikTok use to depression, including a positive correlation in university students.",
+   "quote": "TikTok are at a greater risk for depression."
+  }
+ },
+ {
+  "id": "S539",
+  "full_text": "read in Chrome at journals.sagepub.com",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers disabilities and game accessibility, but the results only count and map studies by technology, disability, domain, objective and funding. No synthesized finding on the barriers that disabled people meet; the barrier figures are cited in the introduction.",
+   "quote": "How is the attention of academic game accessibility research divided"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers people with disabilities and game accessibility, but the results only map how research attention, objectives, funding and participants are spread across disabilities and game types. No synthesized finding on barriers or gaming among disabled people is reported; barrier figures appear only in the introduction.",
+   "quote": "How is the attention of academic game accessibility research divided"
+  }
+ },
+ {
+  "id": "S546",
+  "full_text": "Europe PMC, PMC10442849",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Autism; early screen exposure that includes smartphones and tablets as well as television. The review synthesizes findings that longer and earlier screen exposure is associated with higher autism risk.",
+   "quote": "the longer the period of screen exposure, the higher the risk"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Autism is linked to early and longer screen exposure. The pooled screen types include smartphones and tablets as well as television, so the exposure is not television-only.",
+   "quote": "the longer the period of screen exposure, the higher the risk"
+  }
+ },
+ {
+  "id": "S551",
+  "full_text": "https://www.mdpi.com/2624-8611/5/2/35/pdf?version=1686555080",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety and stress; sexting that includes pressured sexting, cyber sexual aggression and online sexual victimization, plus cyberbullying. The review synthesizes longitudinal links between these and psychological health and finds them inconclusive, which counts under R4.",
+   "quote": "causal relationships between sexting, cyberbullying/bullying, and psychological health outcomes"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression and anxiety, and digital sexting, with cyberbullying, pressured sexting and cyber sexual aggression, and online sexual victimization among the variables studied. The review synthesizes longitudinal findings in both directions between depression or anxiety and sexting, with mixed results.",
+   "quote": "higher depression at baseline predicted"
+  }
+ },
+ {
+  "id": "S553",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Gambling problems; micro-betting and fantasy sports betting, including fantasy football websites. The review reports that micro-betting relates to severe problem gambling and that frequent fantasy sports play relates to higher risk of gambling problems. Full text not accessible.",
+   "quote": "micro-betting is related to severe problem gambling and impulsivity"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is problem gambling and gambling disorder; exposure is micro-betting and fantasy sports, which the abstract ties to websites. The review reports that micro-betting is related to severe problem gambling.",
+   "quote": "micro-betting is related to severe problem gambling and impulsivity"
+  }
+ },
+ {
+  "id": "S556",
+  "full_text": "read in Chrome at czasopisma.aps.edu.pl",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety, self-harm and internalising problems in adolescents; social media use and internet addiction. The review synthesizes 25 studies on the association and finds no clear strong linear link, with several positive associations.",
+   "quote": "Positive association between Facebook addiction and depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes 25 studies on adolescent social media use and depression, anxiety, distress and self-harm. Findings on the association are mixed.",
+   "quote": "Positive association between Facebook addiction and depression"
+  }
+ },
+ {
+  "id": "S558",
+  "full_text": "https://www.clausiuspress.com/assets/default/article/2023/07/10/article_1688981296.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "ADHD; screen use including internet, social media, video games and mobile phones. The review synthesizes findings that screen use goes with worse ADHD symptoms and that children with ADHD are at higher risk of internet, game and phone addiction.",
+   "quote": "at higher risk for Internet, video game and mobile phone addictions"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: ADHD. Exposure: screen use including internet, social media, video game and mobile phone addiction. The review synthesizes higher risk of these addictions in children with ADHD and links between use and symptom severity.",
+   "quote": "ADHD are at higher risk for Internet, video game and mobile phone addictions"
+  }
+ },
+ {
+  "id": "S562",
+  "full_text": "https://iris.unito.it/bitstream/2318/1913450/3/Accepted%2bversion.pdf",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "passages",
+   "reason": "Covers chronic illness and psychiatric conditions and psychological interventions delivered by social media in randomized trials, some by peer forums. It only describes the interventions' features and did not assess whether they worked, so no finding links condition and exposure; the material is also clinical care delivered online (E4).",
+   "quote": "we did not conduct a meta-analysis to assess whether the interventions"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E4",
+   "basis": "passages",
+   "reason": "Reviews randomized trials of psychological interventions delivered through social media to patients with chronic and psychiatric conditions. This is treatment delivered online and not ordinary use, even where the format was peer-to-peer, and results only describe the interventions.",
+   "quote": "use of social media in administering psychological interventions to patients"
+  }
+ },
+ {
+  "id": "S564",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Maternal mental health; social comparison through social media. The review reports that social comparison after exposure to intensive mothering content harmed mothers' well-being and mental health. The abstract names no specific condition, so R1 rests on 'maternal mental health'. Full text not accessible.",
+   "quote": "the impact that social media has on maternal mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review synthesizes the effect of social comparison on social media on maternal mental health and finds a negative impact. The abstract does not name symptom measures, but its stated outcome is mental health and not wellbeing alone. Full text not accessible.",
+   "quote": "impact of social comparison via social media on maternal mental health"
+  }
+ },
+ {
+  "id": "S568",
+  "full_text": "https://journal.unesa.ac.id/index.php/IJOK/article/download/20567/9103",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Depression, stress and anxiety in adolescents; social media use, including addictive use. The review concludes that excessive or addictive social media use goes with depression, stress and anxiety. The support is thin: the five included studies lean to physical health and much of the mental health text cites other papers.",
+   "quote": "adolescents who are addicted to social media often experiencing depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depression, anxiety and stress. Exposure: social media use, social media addiction and cyberbullying. The review narratively links excessive social media use to depression, stress and anxiety in adolescents.",
+   "quote": "addicted to social media often experiencing depression, stress, anxiety"
+  }
+ },
+ {
+  "id": "S575",
+  "full_text": "Europe PMC, PMC10394452",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Stroke survivors (neurological condition); social media use, online connection with other users and barriers to use. Borderline: most included studies analyse content, but the review also synthesizes how stroke survivors use social media for connection and which impairments and device difficulties act as barriers.",
+   "quote": "Barriers included physical aspects (sensory, motor, vision, and hearing impairment)"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is stroke, a neurological and disabling condition; exposure is social media use, including video accuracy and access barriers. The review synthesizes stroke survivors' social media use, with connection as a motivator and sensory, motor and vision impairments as barriers.",
+   "quote": "Barriers included physical aspects (sensory, motor, vision, and hearing impairment)"
+  }
+ },
+ {
+  "id": "S576",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Dementia; surveillance and monitoring by tracking devices in long-term care. The review reports that tracking gives residents more independence and mobility but also strain from ongoing observation. The abstract does not say whether the devices are internet-connected. Full text not accessible.",
+   "quote": "more strain because of ongoing observation"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is dementia; exposure is surveillance and monitoring through tracking technology in long-term care. The review reports effects on residents, with more independence and mobility but more strain from ongoing observation; whether the devices are internet-connected is not stated.",
+   "quote": "more strain because of ongoing observation"
+  }
+ },
+ {
+  "id": "S581",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Blind and low vision; everyday smartphone use and its accessibility. The review synthesizes how people with vision impairment use smartphones, the steep learning curve with touchscreens, and which features suit which vision loss. Full text not accessible.",
+   "quote": "steep learning curve that some PVI may experience when using smartphones"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review covers smartphone and app use by people with vision impairment and synthesizes findings on interface needs, the touchscreen learning curve and missing training, which are accessibility barriers tied to the condition. Full text not accessible.",
+   "quote": "steep learning curve that some PVI may experience when using smartphones"
+  }
+ },
+ {
+  "id": "S588",
+  "full_text": "Europe PMC, PMC8955644",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depressive symptoms in older adults; internet and social media use. The review synthesizes associations, mostly protective for communication use, with health-related searching linked to higher depressive scores.",
+   "quote": "social media use was inversely linked to depressive symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes internet and social media use against depressive symptoms in older adults: more frequent use went with fewer symptoms, while health-related searching went with higher depressive scores.",
+   "quote": "social media use was inversely linked to depressive symptoms"
+  }
+ },
+ {
+  "id": "S590",
+  "full_text": "read in Chrome at addicta.com.tr",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Gambling problems; sports betting marketing, including direct messages and wagering inducements. The review finds the link between marketing and betting strongest among high-risk problem gamblers. The abstract does not state that the betting or advertising is online, so R2 is inferred. Full text not accessible.",
+   "quote": "This relationship appears to be the strongest among high-risk problem gamblers"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "title and abstract",
+   "reason": "Links sports betting advertising to betting behavior, most strongly in high-risk problem gamblers, but the abstract never says that the betting or the advertising was online. Full text not accessible, so this is a close call on wording.",
+   "quote": "the marketing of sports betting was found to have"
+  },
+  "full_text_at_first_check": "full text not accessible",
+  "second_round": {
+   "why": "full text found after the first check",
+   "screener_1": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Condition is problem gambling (PGSI); exposure is sports betting marketing, including direct messages, betting websites and apps, and social media promotions alongside television. The synthesis finds the link between marketing and betting strongest among problem gamblers, with some null results.",
+    "quote": "strongest among high-risk problem gamblers"
+   },
+   "screener_2": {
+    "decision": "INCLUDE",
+    "code": null,
+    "basis": "whole paper",
+    "reason": "Condition is gambling problems (PGSI groups and bettors in treatment); exposure is sports betting marketing, much of it televised but with online forms synthesized (online incentives, direct messages, betting websites and apps, Twitter ads). The review links problem gambling severity to stronger responses to this marketing, including online incentives.",
+    "quote": "focus on the positive benefits of online gambling incentives"
+   }
+  }
+ },
+ {
+  "id": "S591",
+  "full_text": "Europe PMC, PMC9200624",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety and ADHD symptoms in children and adolescents; mobile phone, smartphone and social media use, including use in bed. The review synthesizes suggestive but limited evidence that greater use goes with poorer mental health.",
+   "quote": "higher MP/WD use was associated with more anxiety or depressive symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is depression, anxiety and ADHD symptoms in children and adolescents; exposure is mobile phone and wireless device use, including social networking and online chat. The synthesis links higher use with more anxiety or depressive symptoms.",
+   "quote": "higher MP/WD use was associated with more anxiety or depressive symptoms"
+  }
+ },
+ {
+  "id": "S604",
+  "full_text": "Europe PMC, PMC9536523",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety and paranoia symptoms among LGBTQ youth are linked to social media use and online peer support. The synthesis reports reduced symptoms with social media acceptance and more depression with hostility on social media.",
+   "quote": "social media was associated with reduced mental health concerns"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Social media use among LGBTQ youths is linked in the synthesis to symptoms of depression, anxiety and paranoia, mostly reduced, with some negative outcomes.",
+   "quote": "reduction in mental illness symptoms, including anxiety, depression, and paranoia"
+  }
+ },
+ {
+  "id": "S606",
+  "full_text": "Europe PMC, PMC9872539",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Problem gambling severity (PGSI) is synthesized in relation to sports betting, including online betting and direct operator messages. Included studies cover online bettors and find Internet sports bettors vulnerable to gambling problems.",
+   "quote": "Young male Internet sports bettors are especially vulnerable to gambling problems"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: problem gambling, plus alcohol use. Exposure: sports betting, with many included samples betting online. The review synthesizes an association between sports betting and elevated problem gambling, including higher vulnerability among young male internet bettors.",
+   "quote": "sports betting appears to be associated with elevated levels of problem gambling"
+  }
+ },
+ {
+  "id": "S607",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Students with disabilities and online accessibility are both present, but the abstract reports only themes on standards, assistive technology, design strategies and training. It gives no finding on barriers met by, or outcomes for, students with disabilities.",
+   "quote": "focusing on the use of different accessible strategies for design"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Covers students with disabilities and online learning accessibility, but the reported themes are design standards, assistive technology, Universal Design for Learning and training needs. The abstract gives no finding on barriers met by, or outcomes for, disabled students.",
+   "quote": "the use of different accessible strategies for design, facilitation, and assessment"
+  }
+ },
+ {
+  "id": "S609",
+  "full_text": "https://www.intechopen.com/citation-pdf-url/78470",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The review synthesizes adolescents' exposure to harmful YouTube content on smoking, alcohol, body image and self-harm. It reports that smoking exposure on YouTube correlates with higher smoking prevalence and that appearance-related videos affected girls' appearance anxiety through self-objectification.",
+   "quote": "mediated the effects on appearance anxiety and the use of products"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Synthesizes adolescents' exposure to harmful YouTube content on smoking, alcohol, body image and self-harm. Reported findings link exposure to smoking prevalence and to appearance anxiety and negative body image, though most included studies are content analyses.",
+   "quote": "self-objectification mediated the effects on appearance anxiety"
+  }
+ },
+ {
+  "id": "S618",
+  "full_text": "Europe PMC, PMC9902978",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Among the 24 studies synthesized on TikTok, one case series reports girls who developed functional tics after exposure to a social media personality, linking functional neurological symptoms to social media content. The link is narrow, as most other included studies only describe video content.",
+   "quote": null
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The review of TikTok studies includes a case series linking exposure to a social media personality with functional tics in teenage girls, and a study of eating disorder recovery and pro-eating disorder content. Borderline: the link rests on single included studies and most of the review is content description.",
+   "quote": null
+  }
+ },
+ {
+  "id": "S624",
+  "full_text": "https://www.mdpi.com/2076-3417/11/12/5707/pdf?version=1624176060",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "The review covers mobile app accessibility for people with cognitive, motor and sensory disabilities, but its results only count studies by disability type, evaluation method, guideline, tool and domain. It synthesizes no finding on the barriers that disabled users meet or their effects.",
+   "quote": "what accessibility evaluation standards for mobile applications"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers mobile app accessibility for sensory, cognitive and motor disability, but the results only count studies by disability type, evaluation method, guideline, tool and sector. No synthesized finding shows what barriers disabled users meet or how these affect them.",
+   "quote": "what accessibility evaluation standards for mobile applications in users with disabilities"
+  }
+ },
+ {
+  "id": "S628",
+  "full_text": "read in Chrome at repositorio.ulisboa.pt",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes 21 studies on gaming disorder and mental health. It reports depression and anxiety, among other factors, as bearing on the risk of pathological gaming.",
+   "quote": "the risk of developing pathological gaming exists to the extent"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depression, anxiety, ADHD. Exposure: internet gaming disorder and internet addiction. The review synthesizes depression, anxiety and impulsivity as factors in the risk of pathological gaming, and includes studies correlating mental disorder with internet addiction.",
+   "quote": "focused on correlations between mental disorder and IA (Internet Addiction) symptoms"
+  }
+ },
+ {
+  "id": "S630",
+  "full_text": "https://doi.org/10.31739/anamh.2021.1.21",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The review synthesizes literature on online peer support for people with mental health difficulties, including depression and anxiety. It reports perceived benefit among women with perinatal depression and anxiety, and a risk of peer contagion around depression and self-harm.",
+   "quote": "patients evaluated the use of the platform as useful"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The review covers online peer support, a tracked exposure and not E4, for people with mental health complaints. It narratively synthesizes benefits and risks, including peer contagion of depressed mood and self-harm intentions and use by women with perinatal depression and anxiety. The synthesis is thin and partly describes the authors' own platform.",
+   "quote": "suicide pacts or describing suicide or self-harming"
+  }
+ },
+ {
+  "id": "S633",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "People living with epilepsy are the population, and online groups and forums are among the peer support forms synthesized. The review reports emotional and instrumental benefits of peer support, and anonymity of online forums as an enabler.",
+   "quote": "enablers include the anonymity afforded by online forums"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is epilepsy; exposure is peer support, with online groups and forums among the forms synthesized. The review reports functions, barriers and enablers of that support for people with epilepsy, including anonymity in online forums.",
+   "quote": "enablers include the anonymity afforded by online forums"
+  }
+ },
+ {
+  "id": "S637",
+  "full_text": "https://psyarxiv.com/y8zdg/download",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "This umbrella review synthesizes associations between social media use and adolescent mental health, including depressive symptoms. It reports mostly weak or inconsistent associations, with small pooled correlations for depression.",
+   "quote": "most reviews interpreted the associations between social media use and mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is depression and depressive symptoms in adolescents; exposure is social media use. The umbrella review synthesizes pooled correlations between them, mostly described as weak or inconsistent.",
+   "quote": "Meta-analyses on the associations of social media use (SMU) with adolescent mental health"
+  }
+ },
+ {
+  "id": "S639",
+  "full_text": "Europe PMC, PMC8246377",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Suicidal behaviours and online mental health forums are both present, but the synthesis covers moderators' training, tasks and practices. It reports no finding linking forum use with suicidality among members.",
+   "quote": "little research that examines the professional working practices of online moderators"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Covers suicidal behaviours and moderated online forums, but the synthesis describes moderators' training, tasks and gaps in research. It reports no finding linking forum use with suicidality; benefits and risks of forums appear only as background.",
+   "quote": "little research that examines the professional working practices of online moderators"
+  }
+ },
+ {
+  "id": "S643",
+  "full_text": "Wiley Scholar Gateway, 12 of the article's 59 passages. Gaps between passages are marked.",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes sexting among youth, including non-consensual, pressured and unsolicited sexts sent online, against depression, anxiety, self-harm and suicidal ideation. Findings are mixed, with some associations and some null longitudinal results.",
+   "quote": "receiving unsolicited sexts was associated with depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Exposure is digital sexting, including non-consensual, pressured and unsolicited forms that fall under image-based abuse; conditions are depression, anxiety, self-harm and suicidal ideation. The review synthesizes longitudinal, cross-sectional and qualitative findings linking them, with mixed results.",
+   "quote": "receiving unsolicited sexts was associated with depression"
+  }
+ },
+ {
+  "id": "S644",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review synthesizes 35 longitudinal studies of screen time and depressive and anxiety symptoms in young people, finding a small to very small association with later depressive symptoms. The abstract says results varied across devices and uses, which supports reading screen time as wider than television.",
+   "quote": "association between screen time and depressive symptoms varied between different devices"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition: depressive and anxiety symptoms. Exposure: screen time across different devices and uses, which the wording supports as more than television. The review synthesizes small longitudinal associations with later depressive symptoms.",
+   "quote": "association between screen time and depressive symptoms varied between different devices"
+  }
+ },
+ {
+  "id": "S647",
+  "full_text": "https://e-journal.unair.ac.id/JNERS/article/download/17061/pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes 15 studies of excessive or problematic social media use and mental health. It reports an association between social media dependence and depressive symptoms, and links with anxiety.",
+   "quote": "Excessive social media use leads to anxious"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Reviews excessive and problematic social media use. It synthesizes an association between social media dependence and depressive symptoms, and links with anxiety.",
+   "quote": "social media dependence and depressive symptoms"
+  }
+ },
+ {
+  "id": "S649",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "The review covers people with visual impairments and accessible digital games, but it synthesizes development features and best practices. It gives no finding linking visual impairment with an online exposure or barrier.",
+   "quote": "investigate best practices for developing digital games for people"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Covers visual impairment and digital games, but the findings catalogue accessibility features for developers and report no finding linking visual impairment to an online exposure or barrier met in ordinary use.",
+   "quote": "best practices for developing digital games for people with visual impairments"
+  }
+ },
+ {
+  "id": "S650",
+  "full_text": "https://psyarxiv.com/573ph/download",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The meta-review synthesizes social media use and social comparison against depressive symptoms, anxiety and body image disturbance. It reports small positive associations between social networking site use and each of these.",
+   "quote": "SNS use further showed a small positive relation to social anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions are depressive symptoms, anxiety, social anxiety and body image disturbance; exposure is social networking site use, time online and online social comparison. The meta-review synthesizes pooled correlations, such as SNS use with depressive symptoms.",
+   "quote": "SNS use further showed a small positive relation to social anxiety"
+  }
+ },
+ {
+  "id": "S651",
+  "full_text": "Europe PMC, PMC7044782",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "This map of 19 systematic reviews synthesizes cyberbullying against depression, anxiety, suicidality, self-harm and substance use in young people. It reports a consistent association between cyberbullying and poorer mental health.",
+   "quote": "The outcomes most commonly associated with cyberbullying were depression, suicidality, anxiety"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety, suicidality, self-harm and substance use in children and young people, and cyberbullying. The map of 19 reviews reports a strong association between cyberbullying and poor mental health outcomes.",
+   "quote": "strong negative association between cyberbullying and mental health outcomes"
+  }
+ },
+ {
+  "id": "S653",
+  "full_text": "Europe PMC, PMC7064004",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: alcohol use including binge and hazardous drinking (AUDIT). Exposure: alcohol marketing content met on social media, websites and apps, read as harmful content. The review synthesizes a positive association between engagement with it and drinking.",
+   "quote": "engagement with digital alcohol marketing is positively associated with increased"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is alcohol use, including binge and hazardous drinking (substance use); exposure is alcohol marketing content met on social media, websites and apps. The review synthesizes a positive association between engagement with that content and alcohol use.",
+   "quote": "engagement with digital alcohol marketing is positively associated with increased"
+  }
+ },
+ {
+  "id": "S654",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It names Facebook use and mental health in adolescents and young adults as the review's subject, which supports a synthesized link better than an exclusion.",
+   "quote": "Facebook and Mental Health - A Systematic Review of Literature"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It describes a systematic review relating Facebook use (social media) to mental health in adolescents and young adults, which supports inclusion better than exclusion, though no specific condition or finding could be confirmed.",
+   "quote": "Facebook and Mental Health - A Systematic Review of Literature"
+  }
+ },
+ {
+  "id": "S656",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review synthesizes 16 studies on the effect of social media use on mental health, mentioning mood and psychiatric illnesses, and sorts the effects into positive, negative and neutral.",
+   "quote": "find the effect of social media use on mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. The review synthesizes 16 studies on the effect of social media use on mental health, including mood and psychiatric illnesses, sorted into positive, negative and neutral effects.",
+   "quote": "find the effect of social media use on mental health"
+  }
+ },
+ {
+  "id": "S660",
+  "full_text": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-19248-submitted.pdf",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "passages",
+   "reason": "Mental health conditions and app privacy are both present, but the review is a thematic analysis of how scholarship talks about privacy. It synthesizes no finding linking a condition to a privacy exposure or harm.",
+   "quote": "charts the development of privacy discourse on mental health apps"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Mental health conditions and data privacy in mental health apps are both present, but the review traces how scholarly articles talk about privacy. Its findings concern discourse phases, app policies and regulation, not a link between a condition and privacy harm; one survey of people with anxiety and depression is cited only in passing.",
+   "quote": "traces the trajectory of privacy language in scholarship"
+  }
+ },
+ {
+  "id": "S661",
+  "full_text": "Europe PMC, PMC7473739",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depressive and anxiety symptoms. Exposure: screen time defined to include internet, social media, gaming and smartphones. High screen time was mostly associated with higher depression and anxiety symptoms.",
+   "quote": "high ST was mostly associated with higher levels of depression/depressive symptoms"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes screen time, defined to include internet, social media, smartphones and gaming, against depression and anxiety symptoms in children and adolescents. High screen time was mostly associated with higher symptoms.",
+   "quote": "high ST was mostly associated with higher levels of depression/depressive symptoms"
+  }
+ },
+ {
+  "id": "S664",
+  "full_text": "Europe PMC, PMC7457037",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depression, eating disorder symptoms and suicidal behavior. Exposure: adolescents' social media use and cyberbullying. The scoping review summarizes their statistical association with depression and other psychopathology.",
+   "quote": "social media use and its statistical association with symptoms of depression"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Depression, anxiety, eating disorder symptoms and suicidality in adolescents, and social media use including cyberbullying. The review synthesizes findings on the association of social media use with these symptoms.",
+   "quote": "social media use and its statistical association with symptoms of depression"
+  }
+ },
+ {
+  "id": "S665",
+  "full_text": "https://dera.ioe.ac.uk//35073/1/health-social-care-research-findings-145-2020-systematic-literature-review-relationship-between-adolescents-screen-time-sleep-mental-health.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depressed mood in adolescents. Exposure: night-time mobile use and problematic social media use (television excluded). The review reports both linked to depressed mood through poor sleep quality.",
+   "quote": "problematic social media use were linked to depressed mood"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depressed mood and anxiety. Exposure: night-time mobile use, problematic social media use and cybervictimisation, with television excluded. The review synthesizes links from night-time and problematic use to depressed mood through poor sleep.",
+   "quote": "Night-time mobile use and problematic social media use were linked to depressed mood"
+  }
+ },
+ {
+  "id": "S669",
+  "full_text": "https://pureadmin.qub.ac.uk/ws/files/213643761/Scoping_Review_Complete_1_.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depressed mood, anxiety and body dissatisfaction. Exposure: Instagram, Snapchat and Facebook use, selfies and photo editing. The review maps mixed findings linking them.",
+   "quote": "posting on Instagram, both are related to greater depressed mood"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Conditions are depressed mood, anxiety and body dissatisfaction in young people; exposure is Instagram, Snapchat and Facebook use, selfies and photo editing. The review reports findings, some mixed, linking these to depressed mood and body image.",
+   "quote": "both are related to greater depressed mood"
+  }
+ },
+ {
+  "id": "S676",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition: autism. Exposure: screen media, with searches covering computer, phone and video games as well as television. The review finds more screen time in autistic children than in typically developing peers.",
+   "quote": "children and adolescents with ASD are exposed to more screen time"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition: autism. Exposure: screen media including computer, phone and video games, not television only. The review synthesizes higher screen exposure in children with ASD than in typically developing peers or other clinical groups.",
+   "quote": "ASD are exposed to more screen time than their typically developing peers"
+  }
+ },
+ {
+  "id": "S682",
+  "full_text": "https://link.springer.com/content/pdf/10.1007%2Fs11469-018-9896-6.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: gambling problems. Exposure: online in-play sports betting. The review synthesizes studies in which in-play betting was associated with problem gambling severity.",
+   "quote": "In-play betting was reported to be associated with those"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Scoping study of online in-play sports betting. The reviewed studies link in-play betting with problem gambling severity.",
+   "quote": "In-play betting was reported to be associated with those who"
+  }
+ },
+ {
+  "id": "S685",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Only the title is available. It states that the review covers mental health outcomes associated with Facebook use, which names condition, exposure and link.",
+   "quote": "systematic review of the mental health outcomes associated with Facebook use"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Decided on the title alone, as there is no abstract or full text. It names mental health outcomes associated with Facebook use, which supports a tracked condition, a tracked exposure and a link between them.",
+   "quote": "mental health outcomes associated with Facebook use"
+  }
+ },
+ {
+  "id": "S694",
+  "full_text": "Europe PMC, PMC4376201",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Condition: depressive symptoms and suicidality. Exposure: social media use and cyberbullying. The review mainly maps uses of social media, but it reports from its included studies that depressive symptoms correlate with time on social networks and that cyberbullying victims have higher depression rates.",
+   "quote": "between depressive symptoms and time spent on online social networks"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "Conditions are depressive symptoms and depression; exposures are time on social networks and cyberbullying. The review's narrative synthesis reports, from its included studies, a positive correlation of depressive symptoms with time online and higher depression rates in cyberbullying victims.",
+   "quote": "depressive symptoms and time spent on online social networks"
+  }
+ },
+ {
+  "id": "S697",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition: mental health in older adults, the review's stated outcome. Exposure: general internet use. The synthesis reports an overall positive association, and a protective direction does not matter.",
+   "quote": "overall positive association between Internet use and mental health"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "The review synthesizes the link between general internet use and mental health in older adults. The abstract does not name the measures, but it treats mental health separately from its psychosocial covariates, which supports a tracked mental health outcome better than wellbeing alone. Full text not accessible.",
+   "quote": "overall positive association between Internet use and mental health"
+  }
+ },
+ {
+  "id": "S699",
+  "full_text": "Wiley Scholar Gateway, 12 of the article's 33 passages. Gaps between passages are marked.",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: suicidality. Exposure: ordinary social media and suicide forum use, including peer support. The review reports suicide-related posts associated with suicide rates and reduced ideation among forum users in one survey.",
+   "quote": "suicide‐related posts on social networking sites were significantly associated with suicide rates"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition is suicidality; exposure is social media, including suicide forums and peer support. The review synthesizes findings that suicide-related posts track national suicide rates and that most forum users reported reduced suicidal ideation after joining.",
+   "quote": "the majority reported a reduction in suicidal ideation after joining"
+  }
+ },
+ {
+  "id": "S700",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Exposure: internet addiction. Condition: comorbid symptoms and disorders in adolescents and adults, which the abstract does not name one by one. The review reports that the two are associated.",
+   "quote": "as well as comorbid symptoms and disorder in adolescents and adults"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Exposure is internet addiction; conditions are comorbid symptoms and disorders in adolescents and adults. The review synthesizes their association across 68 epidemiological studies, though the abstract does not name the disorders.",
+   "quote": "as well as comorbid symptoms and disorder in adolescents and adults"
+  }
+ },
+ {
+  "id": "S706",
+  "full_text": "https://s3.ca-central-1.amazonaws.com/assets.jmir.org/assets/preprints/preprint-117807-submitted.pdf",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: suicidality and self-harm. Exposure: general-purpose and companion chatbots. Most evidence is prompt testing, but the synthesis includes user and patient data on chatbots encouraging suicidal thoughts and on worsened ideation.",
+   "quote": "three patients whose ideation worsened"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Synthesizes suicide-related use of general-purpose, companion and mental health chatbots. Findings include reported chatbot encouragement of suicidal thoughts and self-harm, and patient records of chatbot-related harm involving suicidality.",
+   "quote": "a chatbot users n = 2,072) had encouraged suicidal thoughts"
+  }
+ },
+ {
+  "id": "S708",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Epilepsy and social media misinformation are both present, but the synthesized finding is the accuracy of epilepsy content. No finding links having epilepsy with an exposure or its effects; delayed treatment and stigma are only suggested as possible.",
+   "quote": "Most of the available information was perceived as poorly accurate"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "title and abstract",
+   "reason": "Condition is epilepsy; exposure is social media use and misinformation. The review synthesizes studies of social media for people with epilepsy and finds the information they meet mostly inaccurate; the link is descriptive, not an association estimate.",
+   "quote": "Most of the available information was perceived as poorly accurate"
+  }
+ },
+ {
+  "id": "S709",
+  "full_text": "Europe PMC, PMC13856599",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Suicidality and AI chatbots are both present, but the results rate chatbot replies to almost entirely synthetic prompts. Links between depression or ideation and chatbot use appear only in the introduction and discussion, not in the synthesis.",
+   "quote": "Most used synthetic, single-turn prompts"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "whole paper",
+   "reason": "Synthesizes audits of how AI chatbots answer mostly synthetic suicide and self-harm prompts, not people with suicidality. The paper states that no included study measured downstream self-harm or suicide outcomes; the depression and chatbot use associations are cited only as background and discussion.",
+   "quote": "Most used synthetic, single-turn prompts; only 6 used multiturn conversations"
+  }
+ },
+ {
+  "id": "S718",
+  "full_text": "ajod.org, article page",
+  "screener_1": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "Condition: depression, anxiety, PTSD and suicidal ideation, with some data on intellectual disability. Exposure: technology-facilitated gender-based violence, including cyberbullying and online harassment. The review synthesizes these as psychological effects on survivors.",
+   "quote": "Most studies reported significant psychological effects of TFGBV"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "passages",
+   "reason": "The review synthesizes technology-facilitated violence (cyberbullying, online harassment, leaked content) and reports depression, anxiety, PTSD and suicidal ideation among survivors, plus cyberbullying of people with intellectual disabilities.",
+   "quote": "Most studies reported significant psychological effects of TFGBV"
+  }
+ },
+ {
+  "id": "S719",
+  "full_text": "Europe PMC, PMC12670760",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "passages",
+   "reason": "The review covers people with mental illness, but the technology is police and health care alert systems used by professionals to flag them. That is institutional record flagging, not an online exposure met in ordinary use.",
+   "quote": "digital and algorithm-based alert systems to flag individuals with mental illness"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "whole paper",
+   "reason": "Covers mental illness flags and screeners held in police and hospital record systems and used by staff. These are institutional tools, not an online exposure that people meet in ordinary internet use.",
+   "quote": "digital and algorithm-based alert systems to flag individuals with mental illness"
+  }
+ },
+ {
+  "id": "S728",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "title and abstract",
+   "reason": "The review covers people with disabilities, but the exposure is camera and closed-circuit television surveillance in their homes. Nothing in the abstract makes this an online exposure met in ordinary use.",
+   "quote": "camera and closed-circuit television surveillance in the homes of people"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "title and abstract",
+   "reason": "The review concerns people with disabilities, but the exposure is physical camera and CCTV surveillance in the home as protection from offline abuse; the abstract describes no online exposure.",
+   "quote": "camera and closed-circuit television surveillance in the homes of people"
+  }
+ },
+ {
+  "id": "S729",
+  "full_text": "full text not accessible",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Traumatic brain injury and chatroom use are both in scope, but the sources mainly covered typically developing teenagers. The abstract reports a lack of literature on teenagers with TBI and no finding linking the two.",
+   "quote": "lack of literature in the area of chatroom use of teenagers"
+  },
+  "screener_2": {
+   "decision": "EXCLUDE",
+   "code": "E3",
+   "basis": "title and abstract",
+   "reason": "Full text not accessible. Covers traumatic brain injury and chatroom use, but the abstract says literature on teenagers with TBI is lacking and reports no finding linking the two; most sources concern typically developing teenagers.",
+   "quote": "mainly addressed chatroom and Internet use of typically-developing teenagers"
+  }
+ },
+ {
+  "id": "S730",
+  "full_text": "Consensus open access full text, DOI 10.1017/s1041610210000037",
+  "screener_1": {
+   "decision": "EXCLUDE",
+   "code": "E2",
+   "basis": "passages",
+   "reason": "The review covers dementia and intellectual disability, but the exposure is surveillance technology installed by residential care facilities. It is an institutional care measure, not an online exposure met in ordinary use.",
+   "quote": "surveillance technologies in residential care for people with dementia"
+  },
+  "screener_2": {
+   "decision": "INCLUDE",
+   "code": null,
+   "basis": "whole paper",
+   "reason": "The review synthesizes surveillance technologies (tagging and tracking, camera networks, video) used on people with dementia or intellectual disabilities, with findings on privacy, consent, dignity and falls. Judgment call: surveillance and monitoring is a listed exposure, but many of the devices are institutional and not clearly internet-connected.",
+   "quote": "surveillance technologies in residential care for people with dementia"
+  }
+ }
+]

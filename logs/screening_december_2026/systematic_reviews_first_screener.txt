@@ -1,0 +1,473 @@
+S258|INCLUDE||Links social media use and appearance content to body dissatisfaction and eating disorder risk in adolescent girls.
+S259|EXCLUDE|E4|Covers conversational agents evaluated mainly as CBT-based interventions to reduce anxiety and depression symptoms.
+S260|UNCLEAR||Covers generative AI risks for youth including mental health harms, but no tracked condition or linking finding is specified.
+S261|UNCLEAR||Links social media use to adolescent mental health, but the abstract does not say whether a tracked condition was measured.
+S262|INCLUDE||Links exposure to food diary vlogs on social media to worse body image and disordered eating risk.
+S263|INCLUDE||Links Instagram use to body dissatisfaction and body surveillance.
+S264|INCLUDE||Synthesizes the association between problematic smartphone use and depression by gender.
+S265|INCLUDE||Reports findings linking social media use and time to anxiety, depression and stress in rural adolescents.
+S266|UNCLEAR||Covers students with ADHD or autism in online higher education, but it is in doubt whether the challenges amount to online accessibility barriers.
+S267|INCLUDE||Maps consumer AI chatbot interactions in relation to suicide and self-harm risk among young people.
+S268|INCLUDE||Links heavy AI chatbot use to delusions, paranoia and other psychosis-like symptoms.
+S269|INCLUDE||Synthesizes accessibility barriers that people with disabilities face in healthcare websites and applications.
+S270|INCLUDE||Synthesizes accessibility barriers in digital financial services for people with visual impairment.
+S271|INCLUDE||Synthesizes accessibility limitations of web and mobile authentication for people with disabilities.
+S272|INCLUDE||Links online betting and casino behaviour markers to gambling addiction and high-risk play.
+S273|UNCLEAR||Covers loot boxes and problematic outcomes in adolescents, but whether gambling problems or another tracked condition was measured is in doubt.
+S274|INCLUDE||Qualitative synthesis links social media to body dissatisfaction and disordered eating in adolescents.
+S275|UNCLEAR||Covers adolescents' chatbot interactions beyond treatment and reports mood and body image outcomes, but whether these reflect ordinary use or only interventions is in doubt.
+S276|UNCLEAR||Links cyberchondria to alexithymia, which is not a tracked condition; whether health anxiety or chronic illness findings were synthesized is in doubt.
+S277|INCLUDE||Links cyber-victimization, algorithmic self-harm content and night-time use to suicidality in Vietnamese adolescents.
+S278|UNCLEAR||Covers mobile app accessibility for users with disabilities, but it is in doubt whether it synthesizes barriers met in use or only maps assistive technology designs.
+S279|INCLUDE||Links time on social media to depressive and anxiety symptoms in adolescents.
+S280|INCLUDE||Links smartphone addiction to suicidal ideation and suicide attempt.
+S281|UNCLEAR||Links TikTok use to mental health in young adults, but the abstract does not name a tracked condition.
+S282|INCLUDE||Links appearance-focused social media use and online comparison to negative body image in adolescents.
+S283|INCLUDE||Links problematic digital media and social media use to common mental health problems, self-harm and substance use.
+S284|INCLUDE||Compares people with and without ADHD on internet gaming disorder and finds a bidirectional link.
+S285|INCLUDE||Reports a pooled prevalence of cyberbullying victimization among autistic adolescents.
+S286|UNCLEAR||Links childhood digital screen exposure to autistic symptoms, but it is in doubt whether the exposure includes internet-connected use.
+S287|INCLUDE||Links TikTok use, its algorithm and idealised content to adolescent anxiety.
+S288|INCLUDE||Identifies anxiety and depression as adverse effects of social media use.
+S289|UNCLEAR||Covers smart devices and mental health including problematic use, but no tracked condition or linking finding is clearly stated.
+S290|INCLUDE||Synthesizes longitudinal associations between social media use and internalising symptoms in adolescents, with mixed results.
+S291|INCLUDE||Links appearance-focused social media use to body dissatisfaction and drive for thinness in girls and young women.
+S292|INCLUDE||Links cyberchondria, meaning excessive online health searching, to health anxiety.
+S293|EXCLUDE|E4|Evaluates mental health interventions delivered on social media platforms rather than exposure in ordinary use.
+S294|INCLUDE||Links social media engagement and algorithm-driven celebrity content to substance use among Nigerian students.
+S295|INCLUDE||Synthesizes cognitive accessibility barriers in generative AI interfaces for people with cognitive disabilities.
+S296|EXCLUDE|E2|Covers compulsive buying in general, with no online buying or other online exposure named.
+S297|UNCLEAR||Reviews cyberbullying victimisation and adolescent mental health, but only an offline bullying and attempted suicide finding is reported, so an online linking finding is in doubt.
+S298|INCLUDE||Links cybervictimization on social media to depression, anxiety and suicidal behaviors in adolescents.
+S299|INCLUDE||Links cyberbullying perpetration to depression, anxiety and substance use.
+S300|INCLUDE||Links cyberchondria and online health searching to health anxiety in university students.
+S301|UNCLEAR||Covers privacy risks and unsafe outputs of mental health chatbots, but it is in doubt whether findings concern people with a tracked condition.
+S302|INCLUDE||Links TikTok and Instagram use to depressive and anxiety symptoms and body image disturbance.
+S303|INCLUDE||Links online child sexual abuse to depressive symptoms and adverse childhood experiences as predictors and to depression as an outcome.
+S304|INCLUDE||Synthesizes digital accessibility barriers for students with visual impairment in higher education.
+S305|INCLUDE||Links digital addiction to depression, anxiety and psychological distress among students.
+S306|INCLUDE||Synthesizes psychological and accessibility barriers to digital participation among blind users.
+S307|UNCLEAR||Covers cybercrime, platform architecture and adolescent mental health, but no specific tracked condition or linking finding is stated clearly.
+S308|INCLUDE||Links social media and pornography exposure to genital self-image and dysmorphic concerns in men.
+S309|INCLUDE||Qualitative synthesis links digital media use to body image issues, sleep disruption and cyberbullying in adolescents.
+S310|INCLUDE||Links doomscrolling to anxiety and depression.
+S311|INCLUDE||Links doomscrolling to depression, anxiety and psychological distress in young adults.
+S312|UNCLEAR||Links early electronic screen exposure to autism-like characteristics, but it is in doubt whether the exposure includes internet-connected use.
+S313|INCLUDE||Links exposure to alcohol-related social media content to alcohol use among young people.
+S314|INCLUDE||Links cyberbullying victimization to substance use and psychological difficulties in adolescents.
+S315|INCLUDE||Synthesizes accessibility and trust barriers in e-commerce for blind and low-vision people.
+S316|INCLUDE||Links problematic gaming and gaming duration to depression, anxiety and suicidality.
+S317|INCLUDE||Links loot boxes and simulated gambling to problem gambling severity and gaming disorder.
+S318|INCLUDE||Links generative AI use to delusional beliefs and worsening psychotic symptoms.
+S319|INCLUDE||Links heavy social media use to depression, anxiety and self-harm or suicidal ideation.
+S320|INCLUDE||Links childhood screen exposure, including smartphones and tablets, to ADHD-type and internalizing symptoms.
+S321|INCLUDE||Links image-focused social media use to body dissatisfaction, anxiety and disordered eating in women and girls.
+S322|UNCLEAR||Links digital screen use to headache and migraine, but it is in doubt whether headache counts as a tracked condition and whether the use is internet-connected.
+S323|INCLUDE||Links parents' social media engagement to low mood and disordered eating behaviours.
+S324|UNCLEAR||Links screen time to autism-like symptoms, but it is in doubt whether the exposure includes internet-connected use.
+S325|UNCLEAR||Links social media and technology use to youth mental health, but the abstract does not name a tracked condition.
+S326|INCLUDE||Links depression to companionship-oriented conversational AI use.
+S327|UNCLEAR||Covers TikTok/Douyin and dementia, but the abstract does not state a finding that links the condition and the exposure.
+S328|EXCLUDE|E4|Evaluates LLM-based mental health interventions for clinical outcomes and efficacy.
+S329|INCLUDE||Links social network use to suicidal behavior in adolescents and young adults through mechanisms such as cyberbullying.
+S330|INCLUDE||Links social media use to depression and anxiety.
+S331|UNCLEAR||Reports anxiety and depressive symptom prevalence in esports players, but it is in doubt whether this links the conditions to gaming exposure.
+S332|INCLUDE||Synthesizes accessibility barriers in digital games for autistic players and people with intellectual disabilities.
+S333|INCLUDE||Links nomophobia and excessive smartphone use to anxiety and depression in nursing students.
+S334|INCLUDE||Synthesizes prevalence and risk factors of problematic internet, phone and gaming use among people with intellectual disability.
+S335|UNCLEAR||Covers online communities for stroke survivors and caregivers, but it is in doubt whether it reports a finding linking stroke and online peer support or only design elements.
+S336|INCLUDE||Synthesizes research linking online hate to depression, anxiety and PTSD.
+S337|UNCLEAR||Covers online communities and young people's mental health, but no tracked condition or finding is stated.
+S338|UNCLEAR||Covers web accessibility for people with disabilities, but it is in doubt whether it synthesizes barriers they meet or only engineering methods.
+S339|UNCLEAR||Links problematic gaming to mental health as risk factor and outcome, but the abstract does not name a tracked condition.
+S340|UNCLEAR||No abstract; the title pairs problematic and short-form digital media use with mental health but names no tracked condition or finding.
+S341|INCLUDE||Synthesizes benefits of videogame play among neurodivergent people, including autistic people.
+S342|INCLUDE||Links screen time, with smartphone-related behaviors covered, to anxiety and depressive symptoms in youth.
+S343|UNCLEAR||Links social media use to students' adoption of mental health labels, but it is in doubt whether label adoption measures a tracked condition.
+S344|INCLUDE||Links problematic internet use to anxiety in adolescents.
+S345|INCLUDE||Links adverse childhood experiences to problematic social media use.
+S346|UNCLEAR||Covers online gambling design and its connection to harm, but it is in doubt whether gambling problems were measured.
+S347|UNCLEAR||Links mental health status to online gambling behavior, but the abstract does not name a tracked condition that was measured.
+S348|INCLUDE||Synthesizes determinants of online gambling addiction, including technological accessibility.
+S349|INCLUDE||Links selfie-related online behaviors to body dissatisfaction and eating disorder symptoms.
+S350|INCLUDE||Links excessive digital device use, including smartphones and social media, to anxiety and depressive symptoms.
+S351|EXCLUDE|E3|Assesses the quality of ADHD information on social media, with no finding linking people with ADHD to the exposure or its harm.
+S352|INCLUDE||Links internet gaming disorder to non-suicidal self-injury in adolescents.
+S353|INCLUDE||Links intensive and problematic social media use to anxiety in adolescents.
+S354|INCLUDE||Links social media addiction to anxiety and depression.
+S355|INCLUDE||Synthesizes the impact of social media use on student mental health, including anxiety and depression.
+S356|UNCLEAR||Covers TikTok use and adolescent mental health, but the abstract names no tracked condition and reports no finding.
+S357|INCLUDE||Links internet addiction to depression and suicidal ideation among left-behind and migrant children.
+S358|INCLUDE||Links social media and general screen use to internalizing symptoms in children and adolescents.
+S359|UNCLEAR||Links screen exposure to internalizing problems and hyperactivity, but it is in doubt whether the exposure includes internet-connected use.
+S360|UNCLEAR||Links screen exposure under age two to language delay and emotional problems, but both a tracked condition and internet-connected use are in doubt.
+S361|INCLUDE||Links doomscrolling to anxiety and psychological distress.
+S362|EXCLUDE|E3|Rates the quality of professionals' TikTok videos about mental health conditions, with no finding linking people with a condition to the exposure.
+S363|INCLUDE||Synthesizes the relationship between selfie behaviours and body image concerns.
+S364|INCLUDE||Links internet addiction and ADHD symptoms over time in males and females.
+S365|INCLUDE||Links problematic short-form video use to anxiety and depressive symptoms in young adults.
+S366|INCLUDE||Links social media addiction to anxiety and depression in Generation Z.
+S367|INCLUDE||Pools associations between social media use and depression, anxiety and internalising symptoms in adolescents.
+S368|INCLUDE||Links problematic social media use to depressive symptoms, anxiety symptoms and psychological distress in students.
+S369|INCLUDE||Links problematic and appearance-oriented social media use to social anxiety in adolescents.
+S370|INCLUDE||Links passive and problematic social media use to appearance anxiety in Hong Kong youth.
+S371|INCLUDE||Links social media use to body dissatisfaction and to alcohol and tobacco use.
+S372|INCLUDE||Links frequent social media engagement to anxiety in women across age groups.
+S373|INCLUDE||Links social media use to body surveillance and genital dissatisfaction in women.
+S374|UNCLEAR||Links social media use to youth mental health with mixed results, but the abstract does not name a tracked condition.
+S375|INCLUDE||Depression and anxiety were linked to internet, smartphone and social media addiction in Vietnamese youth.
+S376|INCLUDE||Anxiety and depression symptoms are linked to social media overuse, social comparison and cyberbullying.
+S377|UNCLEAR||Gambling disorder and online gambling are both in the title, but with no abstract a synthesized finding linking them cannot be confirmed.
+S378|INCLUDE||Excessive social media use is linked to higher anxiety and depression scores in children in developing countries.
+S379|INCLUDE||Non-suicidal self-injury, depressive symptoms and suicidal ideation are linked to higher social media and digital use.
+S380|INCLUDE||Doomscrolling on social media is linked to anxiety, depression, distress and PTSD.
+S381|INCLUDE||Depressive symptoms and anxiety are linked to screen time that includes social media and smartphone use.
+S382|INCLUDE||Depression and anxiety symptoms are linked to daily social media time and social comparison in adolescents.
+S383|INCLUDE||Anxiety and psychiatric symptoms are linked to problematic or excessive social media use in teenagers.
+S384|INCLUDE||Musculoskeletal pain, anxiety and sadness are linked to excessive social media use in young people.
+S385|INCLUDE||Anxiety and depression are linked to digital media addiction in 12 of 17 studies.
+S386|INCLUDE||Depression risk is linked to intensive internet use patterns in adolescents, with a protective effect for academic use.
+S387|INCLUDE||Body dissatisfaction is linked to intensive and appearance-focused social media use.
+S388|INCLUDE||Anxiety is linked to Instagram use among university students.
+S389|EXCLUDE|E1|The review covers AI chatbot harms such as disinformation and fraud, with no tracked condition.
+S390|UNCLEAR||Endometriosis (chronic illness and pain) is studied with social media misinformation and peer support, but it is in doubt whether content analysis findings link the condition to the exposure.
+S391|INCLUDE||Anxiety and depressive symptoms and body-image concerns are linked to increased or problematic social media use in athletes.
+S392|UNCLEAR||ADHD, depression and anxiety symptoms are linked to screen time, but the abstract does not say whether screen time includes internet-connected use.
+S393|INCLUDE||Depression, anxiety and ADHD symptoms are linked to social media, gaming and problematic internet use.
+S394|INCLUDE||Anxiety, depressive symptoms and body image concerns are linked to social media use in athletes.
+S395|INCLUDE||Body image disturbance and restrictive eating are linked to idealized body content on social media.
+S396|INCLUDE||Problematic gambling is linked to dark patterns and chance-based rewards in video games.
+S397|UNCLEAR||Algorithmic recommendation is the exposure, but it is in doubt whether a tracked condition was measured beyond well-being and problematic engagement.
+S398|INCLUDE||ADHD is linked to problematic social media use in youth in all studies that assessed it.
+S399|INCLUDE||Tobacco and e-cigarette use and mental health problems are linked to social media use in young people.
+S400|INCLUDE||Trauma exposure and PTSD symptoms are linked to problematic gaming.
+S401|INCLUDE||Among people with ADHD, problematic internet use, gaming, social media and smartphone use are synthesized by gender.
+S402|INCLUDE||Depression, anxiety and other psychopathology are related to internet addiction and problematic media use, with mixed direction.
+S403|EXCLUDE|E1|The review maps social media health promotion among minorities, with no tracked condition studied.
+S404|INCLUDE||Depression and anxiety are linked to online gaming addiction in India.
+S405|UNCLEAR||ADHD misinformation on TikTok is tied to inaccurate self-diagnosis, but it is in doubt whether this links the condition itself to the exposure.
+S406|INCLUDE||Anxiety, depression and depressive symptoms are linked to cyberbullying victimization and involvement.
+S407|UNCLEAR||The title gives social media use and mental health, but with no abstract the tracked condition and the finding are in doubt.
+S408|INCLUDE||The title states a review of psychiatric comorbidities linked to internet gaming disorder in adolescents.
+S409|INCLUDE||Autistic adults' accessibility barriers in web and mobile apps are synthesized across 23 papers.
+S410|UNCLEAR||Social networking site use is linked to mental health, but it is in doubt whether ill-being includes a tracked condition.
+S411|INCLUDE||Depression and anxiety symptoms are linked to social media overuse in college students.
+S412|INCLUDE||Depression, anxiety and suicidal ideation are linked to cyberbullying in adolescent girls.
+S413|UNCLEAR||Screen use and sleep are studied in autistic children, but the abstract does not say whether the screen use includes internet-connected use.
+S414|INCLUDE||Anxiety and depression are linked to high or problematic social media use in Arab youth.
+S415|UNCLEAR||Blind and visually impaired people face accessibility barriers, but it is in doubt whether professional cybersecurity tools count as an online exposure in ordinary use.
+S416|UNCLEAR||Adults with Down syndrome meet interface challenges in web, mobile and other assistive technologies, but it is in doubt whether online accessibility barriers are a synthesized exposure.
+S417|INCLUDE||Anxiety and depression correlate with excessive social media use in adolescents.
+S418|UNCLEAR||Racism spread on social media and mental health are reviewed, but the tracked condition and whether the mental health finding concerns the online form are in doubt.
+S419|UNCLEAR||Students with specific learning disability and the digital divide are reviewed, but it is in doubt whether online accessibility barriers are covered and what was found.
+S420|INCLUDE||Pathological gambling is linked to online gambling, mainly when combined with land-based gambling.
+S421|INCLUDE||Depressive and anxious mood is linked to algorithmic exposure and social comparison among minoritized groups.
+S422|INCLUDE||Depression is linked to social media and device use through findings that cutting use may alleviate it.
+S423|INCLUDE||Depression is linked bidirectionally to higher smartphone use in a review of internet addiction and sleep.
+S424|INCLUDE||Depression and anxiety are linked to social media use in youth across reviews.
+S425|INCLUDE||Anxiety and depression are linked to social media addiction in university students.
+S426|INCLUDE||Depression and anxiety risk is linked to social comparison and cyberbullying where emotion regulation is poor.
+S427|UNCLEAR||People with cognitive impairment face privacy violations from home monitoring, but it is in doubt whether these technologies count as an online exposure.
+S428|UNCLEAR||Autism and large language model bias are reviewed, but it is in doubt whether potential harm amounts to a finding on autistic people's ordinary chatbot use.
+S429|INCLUDE||Negative body image is linked to idealized content and self-presentation on social media.
+S430|UNCLEAR||Autism and autistic-like symptoms are studied against screen time with mixed results, but it is in doubt whether this includes internet-connected use.
+S431|INCLUDE||ADHD is linked to internet gaming disorder and problematic internet use in adolescents.
+S432|INCLUDE||Social anxiety and adverse childhood experiences are pooled as factors associated with digital addiction.
+S433|EXCLUDE|E1|The review covers fertility and reproductive health content on social media, with mental health and body image only as content themes and no tracked condition studied.
+S434|INCLUDE||Anxiety, depression and mental health disorders are linked to frequent social media use in high school students.
+S435|INCLUDE||ADHD symptoms are linked bidirectionally to excessive internet use and internet addiction.
+S436|INCLUDE||Depressive symptoms are linked to high social media use in adolescents.
+S437|INCLUDE||Anxiety, depression and body image are linked to daily social media use.
+S438|INCLUDE||Psychological distress symptoms are linked to excessive social media engagement in adolescents.
+S439|INCLUDE||Psychological distress, anxiety and depressive symptoms are linked to problematic smartphone use in students.
+S440|INCLUDE||Psychological distress, depression and anxiety are linked to internet gaming disorder.
+S441|EXCLUDE|E3|The review describes concussion content on social media, with no finding linking brain injury to an online exposure or harm.
+S442|INCLUDE||Anxiety and depression are identified as risks of excessive digital technology use including social media.
+S443|INCLUDE||Excessive social media use emerged as a risk factor for emotional deterioration in a review measuring anxiety and depression.
+S444|INCLUDE||Deaf and hard-of-hearing students face accessibility obstacles in online learning.
+S445|UNCLEAR||Young people with mental health issues use online peer support, but it is in doubt whether proposed theoretical mechanisms amount to a finding linking the two.
+S446|INCLUDE||Depression and anxiety are linked to problematic TikTok use in adolescents.
+S447|INCLUDE||Anxiety and depression are linked to excessive smartphone use in adults.
+S448|INCLUDE||Depression is linked to internet addiction among adolescents in Pakistan.
+S449|INCLUDE||Cannabis use shows a potential association with problematic internet use.
+S450|INCLUDE||Substance use disorder and problematic internet use are synthesized together in men, with shared risk patterns and moderators.
+S451|INCLUDE||Negative body image and anabolic steroid use are linked to appearance-related social media use in men.
+S452|INCLUDE||Adverse childhood experiences and poor mental health are synthesized as risk factors for problematic social media use.
+S453|INCLUDE||Anxiety and depression are linked to problematic social media use, cyberbullying and social comparison in youth.
+S454|INCLUDE||Non-suicidal self-injury is linked to problematic internet use and internet gaming disorder.
+S455|UNCLEAR||ADHD is linked to children's screen time, but the abstract does not say whether screen time includes internet-connected use.
+S456|INCLUDE||Gambling problems are linked to gaming and loot boxes.
+S457|INCLUDE||Adolescent anxiety is linked to social media use through social media rumination.
+S458|INCLUDE||Depression and anxiety are linked to social media use, image content and cyberbullying in teens.
+S459|INCLUDE||Anxiety and depression are among the outcomes positively associated with social media use in adolescents and adults.
+S460|EXCLUDE|E3|The review synthesizes policy and platform recommendations, with no finding linking a condition to social media use.
+S461|INCLUDE||Depression and anxiety are considered in relation to social networking, with beneficial and negative effects reported.
+S462|INCLUDE||People with mental illness use social media to seek support and share experiences, with reliability and privacy concerns.
+S463|INCLUDE||Anxiety and depression are linked to problematic use and passive scrolling in adolescents.
+S464|INCLUDE||Body image concerns such as body shame are linked to social media use.
+S465|INCLUDE||Anxiety and depression are correlated with social media use in Generation Z.
+S466|EXCLUDE|E1|The review maps online gambling research in Islamic countries, with no gambling problem or other tracked condition analysed.
+S467|INCLUDE||Depression, anxiety and attention problems are linked to excessive screen time that includes problematic social media behaviour.
+S468|INCLUDE||ADHD and social media addiction are synthesized together among adults, with shared cultural influences.
+S469|INCLUDE||ADHD symptoms are linked to screen time including video games and to problematic media use in children.
+S470|INCLUDE||Depression is a synthesized outcome of commercial conversational agent use in older adults, with mostly positive effects.
+S471|INCLUDE||Depression and anxiety are linked to social media use in young adults.
+S472|INCLUDE||Anxiety and depression are linked to social media use in adolescents.
+S473|UNCLEAR||Social media's effect on mental health and substance use is a theme, but the abstract does not state the condition measured or the linking finding.
+S474|INCLUDE||Self-harm and suicidality are linked to cyber victimization, self-harm content and problematic social media use.
+S475|INCLUDE||Anxiety and depression are reported consequences of cyberbullying of celebrities on X.
+S476|INCLUDE||Alcohol use and alcohol-related problems are linked to posting and seeing alcohol content on social media.
+S477|INCLUDE||Self-harm and suicidal behaviour are linked to intensive screen and internet time in adolescents.
+S478|INCLUDE||Depression is positively related to social media addiction across 27 articles.
+S479|INCLUDE||Depression and anxiety severity are linked to social media use and cyberbullying in young people.
+S480|UNCLEAR||Suicidal ideation and attempts are studied with media coverage and social media, but the stated findings concern media reporting and leave the online part in doubt.
+S481|UNCLEAR||Youth mental health, misinformation and harmful content on social media are covered, but it is in doubt whether a tracked condition is linked to the exposure.
+S482|UNCLEAR||Psychological distress is linked only to television and smartphone use only to loneliness, so a link between a tracked condition and online use is in doubt.
+S483|EXCLUDE|E3|The review analyses how newspapers portray adolescent social media use, with no finding on the actual relation between a condition and use.
+S484|INCLUDE||Depression and anxiety are the main outcomes linked to social comparison and addiction-like social media use.
+S485|UNCLEAR||People with dementia are monitored by surveillance technology, but it is in doubt whether this is an online exposure and whether stakeholder values are a linking finding.
+S486|INCLUDE||Cannabis use is linked to video gaming in most studies, with some null and negative results.
+S487|INCLUDE||People with endometriosis, a chronic illness, use online peer communities for psychosocial support, with concerns about unreliable information.
+S488|INCLUDE||Depression and anxiety are reported as resulting from social media use in Malaysia.
+S489|EXCLUDE|E3|The review maps how depression and anxiety are portrayed in media, with no finding linking having the condition to an online exposure.
+S490|INCLUDE||Disabled people meet technical and attitudinal accessibility barriers to online activism.
+S491|UNCLEAR||People with disabilities face inaccessible educational games, but it is in doubt whether online games are covered and whether barriers are a synthesized finding.
+S492|INCLUDE||Depressive and anxious symptoms are linked to problematic social media use in young people.
+S493|INCLUDE||Depression, anxiety and other mental disorders are linked to excessive smartphone use in college students.
+S494|INCLUDE||Substance use is linked to cyber dating abuse, while anxiety and depression were not significant.
+S495|INCLUDE||Non-suicidal self-injury is linked to cyberbullying, with depression and anxiety as mediators.
+S496|UNCLEAR||Cybergrooming is linked to lower mental well-being and problematic internet use, but it is in doubt whether a tracked condition was measured.
+S497|INCLUDE||Suicidal behaviour is linked to suicide content on social media, with both contagious and protective effects.
+S498|INCLUDE||Anxiety and depression are linked to excessive social media use and aspirational content.
+S499|UNCLEAR||Depressive symptoms, substance use and social media use are all reviewed, but the abstract reports them separately and leaves a linking finding in doubt.
+S500|INCLUDE||People with long COVID were studied for the effect of online peer support on mental health outcomes, with unclear evidence.
+S501|UNCLEAR||Covers TikTok content on eating disorders, ADHD, autism and other conditions, but the abstract describes topics and methods and leaves in doubt whether any finding links condition and exposure.
+S502|UNCLEAR||Social media gambling advertising is linked to gambling behaviour, but it is in doubt whether gambling problems were measured.
+S503|UNCLEAR||Video gaming is linked to young adults' mental health, but the abstract names only psychological well-being and stress, so a tracked condition is in doubt.
+S504|INCLUDE||Internet addiction and gaming disorder are linked to disordered eating and weight control behaviour in children and adolescents, with mixed findings.
+S505|INCLUDE||Excessive social media use and comparison with idealised images are linked to depressive symptoms in adolescents.
+S506|INCLUDE||Synthesizes factors mediating the effects of social media on adolescent depression and anxiety.
+S507|INCLUDE||Trauma exposure is linked to severity of gaming disorder symptoms across the reviewed studies.
+S508|INCLUDE||Synthesizes accessibility barriers and enablers that people with motor neuron disease meet in video gaming.
+S509|UNCLEAR||Autism is linked to longer screen use and screen addiction, but the abstract does not say whether screen time included internet-connected use.
+S510|INCLUDE||Anxiety and depression in those aged 18 or under are linked to screen time that includes smartphones and video games.
+S511|UNCLEAR||ADHD symptoms are linked to screen time, but the abstract does not say whether screen time included internet-connected use.
+S512|INCLUDE||TikTok use is linked to adolescent body image and spread of psychiatric symptoms.
+S513|INCLUDE||Duration and problematic patterns of social media use are linked to body dissatisfaction in preadolescents and adolescents.
+S514|UNCLEAR||Social media use is linked to adolescent mental health and ill-being, but the abstract names no tracked condition.
+S515|INCLUDE||Social network site stressors such as FoMO and overload are linked to anxiety and depression.
+S516|INCLUDE||Social media use is associated with depression, anxiety and psychological distress in most of the adolescent studies.
+S517|INCLUDE||Excessive social media use is linked to depression and anxiety among adolescents.
+S518|INCLUDE||Social media filters are linked to anxiety, depression and body dissatisfaction in adolescent girls.
+S519|UNCLEAR||Social media use is linked to poor sleep and mental health in youth, but the abstract names no tracked condition.
+S520|INCLUDE||Frequent social media use is associated with depressive symptoms and anxiety in children.
+S521|INCLUDE||Extended daily social media use is correlated with depression, anxiety and stress among Saudi university students.
+S522|UNCLEAR||Social media addiction is linked to poorer mental health in Nigerian students, but the abstract names no tracked condition.
+S523|INCLUDE||Synthesizes the accessibility barriers that people with visual impairment and blindness meet in websites and applications.
+S524|INCLUDE||Depression and online game addiction in adolescents are linked in both directions.
+S525|INCLUDE||Bullying and cyberbullying victimization are linked to anxiety, depression and suicidality in adolescents.
+S526|INCLUDE||Social media use is linked to psychosocial outcomes including depression and anxiety in older adults, with mixed longitudinal findings.
+S527|INCLUDE||Social networking site exposure is associated with non-suicidal self-injury in children and adolescents.
+S528|INCLUDE||Cyberbullying is associated with depression, anxiety and stress in young people.
+S529|EXCLUDE|E3|Maps the research methods used to study online self-harming and suicidal behavior and reports no finding linking condition and exposure.
+S530|INCLUDE||No abstract; the title states a review of social media use in relation to eating disorder risk in young people.
+S531|INCLUDE||Synthesizes social media usage, risk and benefit among people with intellectual disability.
+S532|INCLUDE||Social media and celebrity content are linked to body image disturbance.
+S533|EXCLUDE|E3|Catalogues outcome measures used in trials on problematic internet use and reports no finding linking a condition to the exposure.
+S534|UNCLEAR||No abstract; the title leaves in doubt which mental health conditions and what kind of screen time were covered.
+S535|INCLUDE||Internet gaming disorder and excessive social media use are linked to psychiatric comorbidities and worsening of existing mental health issues in children and adolescents.
+S536|UNCLEAR||Digital exclusion is said to be greater in people with mental health problems, but the review targets inclusion initiatives, so a tracked exposure and a synthesized link are in doubt.
+S537|INCLUDE||Synthesizes social media use by people with dementia, including support, accessibility needs and privacy risks.
+S538|UNCLEAR||TikTok content is reviewed for effects on youth mental health, but the abstract does not say which conditions or what link was found.
+S539|UNCLEAR||Covers game accessibility for people with disabilities, but the abstract maps research attention and leaves online use and any finding on barriers in doubt.
+S540|INCLUDE||Social media use is associated with depression in the harmonized effects for children and adolescents.
+S541|INCLUDE||Social media experience, including cyberbullying and traumatizing content, is studied with depression and anxiety among Black users.
+S542|INCLUDE||Smartphone addiction in college students is associated with depression, adult ADHD and insomnia.
+S543|INCLUDE||Cyberbullying involvement is associated with adolescent substance use, especially tobacco and alcohol, with mixed results for illegal substances.
+S544|INCLUDE||Cyberbullying and stalking victims experienced depression, anxiety and suicidal thoughts.
+S545|EXCLUDE|E3|Describes the sources, formats and nature of autism content on social media and reports no finding linking autism to a tracked exposure or harm.
+S546|UNCLEAR||Longer and earlier screen exposure is linked to autism risk, but the abstract does not say whether screen time included internet-connected use.
+S547|INCLUDE||Social comparison and envy on social networking sites are correlated with depression.
+S548|EXCLUDE|E1|Maps research on gambling activities in digital games and esports, with no gambling problem or other tracked condition named.
+S549|INCLUDE||Exposure to COVID-19 news on social media is linked to symptoms of depression and anxiety in the general population.
+S550|INCLUDE||Intensive social media use is related to body dissatisfaction and eating disorders in adolescents and young adults.
+S551|UNCLEAR||Sexting and cyberbullying are examined against psychological health outcomes, but it is in doubt whether general sexting is a tracked exposure and which conditions were synthesized.
+S552|INCLUDE||Loot box use is correlated with gambling addiction, though causation is not shown.
+S553|UNCLEAR||Micro-betting and fantasy sports are linked to problem gambling, but the abstract leaves in doubt whether the betting studied was online.
+S554|INCLUDE||Problematic internet use in children is associated with psychiatric disorders.
+S555|INCLUDE||Problematic internet use in left-behind children is associated with higher anxiety, depression and suicidal ideation.
+S556|UNCLEAR||Social media use shows no clear strong association with adolescent mental health problems, but the abstract names no tracked condition.
+S557|INCLUDE||Synthesizes use and benefits of Facebook peer support groups among women with endometriosis, a chronic illness.
+S558|UNCLEAR||ADHD symptoms are linked to screen use, but the abstract does not say whether screen use included internet-connected use.
+S559|INCLUDE||A nuanced relationship is reported between social media use and depression in older adults.
+S560|EXCLUDE|E1|Outcomes are mental health awareness and help-seeking attitudes, with no tracked condition measured.
+S561|INCLUDE||Synthesizes which social media people with visual impairment use.
+S562|UNCLEAR||Trials of psychological interventions for chronic illness through social media may be E4, but peer-to-peer interaction was the most used form, so online peer support is in doubt.
+S563|INCLUDE||Synthesizes accessibility barriers in online learning platforms for students with disabilities, including cognitive disabilities.
+S564|UNCLEAR||Social comparison on social media is linked to poorer maternal well-being and mental health, but the abstract names no tracked condition.
+S565|INCLUDE||Limiting, abstaining from or getting therapy for social media use is linked to changes in depression and anxiety, with depression improving most often.
+S566|INCLUDE||Synthesizes the relationship between social media use and social anxiety.
+S567|INCLUDE||Smartphone and social media use among teenagers relates to mental distress, self-harm and suicidality.
+S568|UNCLEAR||Social media use is correlated with mental and physical health in adolescent athletes, but the findings name no tracked condition.
+S569|INCLUDE||Exposure to alcohol content on social media is linked to mothers' alcohol consumption.
+S570|INCLUDE||Nonconsensual sharing of intimate images is associated with depression, anxiety and suicidal ideation in young people.
+S571|INCLUDE||Social media and smartphone screen time in adolescents is associated with depression risk in girls.
+S572|INCLUDE||Exposure to idealised influencer images is linked to body image dissatisfaction.
+S573|INCLUDE||Esports gambling is linked to high scores on problem gambling scales.
+S574|INCLUDE||Problematic gaming during the pandemic is correlated with depression and anxiety.
+S575|UNCLEAR||Covers social media use and video accuracy for stroke, but it is in doubt whether stroke counts as a tracked condition and whether a linking finding is reported.
+S576|UNCLEAR||Tracking of people with dementia in care facilities is linked to independence and strain, but it is in doubt whether this is an online exposure met in ordinary use.
+S577|INCLUDE||Synthesizes web accessibility for people with dyslexia, finding that design customization improved their browsing and reading.
+S578|INCLUDE||Peer interaction on social media among people with chronic conditions is linked to their relationships with health professionals.
+S579|INCLUDE||Depression, anxiety and ADHD are reported as predisposing factors for gaming disorder in children and adolescents.
+S580|INCLUDE||Internet addiction and problematic smartphone use are associated with depression and anxiety during the pandemic.
+S581|UNCLEAR||Covers smartphone use by people with vision impairment, but most papers developed interfaces, so a finding on ordinary use or accessibility barriers is in doubt.
+S582|INCLUDE||Adverse childhood experiences are associated with adult dating violence, which by the title includes online dating violence.
+S583|INCLUDE||Frequent and prolonged social network use is related to anxiety, mood and eating disorders in young adults.
+S584|INCLUDE||Cyberbullying victimization is associated with suicidal ideation and attempts in adolescent students.
+S585|INCLUDE||Social anxiety and problematic online gaming are strongly associated, in both directions.
+S586|INCLUDE||Among social media users in the pandemic, a history of anxiety, depression or chronic illness is linked to more panic, and social media use to more fear.
+S587|EXCLUDE|E3|The search on internet addiction, loneliness and suicidal ideation found no studies, so there is no synthesized finding linking them.
+S588|UNCLEAR||Internet use for communication is associated with better mental health in older adults, but the abstract names no tracked condition.
+S589|INCLUDE||Reported cases and one study link gaming disorder or abrupt gaming disruption to psychosis, with limited evidence.
+S590|UNCLEAR||Sports betting advertising has its strongest relationship with betting among high-risk problem gamblers, but it is in doubt whether online betting or advertising was synthesized.
+S591|UNCLEAR||Greater mobile phone and wireless device use may be associated with poorer mental health in children and adolescents, but the abstract names no tracked condition.
+S592|INCLUDE||Internet addiction in adolescents is linked to depression, anxiety, suicide and other psychopathology.
+S593|INCLUDE||Loot box engagement is positively related to problematic gambling and gaming.
+S594|INCLUDE||Synthesizes how people with eating disorders, depression, substance use and other mental disorders use online peer-to-peer support.
+S595|INCLUDE||Synthesizes barriers, safety concerns and accessibility in online dating for people with disabilities.
+S596|INCLUDE||Synthesizes benefits and challenges of online peer support for people with multiple sclerosis.
+S597|INCLUDE||Synthesizes benefits and challenges of online peer support for people with Parkinson disease.
+S598|INCLUDE||Gaming disorder in Latin America and the Caribbean is associated with mental disorders and with tobacco and alcohol use.
+S599|INCLUDE||Problem gaming is associated with suicidal ideation and likely with suicide attempts.
+S600|INCLUDE||Depressed and anxious people are reported as prone to problematic smartphone use.
+S601|INCLUDE||Social comparison with thin-ideal images on social media is linked to body dissatisfaction and disordered eating.
+S602|INCLUDE||Synthesizes digital experiences, including harmful content and cyberbullying, of adolescents with pre-existing anxiety, depression, eating and self-injury conditions.
+S603|INCLUDE||Social media use is positively related to alcohol consumption in most studies that tested it.
+S604|UNCLEAR||Social media use is associated with fewer mental health concerns among LGBTQ youth, but the abstract names no tracked condition.
+S605|INCLUDE||Narratively synthesizes the relationship between social media use and body image concerns and eating disorder symptoms in adolescent girls.
+S606|UNCLEAR||Sports betting is associated with problem gambling, but the abstract leaves in doubt whether online betting was part of the synthesis.
+S607|UNCLEAR||Covers online learning accessibility for students with disabilities, but it is in doubt whether findings on barriers or use are reported beyond design strategies.
+S608|INCLUDE||Social anxiety constructs may predict some technology-mediated sexual interactions, including sexting and internet sex addiction.
+S609|UNCLEAR||Synthesizes harmful YouTube content on self-harm, alcohol, drugs and body image, but it is in doubt whether any condition in viewers is linked to it.
+S610|INCLUDE||Video gaming during the pandemic is linked to lower anxiety and depression, with detrimental effects in at-risk individuals.
+S611|INCLUDE||Gaming disorder in children is linked to increased anxiety and depression.
+S612|INCLUDE||Social networking site use is positively associated with depression, mediated by envy.
+S613|INCLUDE||Depression, anxiety and body image problems are reported as risks associated with social media use in children and adolescents.
+S614|INCLUDE||Cyberbullying victimization in ethnic minority youth is linked to depression, anxiety, substance abuse and suicidal ideation.
+S615|INCLUDE||Internet addiction is associated with depression and anxiety in university students.
+S616|INCLUDE||Cybervictimization and depression are robustly associated among adolescents, possibly in both directions.
+S617|INCLUDE||Social media use is positively associated with depression and anxiety in most of the adolescent articles.
+S618|UNCLEAR||TikTok studies on eating disorders and tics are among those reviewed, but the abstract is descriptive and leaves a finding linking condition and exposure in doubt.
+S619|INCLUDE||Cyberbullying victimization is associated with suicidal ideation, suicide attempts and self-harm in adolescents.
+S620|INCLUDE||Social network use is linked to the development of anorexia and bulimia in female adolescents.
+S621|INCLUDE||Social media use is linked to body dissatisfaction and restrictive eating, while only one study linked selfie posting to an eating disorder.
+S622|INCLUDE||Synthesizes accessibility problems on websites and mobile apps, including those met by disabled people in user testing.
+S623|INCLUDE||Summarizes studies correlating social media use and addiction with depression in adolescents, with controversial results.
+S624|UNCLEAR||Covers mobile app accessibility for people with cognitive, motor and sensory disabilities, but the results given are guideline advice and leave a synthesized finding on barriers in doubt.
+S625|INCLUDE||Instagram use is linked to symptoms of depression in young people.
+S626|INCLUDE||Students with disabilities; online learning access barriers; barriers linked to stress, anxiety and learning loss.
+S627|INCLUDE||Disordered gambling symptoms (and mood) are positively related to loot box engagement and spending.
+S628|UNCLEAR||Covers digital games and mental health including depression, anxiety and ADHD, but the abstract mixes ordinary gaming with therapeutic use and does not state a clear linking finding.
+S629|INCLUDE||Suicidal thoughts and behaviors are associated with social media and smartphone use frequency and smartphone addiction.
+S630|UNCLEAR||Online peer support for mental health issues is covered, but the abstract describes one platform and leaves the condition and any synthesized linking finding in doubt.
+S631|INCLUDE||Clinically depressed young people; social networking use; synthesized positive and negative perceptions, including social comparison and cyberbullying, compared with undiagnosed peers.
+S632|INCLUDE||Depressive symptoms in older adults; online social networking; use associated with decreased depressive symptoms.
+S633|UNCLEAR||People with epilepsy and peer support that includes online groups and forums, but it is in doubt whether a finding specific to the online form links it to the condition.
+S634|EXCLUDE|E1|Measures the prevalence of health misinformation by topic on social media; eating disorders and drugs appear only as content topics, not as people with or measures of a condition.
+S635|INCLUDE||Anxiety, depression and neurological disorders in adults; smartphone addiction; consistent associations reported.
+S636|INCLUDE||Psychological distress; social network site use; use is associated with distress.
+S637|UNCLEAR||Social media use is linked to adolescent mental health, but the abstract does not say which conditions or symptoms are covered.
+S638|INCLUDE||Depression in older adults; social networking site use; limited evidence of association with lower depression.
+S639|UNCLEAR||Suicidal behaviours and moderated online forums are covered, but the synthesis concerns moderators' professional practices, so a linking finding is in doubt.
+S640|INCLUDE||Young people with intellectual disability; bullying and cyberbullying; risk factors and consequences synthesized.
+S641|INCLUDE||Suicidal and self-harm behaviors; cyberbullying; factors altering the association reviewed, including autism and developmental disorders.
+S642|INCLUDE||Depression and suicidal behaviour in students; social media use; use may increase risk.
+S643|UNCLEAR||Sexting outcomes include mental health, trauma and victimisation, but the abstract does not name a tracked condition measure or say clearly that image-based abuse is linked to it.
+S644|UNCLEAR||Depressive symptoms are linked to screen time, but the abstract does not say whether screen time includes internet-connected use.
+S645|INCLUDE||Negative body image in adolescents; social networking use and appearance content; robust association reported.
+S646|INCLUDE||Anxiety and depression in college students; problematic smartphone use; positive correlations, more disparate for depression.
+S647|UNCLEAR||Excessive social media use and mental health are the aim, but the reported results name only attachment, screen time and perceived stress, so a tracked condition is in doubt.
+S648|INCLUDE||Body image disturbance; selfie activities on social media; selfie editing and viewing linked to body dissatisfaction.
+S649|EXCLUDE|E3|People with visual impairments and digital game accessibility are present, but the review catalogs design features and gives no finding linking the condition to an online exposure.
+S650|UNCLEAR||A small negative association between social media use and mental health is reported, but the specific conditions or symptoms are not named.
+S651|UNCLEAR||Cyberbullying is linked to mental health outcomes in young people, but no tracked condition or symptom measure is named.
+S652|INCLUDE||Depression and anxiety; gaming disorder; summarizes reviews of their associations using counts of associations and finds selective reporting.
+S653|UNCLEAR||Alcohol use and hazardous drinking are linked to digital alcohol marketing, but it is in doubt whether such marketing is a tracked online exposure.
+S654|UNCLEAR||No abstract; the title gives Facebook and mental health but not the conditions covered or any finding.
+S655|INCLUDE||Depression and anxiety symptoms; Facebook-based social support; support reduced symptomology.
+S656|UNCLEAR||Social media effects on mental health are reviewed, but the abstract does not name specific conditions or state the linking finding.
+S657|INCLUDE||Anxiety, depression and psychological distress in youth; excessive social media use; significant associations reported.
+S658|INCLUDE||Alcohol and cannabis use in youth; problematic internet use; most studies found positive associations.
+S659|INCLUDE||Anxiety, depression and abuse history; online gaming addiction; identified as predisposing factors.
+S660|UNCLEAR||Privacy risk in mental health apps is a tracked exposure, but it is in doubt whether the analysis of privacy language covers people with a condition or links the two.
+S661|UNCLEAR||Screen time is linked to unfavourable psychological outcomes, but neither the tracked condition nor internet-connected screen use is specified.
+S662|INCLUDE||Adolescents who self-injure; social media use and self-harm content; the self-harm group uses social media more, and such use contributes to onset and worsening.
+S663|INCLUDE||Anxiety and depression; social media use; review reports effects of time spent on these outcomes.
+S664|UNCLEAR||Covers social media use and depression among adolescents, but the abstract describes study characteristics and leaves a synthesized linking finding in doubt.
+S665|UNCLEAR||Mobile device and social media use with sleep and mental health are covered, but no tracked condition is named and the linking finding on mental health is in doubt.
+S666|INCLUDE||People with ADHD; excessive or dependent digital use; the review links the use to ADHD characteristics and emotional impacts.
+S667|INCLUDE||Gambling behavior and problems; online gambling and gaming communities; community identification influences gambling and may protect from excess.
+S668|INCLUDE||Suicidal ideation; social media use; use can influence development of ideation.
+S669|UNCLEAR||Highly visual social media and young people's mental health are covered, but no condition is named and findings are described only as inconsistent.
+S670|INCLUDE||Women with maternal mental illness; online forums as peer support; synthesized themes of support and possible stigma reduction.
+S671|INCLUDE||People with mental health difficulties; online support forums; themes on support gained and safety challenges are synthesized.
+S672|INCLUDE||People with visual impairments; online accessibility barriers; synthesized findings on inaccessible content.
+S673|INCLUDE||Young adults with self-harm or suicidal ideation; social media use; most studies found reduced ideation and a few found negative outcomes.
+S674|INCLUDE||Children with neurodevelopmental disabilities; online peer mentorship and support groups; positive influence on participation and support.
+S675|EXCLUDE|E1|Rates the quality and readability of anorexia websites; anorexia is only the search topic, with no people with, or measures of, the condition.
+S676|UNCLEAR||Autistic children have more screen time than peers, but the abstract does not say how far screen media includes internet-connected use rather than television.
+S677|INCLUDE||Patients with chronic diseases, including chronic pain; social media communities as support; review finds social media can provide regular social support.
+S678|EXCLUDE|E3|Psychosis and social media are present, but the review examines whether functioning measures include online activity and reports no finding linking the two.
+S679|INCLUDE||Adolescents with chronic pain; YouTube videos and comments; synthesized themes of giving and receiving peer support.
+S680|INCLUDE||Depression and anxiety in adolescents; social media use; positive associations often reported.
+S681|INCLUDE||Depression and suicidality among LGB people; social media use and cyberbullying; cyberbullying associated with depression.
+S682|UNCLEAR||Online in-play betting is a tracked exposure and is called potentially more harmful, but whether gambling problems were measured and linked is in doubt.
+S683|INCLUDE||Youth suicide; social media, cyberbullying and prosuicide content; both positive and negative links found.
+S684|INCLUDE||Disabled people; web accessibility barriers on university and government websites; synthesized finding of widespread accessibility problems.
+S685|UNCLEAR||No abstract; the title links Facebook use to mental health outcomes but does not name the conditions.
+S686|INCLUDE||Self-harm and suicidal behaviour in young people; internet use, internet addiction and self-harm content; relationship reported with harms and benefits.
+S687|INCLUDE||Social anxiety, depression and bipolar/mania; self-presentation on Facebook; inauthentic presentation associated with higher social anxiety.
+S688|INCLUDE||Suicidal ideation and depression among LGBTQ youth; cyberbullying; reported as negative effects of cyberbullying.
+S689|INCLUDE||Suicidality and non-suicidal self-injury; internet addiction; higher prevalence in people with internet addiction.
+S690|INCLUDE||People with mental disorders; web accessibility barriers; synthesized finding that they face barriers perceiving, understanding and operating websites.
+S691|INCLUDE||Social anxiety; online social networking; the review synthesizes research on their relationship, though the abstract does not state the result.
+S692|INCLUDE||People with chronic illness; online peer-to-peer communities; synthesized themes on support and daily life with illness.
+S693|INCLUDE||Depressive symptoms; online social networking; the relationship is found to be complex, with positive and negative effects.
+S694|UNCLEAR||Adolescent social media use is reviewed with substance use and mental health among many topics, but a finding linking a condition to the use is in doubt.
+S695|INCLUDE||Depressive symptoms, substance use and suicidality in adolescents; cyberbullying; associations reported.
+S696|INCLUDE||Depression, anxiety and self-harm in young people; cyberbullying on social media; consistent relationship with depression, inconsistent for others.
+S697|UNCLEAR||Internet use is positively associated with mental health in older adults, but no tracked condition or symptom measure is named.
+S698|INCLUDE||Chronic diseases and depression; social media use including support; variable impact, with benefit, neutral and harm counts.
+S699|UNCLEAR||Suicidality and social media are covered, but the focus is social media as a prevention tool, so a finding linking ordinary use to suicidality is in doubt.
+S700|UNCLEAR||Internet addiction is associated with comorbid symptoms and disorder, but the abstract does not name which conditions.
+S701|EXCLUDE|E3|Maps public health uses of social networking sites; substance abuse appears only as a risk group reached, with no finding linking it to an online exposure.
+S702|INCLUDE||Self-harm and suicidality in young people; internet use and cyberbullying; both correlate with increased risk, with supportive uses also found.
+S703|INCLUDE||Depression, anxiety, ADHD and obsessive-compulsive symptoms; pathological internet use; significant correlations reported.
+S704|INCLUDE||Depressive symptoms; online peer-to-peer support groups; most eligible trials reported a positive effect, on weak evidence.
+S705|EXCLUDE|E1|Rates accuracy and readability of concussion websites; concussion is only the content topic, with no people with, or measures of, brain injury.
+S706|UNCLEAR||Suicidal distress and general-purpose conversational AI are covered, but most studies had no user present and none measured change in ideation, so the linking finding is in doubt.
+S707|INCLUDE||Depressive symptoms and distress; companion AI alteration or loss; disruptions associated with separation distress and depressive symptoms.
+S708|UNCLEAR||Epilepsy and social media misinformation are covered, but most studies analyze content accuracy, so a finding linking people with epilepsy to the exposure is in doubt.
+S709|UNCLEAR||AI chatbot responses to suicide and self-harm disclosures are synthesized, but mostly from synthetic prompts, so whether people with the condition are covered and linked is in doubt.
+S710|INCLUDE||Non-suicidal self-injury in young people; online peer support; lower frequency in one RCT, with risks of exposure and reinforcement.
+S711|INCLUDE||People with dementia, through family caregivers; smart technology monitoring, privacy and consent; synthesized themes on safety-privacy tension and consent.
+S712|INCLUDE||Autistic students; cyberbullying; prevalence range reported, with bullying involvement associated with anxiety, depression and suicidality.
+S713|EXCLUDE|E3|Suicidality and public surveillance technology are present, but the review maps the technologies and their feasibility and gives no finding linking the condition to the exposure.
+S714|INCLUDE||Users with disabilities, mainly blind and low vision; web phishing and accessibility barriers; risk shaped by unequal access to protections.
+S715|INCLUDE||People with chronic conditions; online support groups; positive social effects and possible negative effects on anxiety and distress.
+S716|INCLUDE||Blind and visually impaired users; social media accessibility barriers; key challenges synthesized.
+S717|INCLUDE||Anxiety, depression and suicidal ideation in young people; image-based sexual abuse; reported as consequences of victimization.
+S718|UNCLEAR||Technology-facilitated violence against women with disabilities is the aim, but no included study focused only on them, so a finding for this group is in doubt.
+S719|UNCLEAR||People with mental illness are flagged by digital and algorithmic alert systems, but it is in doubt whether this police and health care use is a tracked online exposure.
+S720|INCLUDE||Hearing loss and tinnitus; video gaming; four of five studies reported significant associations.
+S721|INCLUDE||Young people with language disorders; social media use; they use it less than typically developing peers.
+S722|INCLUDE||People with intellectual disabilities; social networking platforms; positive impact on social inclusion reported.
+S723|INCLUDE||Disabled users; web accessibility barriers; common barriers and their varying impact by disability reported.
+S724|INCLUDE||People with intellectual disabilities; social media use, risks such as cyberbullying, and benefits; synthesized themes reported.
+S725|INCLUDE||Cognitive decline; smartphone overuse; overuse related to decreased concentration and working memory.
+S726|INCLUDE||Gambling problems; online gambling communities; active users are more likely at-risk or problem gamblers.
+S727|INCLUDE||Deaf and hard of hearing students; social media use; positive learning impact and challenges such as privacy and inappropriate content.
+S728|UNCLEAR||People with disabilities and home camera surveillance are linked, but it is in doubt whether camera and closed-circuit surveillance counts as an online exposure.
+S729|UNCLEAR||Teenagers with traumatic brain injury and chatroom use are the topic, but most sources concern typically developing teenagers, so a linking finding is in doubt.
+S730|UNCLEAR||Surveillance of people with dementia or intellectual disabilities is reviewed, but it is in doubt whether the residential technology is an online exposure and whether the ethical debate is a linking finding.
